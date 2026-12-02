@@ -42,6 +42,14 @@ export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname;
   const isPublic = PUBLIC_PATHS.some((p) => path.startsWith(p));
 
+  // Login-Link gelandet, aber nicht auf /auth/callback? (passiert, wenn Supabase die
+  // Rückleite-Adresse nicht kennt und auf die Startseite schickt) → Code trotzdem einlösen
+  if (!isLoggedIn && request.nextUrl.searchParams.has("code") && path !== "/auth/callback") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/auth/callback";
+    return NextResponse.redirect(url);
+  }
+
   // Schnittstellen (/api/…) antworten ohne Login mit einem Fehler statt einer Umleitung
   if (!isLoggedIn && path.startsWith("/api/")) {
     return NextResponse.json({ error: "Nicht angemeldet" }, { status: 401 });

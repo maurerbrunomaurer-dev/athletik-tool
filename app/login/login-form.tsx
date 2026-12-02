@@ -7,6 +7,17 @@ import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 
+// Verständliche Meldung statt "hat nicht geklappt"
+function loginError(error: { status?: number; code?: string; message?: string }) {
+  if (error.status === 429 || /rate limit|security purposes/i.test(error.message ?? "")) {
+    return "Zu viele Login-Mails in kurzer Zeit. Supabase verschickt ohne eigenen Mailserver nur wenige pro Stunde – bitte später nochmal versuchen. Eine schon erhaltene Mail kannst du weiter benutzen.";
+  }
+  if (error.code === "otp_disabled" || /signups not allowed|user not found/i.test(error.message ?? "")) {
+    return "Für diese E-Mail-Adresse gibt es keinen Zugang.";
+  }
+  return "Das hat nicht geklappt. Stimmt die E-Mail-Adresse?";
+}
+
 export function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -16,7 +27,7 @@ export function LoginForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(
     searchParams.get("fehler") === "link"
-      ? "Der Link hat nicht funktioniert. Fordere einen neuen an oder nutze den Code."
+      ? "Der Link hat nicht funktioniert. Öffne ihn auf demselben Gerät und im selben Browser, in dem du ihn angefordert hast – oder fordere einen neuen an."
       : null,
   );
 
@@ -34,7 +45,7 @@ export function LoginForm() {
     });
     setBusy(false);
     if (error) {
-      setError("Das hat nicht geklappt. Stimmt die E-Mail-Adresse?");
+      setError(loginError(error));
       return;
     }
     setStep("code");
