@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "name": "Drop Jump vom Kasten",
+      "synonyms": "Drop Jump, Niedersprung",
+      "short": "Vom Kasten fallen lassen und sofort so schnell wie möglich nach oben abspringen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": ["vertikal"],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Reaktiv",
+        "Level": "4",
+        "Equipment": ["Box"]
+      },
+      "why": "Trainiert, nach der Landung blitzschnell wieder abzuspringen – wichtig für Sprints und Kopfballduelle.",
+      "steps": ["Auf einen 30 cm hohen Kasten stellen.", "Mit einem Fuß nach vorn vom Kasten steigen.", "Beidbeinig landen und sofort nach oben springen.", "Wieder sicher landen."],
+      "cues": ["Der Boden ist heiß", "Spring so hoch, wie du kannst"],
+      "errors": ["Fersen sacken ab → auf den Fußballen landen, kurzer Bodenkontakt."],
+      "safety": "Erst wenn Landen und Hürdensprünge sauber sitzen.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "3",
+      "dose_amount": "5",
+      "dose_rest": "90 s",
+      "regressions": ["Kontinuierliche laterale Sprünge"]
+    }
+  ]
+}

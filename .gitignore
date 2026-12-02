@@ -1,0 +1,33 @@
+# Abhängigkeiten (werden per npm install neu erzeugt)
+node_modules/
+
+# Build-Ausgaben von Next.js
+.next/
+out/
+build/
+
+# Geheimnisse – niemals committen!
+.env
+.env*.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase (lokale Dateien, Migrationen bleiben im Repo)
+supabase/.branches
+supabase/.temp
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Lokale Claude-Einstellungen
+.claude/settings.local.json
