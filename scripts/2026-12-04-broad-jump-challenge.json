@@ -1,0 +1,51 @@
+{
+  "exercises": [
+    {
+      "name": "Broad Jump Hütchen-Challenge",
+      "synonyms": "Weitsprung-Challenge, Broad Jump Wettkampf, Wer springt am weitesten, 3er-Sprung mit Hütchen",
+      "short": "Spielerischer Weitsprung-Wettkampf: 3 Broad Jumps hintereinander, am Landepunkt ein Hütchen ablegen und im nächsten Versuch weiter kommen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Format": "spielerisch",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Das Ziel, das eigene Hütchen zu übertreffen, motiviert zu maximalem Einsatz – fast nebenbei werden Sprungkraft und saubere Landungen trainiert. Besonders beliebt bei jüngeren Spielern.",
+      "steps": [
+        "Startlinie markieren, jeder Spieler bekommt ein Hütchen in seiner Farbe.",
+        "Hüftbreit an der Startlinie stehen, mit Armschwung Schwung holen.",
+        "3 Broad Jumps hintereinander, nach dem letzten Sprung sicher landen und stehen bleiben.",
+        "Ein Mitspieler oder der Spieler selbst legt das Hütchen an die Ferse des hinteren Fußes.",
+        "Im nächsten Durchgang versuchen, das eigene Hütchen zu übertreffen – oder als Wettkampf in der Gruppe."
+      ],
+      "cues": [
+        "Kommst du an dein Hütchen ran?",
+        "Lande sicher – nur ein gestandener Sprung zählt"
+      ],
+      "errors": [
+        "Letzte Landung nicht gehalten, man fällt nach vorn oder hinten → Versuch zählt nur, wenn die Landung steht.",
+        "Knie knicken bei der Landung nach innen → Knie über den Fußspitzen, lieber etwas kürzer springen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "Versuche à 3 Sprünge",
+      "variants": [
+        "Double/Triple Broad Jumps",
+        "Broad Jumps paused"
+      ]
+    }
+  ]
+}
