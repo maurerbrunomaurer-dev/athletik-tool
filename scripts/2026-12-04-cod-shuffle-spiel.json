@@ -1,0 +1,48 @@
+{
+  "exercises": [
+    {
+      "name": "Shuffle-Reaktionsspiel: Zeigen oder Sagen",
+      "synonyms": "Lateral Shuffle Reaktionsspiel, Shuffle auf Kommando spielerisch, Zeigen vs. Sagen, Stroop-Shuffle",
+      "short": "Spielerischer Lateral Shuffle: Der Trainer zeigt in eine Richtung und sagt eine (manchmal andere) Richtung – die Spieler müssen der vereinbarten Regel folgen. Wer richtig und zuerst zurück ist, bekommt einen Punkt.",
+      "category": "COD & Agility",
+      "subcategory": "reaktive Agility",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Format": "spielerisch",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Zum tiefen Shuffle kommt eine Reaktions- und Konzentrationsaufgabe: Die Spieler müssen trotz widersprüchlicher Signale schnell die richtige Richtung wählen. Das schult Wahrnehmung und Entscheidungsschnelligkeit wie im Spiel – und macht mit dem Punktesystem richtig Spaß.",
+      "steps": [
+        "Aufbau wie beim Lateral Shuffle: Starthütchen, je ein Hütchen 2 m links und rechts – für jeden Spieler eine eigene Bahn nebeneinander.",
+        "Vorher die Regel ansagen, z. B. „Es zählt, was ich sage“ (für Fortgeschrittene: „Es zählt, wohin ich zeige“ oder „Immer das Gegenteil von dem, was ich sage“).",
+        "Alle Spieler in tiefer athletischer Position am Start.",
+        "Der Trainer zeigt in eine Richtung und ruft gleichzeitig „links“ oder „rechts“ – mal passend, mal widersprüchlich.",
+        "Die Spieler shuffeln in die richtige Richtung zum Hütchen und zurück. Wer richtig und zuerst wieder am Start ist, bekommt einen Punkt."
+      ],
+      "cues": [
+        "Hör genau hin – nicht auf die Hand schauen!",
+        "Bleib tief, auch wenn du schnell sein willst"
+      ],
+      "errors": [
+        "Spieler richten sich beim schnellen Reagieren auf → Punkt gibt es nur mit tiefer Position.",
+        "Spieler starten, bevor das Signal kommt → Trainer variiert das Timing, Fehlstart = kein Punkt.",
+        "Füße kreuzen in der Hektik → kurze Seitschritte, Füße bleiben auseinander."
+      ],
+      "players_min": 2,
+      "players_max": 12,
+      "social": "Kleingruppe",
+      "intensity": "mittel",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "8–12 Kommandos",
+      "variants": [
+        "Lateral Shuffle 2 m hin und zurück"
+      ]
+    }
+  ]
+}
