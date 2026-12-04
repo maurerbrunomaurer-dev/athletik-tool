@@ -1,0 +1,158 @@
+{
+  "exercises": [
+    {
+      "name": "Hurdle Jump + Stick",
+      "synonyms": "Bilateral Hurdle Jump + Stick, Hürdensprung mit Stabilisieren, Hurdle Jump and Stick",
+      "short": "Beidbeinig über eine Hürde nach vorn springen und kontrolliert landen – nach jeder Hürde halten, dann die nächste.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "2",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Weil man über die Hürde Höhe gewinnen muss, fällt die Landung härter aus als ebenerdig. So lernen die Spieler, auch aus einem höheren Sprung sicher und stabil zu landen – die Grundlage für alle intensiveren Hürdensprünge.",
+      "steps": [
+        "3–5 Hürden (ca. 30–50 cm) mit genug Abstand für eine Landung dazwischen aufstellen.",
+        "Hüftbreit vor der ersten Hürde stehen, mit Armschwung Schwung holen.",
+        "Über die Hürde springen, Knie dabei hochziehen.",
+        "Weich und tief landen: Füße hüftbreit, Po nach hinten, Knie über den Fußspitzen, Oberkörper lang – 2 Sekunden halten.",
+        "Neu Schwung holen und über die nächste Hürde."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Zieh die Knie über die Hürde"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, Hürde niedriger stellen.",
+        "Steife, laute Landung → Hüfte und Knie beugen, Landung abfedern.",
+        "Hürde wird berührt → Knie aktiv hochziehen, ggf. Hürde niedriger stellen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Hürden",
+      "regressions": [
+        "Hop Hop Stick"
+      ],
+      "progressions": [
+        "SL Hurdle Jump + Stick"
+      ],
+      "variants": [
+        "Lateral Hurdle Jump + Stick",
+        "Broad Jumps paused"
+      ]
+    },
+    {
+      "name": "SL Hurdle Jump + Stick",
+      "synonyms": "Single Leg Hurdle Jump + Stick, Unilateral Hurdle Jump + Stick, einbeiniger Hürdensprung mit Stabilisieren",
+      "short": "Auf einem Bein über eine niedrige Hürde nach vorn springen und auf demselben Bein kontrolliert landen – halten, dann die nächste.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Die einbeinige Stufe: Ein Bein muss den Sprung über die Hürde schaffen und die Landung aus der Höhe allein abfangen. Das macht Knie und Sprunggelenk stabil für einbeinige Landungen im Spiel.",
+      "steps": [
+        "3–5 niedrige Hürden (ca. 15–30 cm) mit genug Abstand für eine Landung dazwischen aufstellen.",
+        "Auf einem Bein vor der ersten Hürde stehen, Knie leicht gebeugt.",
+        "Mit Armschwung über die Hürde springen und auf demselben Bein landen.",
+        "Tief und stabil halten: Knie über der Fußspitze, Po nach hinten, Oberkörper lang – 2 Sekunden.",
+        "Über die nächste Hürde, danach das Bein wechseln."
+      ],
+      "cues": [
+        "Lande auf einem Bein und friere ein",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, Hürde niedriger stellen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Hürde niedriger, bis die Landung sofort steht.",
+        "Hüfte kippt zur Seite → Becken gerade halten, Gesäß anspannen."
+      ],
+      "safety": "Erst wenn Hurdle Jump + Stick beidbeinig und SL Hop Hop Stick sicher sitzen. Niedrige Hürden verwenden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Hürden pro Bein",
+      "regressions": [
+        "SL Hop Hop Stick"
+      ],
+      "variants": [
+        "SL Lateral Hurdle Jump + Stick"
+      ]
+    },
+    {
+      "name": "SL Lateral Hurdle Jump + Stick",
+      "synonyms": "Single Leg Lateral Hurdle Jump + Stick, einbeiniger seitlicher Hürdensprung mit Stabilisieren",
+      "short": "Auf einem Bein seitlich über eine niedrige Hürde springen und auf demselben Bein kontrolliert landen, dann zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Seitliche Landungen auf einem Bein sind im Spiel häufig und für Knie und Sprunggelenk besonders belastend. Hier lernen die Spieler, sie sicher abzufangen – mit etwas Höhe durch die Hürde.",
+      "steps": [
+        "Seitlich neben einer niedrigen Hürde (ca. 15–30 cm) auf dem hürdenfernen Bein stehen, Knie leicht gebeugt.",
+        "Seitlich über die Hürde springen und auf demselben Bein landen.",
+        "Tief und stabil halten: Knie über der Fußspitze, Po nach hinten, Oberkörper aufrecht – 2 Sekunden.",
+        "Zurück über die Hürde springen und wieder halten. Danach das Bein wechseln."
+      ],
+      "cues": [
+        "Lande auf einem Bein und friere ein",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, Hürde niedriger stellen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Hürde niedriger, bis die Landung sofort steht.",
+        "Oberkörper kippt zur Seite → Brust aufrecht, Arme helfen beim Ausbalancieren."
+      ],
+      "safety": "Erst wenn die beidbeinige Lateral Hurdle Jump + Stick sicher sitzt. Niedrige Hürde verwenden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "regressions": [
+        "Lateral Hurdle Jump + Stick"
+      ]
+    }
+  ]
+}
