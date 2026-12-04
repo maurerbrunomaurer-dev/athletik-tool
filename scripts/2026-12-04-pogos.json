@@ -1,0 +1,418 @@
+{
+  "exercises": [
+    {
+      "name": "Pogo Jumps auf der Stelle",
+      "synonyms": "Pogos, Pogo Hops, Fußgelenksprünge",
+      "short": "Kleine, schnelle Sprünge auf der Stelle, fast nur aus dem Fußgelenk, mit ganz kurzem Bodenkontakt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Pogos trainieren Füße und Waden, wie eine Feder zu arbeiten: ganz kurz landen und sofort wieder abspringen. Das ist die Grundlage für schnelles Laufen und Springen und macht die Sprunggelenke robuster.",
+      "steps": [
+        "Hüftbreit stehen, Gewicht auf dem Vorfuß, Knie fast gestreckt.",
+        "Klein und schnell nach oben springen – die Bewegung kommt aus dem Fußgelenk.",
+        "Landen und sofort wieder abspringen, wie ein Flummi.",
+        "Arme schwingen locker mit, der Oberkörper bleibt ruhig und aufrecht."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Sei leise wie eine Katze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Knie beugen sich stark, es wird ein Hocksprung → Beine fast gestreckt lassen, die Federung kommt aus dem Fußgelenk."
+      ],
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20",
+      "variants": [
+        "Pogo Jumps vorwärts",
+        "Pogo Jumps rückwärts",
+        "Pogo Jumps lateral",
+        "Staggered Stance Pogo Jumps mit Switch auf der Stelle",
+        "Alternierende Pogo Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "Pogo Jumps vorwärts",
+      "synonyms": "Pogos forward, Pogo Hops vorwärts",
+      "short": "Kleine Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück nach vorn wandert.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Pogos trainieren Füße und Waden, wie eine Feder zu arbeiten: ganz kurz landen und sofort wieder abspringen. Das ist die Grundlage für schnelles Laufen und Springen und macht die Sprunggelenke robuster.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10 m, Start am ersten.",
+        "Hüftbreit auf dem Vorfuß stehen, Knie fast gestreckt.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück nach vorn.",
+        "So bis zum zweiten Hütchen, ohne den Rhythmus zu verlieren."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Sei leise wie eine Katze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Sprünge werden zu weit, der Takt geht verloren → nur wenig Raumgewinn, der Schwerpunkt liegt auf kurzen Kontakten."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10 m",
+      "variants": [
+        "Staggered Stance Pogo Jumps mit Switch"
+      ]
+    },
+    {
+      "name": "Pogo Jumps rückwärts",
+      "synonyms": "Pogos backward, Pogo Hops rückwärts",
+      "short": "Kleine Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück rückwärts wandert.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Pogos trainieren Füße und Waden, wie eine Feder zu arbeiten: ganz kurz landen und sofort wieder abspringen. Das ist die Grundlage für schnelles Laufen und Springen und macht die Sprunggelenke robuster. Rückwärts schult zusätzlich das Gleichgewicht.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10 m, mit dem Rücken zur Laufrichtung am ersten starten.",
+        "Hüftbreit auf dem Vorfuß stehen, Knie fast gestreckt.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück nach hinten.",
+        "So bis zum zweiten Hütchen, ohne den Rhythmus zu verlieren."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Sei leise wie eine Katze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Nach hinten fallen, Gewicht auf den Fersen → Gewicht über dem Vorfuß lassen, Oberkörper leicht nach vorn."
+      ],
+      "safety": "Freien Raum hinter sich lassen.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10 m"
+    },
+    {
+      "name": "Pogo Jumps lateral",
+      "synonyms": "Pogos lateral, seitliche Pogo Hops",
+      "short": "Kleine Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück zur Seite wandert – am Hütchen zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "lateral"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Pogos trainieren Füße und Waden, wie eine Feder zu arbeiten: ganz kurz landen und sofort wieder abspringen. Das ist die Grundlage für schnelles Laufen und Springen und macht die Sprunggelenke robuster. Seitlich bereitet es zusätzlich auf Seitwärtsbewegungen im Spiel vor.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand von etwa 5 m, Start am ersten.",
+        "Hüftbreit auf dem Vorfuß stehen, Knie fast gestreckt, Brust nach vorn.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück zur Seite.",
+        "Am zweiten Hütchen genauso zur anderen Seite zurück."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Sei leise wie eine Katze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Füße landen nacheinander statt gleichzeitig → beide Füße zusammen, wie auf einer Feder."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück"
+    },
+    {
+      "name": "SL Pogo Jumps auf der Stelle",
+      "synonyms": "Single Leg Pogo Jumps in place, einbeinige Pogos",
+      "short": "Kleine, schnelle Sprünge auf einem Bein auf der Stelle, fast nur aus dem Fußgelenk.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Pogos: Jetzt muss ein Fuß allein federn und dabei das Gleichgewicht halten. Das macht Sprunggelenk und Wade stärker und bereitet auf einbeinige Landungen und Antritte im Spiel vor.",
+      "steps": [
+        "Auf einem Bein stehen, Gewicht auf dem Vorfuß, Knie fast gestreckt.",
+        "Klein und schnell nach oben springen – die Bewegung kommt aus dem Fußgelenk.",
+        "Landen und sofort wieder abspringen, ohne zu wackeln.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprünge kleiner machen."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10–15 pro Bein",
+      "regressions": [
+        "Pogo Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "SL Pogo Jumps vorwärts",
+      "synonyms": "Single Leg Pogo Jumps vorwärts, einbeinige Pogos",
+      "short": "Einbeinige Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück nach vorn wandert.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Pogos: Jetzt muss ein Fuß allein federn und dabei das Gleichgewicht halten. Das macht Sprunggelenk und Wade stärker und bereitet auf einbeinige Landungen und Antritte im Spiel vor.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10 m, Start am ersten auf einem Bein.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück nach vorn.",
+        "So bis zum zweiten Hütchen, ohne den Rhythmus zu verlieren.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprünge kleiner machen."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10 m pro Bein",
+      "regressions": [
+        "Pogo Jumps vorwärts"
+      ],
+      "variants": [
+        "SL Pogo Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "SL Pogo Jumps rückwärts",
+      "synonyms": "Single Leg Pogo Jumps rückwärts, einbeinige Pogos",
+      "short": "Einbeinige Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück rückwärts wandert.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Pogos: Jetzt muss ein Fuß allein federn und dabei das Gleichgewicht halten. Das macht Sprunggelenk und Wade stärker und bereitet auf einbeinige Landungen und Antritte im Spiel vor.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10 m, mit dem Rücken zur Laufrichtung auf einem Bein starten.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück nach hinten.",
+        "So bis zum zweiten Hütchen, ohne den Rhythmus zu verlieren.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Nach hinten fallen → Gewicht über dem Vorfuß lassen, Oberkörper leicht nach vorn."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt. Freien Raum hinter sich lassen.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10 m pro Bein",
+      "regressions": [
+        "Pogo Jumps rückwärts"
+      ],
+      "variants": [
+        "SL Pogo Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "SL Pogo Jumps lateral",
+      "synonyms": "Single Leg Pogo Jumps lateral, einbeinige Pogos",
+      "short": "Einbeinige Pogo-Sprünge, bei denen man mit jedem Sprung ein kleines Stück zur Seite wandert – am Hütchen zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "lateral"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Pogos: Jetzt muss ein Fuß allein federn und dabei das Gleichgewicht halten. Das macht Sprunggelenk und Wade stärker und bereitet auf einbeinige Landungen und Antritte im Spiel vor.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand von etwa 5 m, Start am ersten auf einem Bein.",
+        "Kleine, schnelle Pogo-Sprünge – jeder Sprung bringt dich ein kleines Stück zur Seite.",
+        "Am zweiten Hütchen auf demselben Bein zur anderen Seite zurück.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprünge kleiner machen.",
+        "Oberkörper kippt zur Seite → Brust aufrecht, Arme helfen beim Ausbalancieren."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück pro Bein",
+      "regressions": [
+        "Pogo Jumps lateral"
+      ],
+      "variants": [
+        "SL Pogo Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "Alternierende Pogo Jumps auf der Stelle",
+      "synonyms": "Alternating Pogos, Wechsel-Pogos, Pogo Skips",
+      "short": "Pogo-Sprünge auf der Stelle, bei denen man bei jedem Sprung das Bein wechselt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbindet die federnden Pogos mit dem Beinwechsel wie beim Laufen. Die Spieler lernen, schnell und rhythmisch von einem Fuß auf den anderen zu springen – eine gute Brücke zwischen beidbeinigen und einbeinigen Pogos.",
+      "steps": [
+        "Hüftbreit auf dem Vorfuß stehen, Knie fast gestreckt.",
+        "Auf einem Bein kurz und federnd abspringen und auf dem anderen landen.",
+        "Sofort wieder abspringen und auf dem ersten Bein landen – immer im Wechsel.",
+        "Kleine Sprünge, gleichmäßiger Takt, auf der Stelle bleiben."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Halte einen gleichmäßigen Takt wie eine Uhr"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Ein Bein springt kräftiger als das andere, der Rhythmus hinkt → beide Seiten gleich kurz und gleich hoch."
+      ],
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20 (10 pro Bein)",
+      "variants": [
+        "SL Pogo Jumps auf der Stelle"
+      ]
+    }
+  ]
+}
