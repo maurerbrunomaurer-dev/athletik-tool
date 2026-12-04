@@ -1,0 +1,193 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Bound + Stick auf die Box",
+      "synonyms": "Lateral Bound to Box, Skater Jump auf die Box, seitlicher Sprung auf den Kasten",
+      "short": "Seitlicher Sprung von einem Bein auf das andere auf eine niedrige Box, kontrolliert in der Skater-Position landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll zur Seite abzuspringen und auf dem anderen Bein sofort stabil zu landen – genau die Bewegung bei Richtungswechseln, Ausweichen und im Zweikampf. Die kontrollierte Landung schützt Knie und Sprunggelenk. Auf die Box sind die Bremskräfte kleiner – der einfachste Einstieg.",
+      "steps": [
+        "Seitlich neben einer niedrigen Box (ca. 20–30 cm) auf dem inneren Bein stehen.",
+        "Leicht in die Knie gehen und mit Armschwung seitlich auf die Box springen.",
+        "Auf dem Außenbein landen und in der tiefen Skater-Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein in der Luft.",
+        "2 Sekunden halten, absteigen und mehrmals wiederholen, dann die andere Seite."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lande leise und steh sofort"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht gelandet, Kraft wird nicht abgebremst → Hüfte nach hinten setzen, tief in die Skater-Position."
+      ],
+      "safety": "Box rutschfest aufstellen. Erst niedrig beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "progressions": [
+        "Lateral Bound + Stick"
+      ]
+    },
+    {
+      "name": "Lateral Bound + Stick",
+      "synonyms": "Lateral Bound and Stick, Skater Jump mit Stabilisieren, seitlicher Sprung mit Landung",
+      "short": "Seitlicher Sprung von einem Bein auf das andere, kontrolliert in der tiefen Skater-Position landen und halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll zur Seite abzuspringen und auf dem anderen Bein sofort stabil zu landen – genau die Bewegung bei Richtungswechseln, Ausweichen und im Zweikampf. Die kontrollierte Landung schützt Knie und Sprunggelenk.",
+      "steps": [
+        "Auf dem rechten Bein stehen, leicht in die Knie gehen.",
+        "Mit Armschwung kraftvoll nach links abspringen.",
+        "Auf dem Außenbein landen und in der tiefen Skater-Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein in der Luft.",
+        "2 Sekunden halten, dann zurück in die Ausgangsposition und wiederholen – danach die andere Richtung.",
+        "Steigern: Landepunkt (Hütchen) weiter weg legen, die Landung muss trotzdem sofort stehen."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lande leise und steh sofort"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht gelandet, Kraft wird nicht abgebremst → Hüfte nach hinten setzen, tief in die Skater-Position."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "progressions": [
+        "Lateral Bound + Stick von der Box"
+      ],
+      "variants": [
+        "Repeated Lateral Bound + Stick",
+        "Lateraler Hürdensprung mit Stabilisieren"
+      ]
+    },
+    {
+      "name": "Lateral Bound + Stick von der Box",
+      "synonyms": "Lateral Bound off Box, Skater Jump von der Box, seitlicher Sprung vom Kasten",
+      "short": "Seitlicher Sprung von einem Bein auf einer Box auf das andere Bein am Boden, kontrolliert in der Skater-Position landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll zur Seite abzuspringen und auf dem anderen Bein sofort stabil zu landen – genau die Bewegung bei Richtungswechseln, Ausweichen und im Zweikampf. Die kontrollierte Landung schützt Knie und Sprunggelenk. Von der Box herunter sind die Bremskräfte deutlich höher – die schwerste Stufe.",
+      "steps": [
+        "Auf einer niedrigen Box (ca. 20–30 cm) auf dem Bein stehen, das zur Box-Kante zeigt.",
+        "Seitlich von der Box abspringen, auf dem anderen Bein am Boden landen.",
+        "Auf dem Außenbein landen und in der tiefen Skater-Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein in der Luft.",
+        "2 Sekunden halten, wieder auf die Box steigen und wiederholen, dann die andere Seite."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lande leise und steh sofort"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht gelandet, Kraft wird nicht abgebremst → Hüfte nach hinten setzen, tief in die Skater-Position."
+      ],
+      "safety": "Nur wenn die ebenerdige Version sicher steht. Box rutschfest aufstellen, mit niedriger Höhe beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite"
+    },
+    {
+      "name": "Repeated Lateral Bound + Stick",
+      "synonyms": "Repeated Lateral Bounds with Stick, seitliche Bounds mit Stabilisieren in Bewegung",
+      "short": "Immer vom selben Bein seitlich abspringen und auf dem anderen kontrolliert landen, kurz hinstellen und weiter – so wandert man zur Seite.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll zur Seite abzuspringen und auf dem anderen Bein sofort stabil zu landen – genau die Bewegung bei Richtungswechseln, Ausweichen und im Zweikampf. Die kontrollierte Landung schützt Knie und Sprunggelenk. In der Bewegung kommt der Wechsel zwischen Stabilisieren und erneutem Abspringen dazu.",
+      "steps": [
+        "Hütchen als Start und Ziel seitlich auslegen, auf dem linken Bein starten.",
+        "Vom linken Bein kraftvoll nach rechts abspringen und auf dem rechten Bein landen.",
+        "Auf dem Außenbein landen und in der tiefen Skater-Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein in der Luft.",
+        "Kurz halten, das linke Bein wieder abstellen und erneut vom linken Bein nach rechts springen.",
+        "Am Ziel umdrehen bzw. die Richtung wechseln: jetzt vom rechten Bein ab, links landen."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lande leise und steh sofort"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Ohne Stopp weitergesprungen → jede Landung erst stabil halten, dann neu ansetzen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Bounds pro Richtung",
+      "variants": [
+        "Lateral Bound + Stick"
+      ]
+    }
+  ]
+}
