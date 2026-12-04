@@ -3,7 +3,7 @@
     {
       "name": "Shuffle-Reaktionsspiel: Zeigen oder Sagen",
       "synonyms": "Lateral Shuffle Reaktionsspiel, Shuffle auf Kommando spielerisch, Zeigen vs. Sagen, Stroop-Shuffle",
-      "short": "Spielerischer Lateral Shuffle: Der Trainer zeigt in eine Richtung und sagt eine (manchmal andere) Richtung – die Spieler müssen der vereinbarten Regel folgen. Wer richtig und zuerst zurück ist, bekommt einen Punkt.",
+      "short": "Spielerischer Lateral Shuffle: Der Trainer zeigt in eine Richtung und sagt eine Richtung – oft nicht dieselbe. Es zählt, was gesagt wird. Wer richtig und zuerst zurück ist, bekommt einen Punkt.",
       "category": "COD & Agility",
       "subcategory": "reaktive Agility",
       "tags": {
@@ -19,10 +19,10 @@
       "why": "Zum tiefen Shuffle kommt eine Reaktions- und Konzentrationsaufgabe: Die Spieler müssen trotz widersprüchlicher Signale schnell die richtige Richtung wählen. Das schult Wahrnehmung und Entscheidungsschnelligkeit wie im Spiel – und macht mit dem Punktesystem richtig Spaß.",
       "steps": [
         "Aufbau wie beim Lateral Shuffle: Starthütchen, je ein Hütchen 2 m links und rechts – für jeden Spieler eine eigene Bahn nebeneinander.",
-        "Vorher die Regel ansagen, z. B. „Es zählt, was ich sage“ (für Fortgeschrittene: „Es zählt, wohin ich zeige“ oder „Immer das Gegenteil von dem, was ich sage“).",
+        "Regel: Es zählt, was der Trainer sagt – nicht, wohin er zeigt.",
         "Alle Spieler in tiefer athletischer Position am Start.",
-        "Der Trainer zeigt in eine Richtung und ruft gleichzeitig „links“ oder „rechts“ – mal passend, mal widersprüchlich.",
-        "Die Spieler shuffeln in die richtige Richtung zum Hütchen und zurück. Wer richtig und zuerst wieder am Start ist, bekommt einen Punkt."
+        "Der Trainer zeigt in eine Richtung und ruft gleichzeitig „links“ oder „rechts“ – mal passend, mal widersprüchlich (z. B. zeigt nach rechts, sagt „links“ → die Spieler shuffeln nach links).",
+        "Die Spieler shuffeln in die gesagte Richtung zum Hütchen und zurück. Wer richtig und zuerst wieder am Start ist, bekommt einen Punkt."
       ],
       "cues": [
         "Hör genau hin – nicht auf die Hand schauen!",
