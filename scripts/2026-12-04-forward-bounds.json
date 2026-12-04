@@ -1,0 +1,200 @@
+{
+  "exercises": [
+    {
+      "name": "Forward Bound + Stick auf die Box",
+      "synonyms": "Single Leg Bound + Stick Forward auf Box, Forward Bound to Box, einbeiniger Sprung nach vorn auf den Kasten",
+      "short": "Von einem Bein nach vorn auf eine niedrige Box springen und auf dem anderen Bein kontrolliert landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll nach vorn von einem Bein abzuspringen und auf dem anderen sofort stabil zu landen – wie beim Abbremsen nach einem Sprint oder beim Landen nach einem Kopfball. Die kontrollierte Landung schützt Knie und Sprunggelenk. Auf die Box sind die Bremskräfte kleiner – der einfachste Einstieg.",
+      "steps": [
+        "Vor einer niedrigen Box (ca. 20–30 cm) auf einem Bein stehen.",
+        "Leicht in die Knie gehen und mit Armschwung nach vorn auf die Box springen.",
+        "Auf dem anderen Bein landen und in einer tiefen, stabilen Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinten in der Luft.",
+        "2 Sekunden halten, absteigen und wiederholen, dann die Beine tauschen."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Steh wie eine Statue"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht oder auf der Ferse gelandet → Hüfte nach hinten setzen, auf dem ganzen Fuß mit Gewicht über dem Mittelfuß landen."
+      ],
+      "safety": "Box rutschfest aufstellen. Erst niedrig beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "progressions": [
+        "Forward Bound + Stick"
+      ],
+      "variants": [
+        "Lateral Bound + Stick auf die Box"
+      ]
+    },
+    {
+      "name": "Forward Bound + Stick",
+      "synonyms": "Forward Bound and Stick, Sprung nach vorn mit Landung, Bound mit Stabilisieren",
+      "short": "Von einem Bein nach vorn auf das andere springen, kontrolliert landen und halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll nach vorn von einem Bein abzuspringen und auf dem anderen sofort stabil zu landen – wie beim Abbremsen nach einem Sprint oder beim Landen nach einem Kopfball. Die kontrollierte Landung schützt Knie und Sprunggelenk.",
+      "steps": [
+        "Auf dem linken Bein stehen, leicht in die Knie gehen.",
+        "Mit Armschwung kraftvoll nach vorn abspringen.",
+        "Auf dem anderen Bein landen und in einer tiefen, stabilen Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinten in der Luft.",
+        "2 Sekunden halten, zurück in die Ausgangsposition und wiederholen – danach die Beine tauschen.",
+        "Steigern: Landepunkt (Hütchen) weiter weg legen, die Landung muss trotzdem sofort stehen."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Steh wie eine Statue"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht oder auf der Ferse gelandet → Hüfte nach hinten setzen, auf dem ganzen Fuß mit Gewicht über dem Mittelfuß landen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "progressions": [
+        "Forward Bound + Stick von der Box"
+      ],
+      "variants": [
+        "Repeated Forward Bound + Stick",
+        "Lateral Bound + Stick"
+      ]
+    },
+    {
+      "name": "Forward Bound + Stick von der Box",
+      "synonyms": "Forward Bound off Box, Sprung vom Kasten auf ein Bein",
+      "short": "Von einem Bein auf einer Box nach vorn abspringen und auf dem anderen Bein am Boden kontrolliert landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll nach vorn von einem Bein abzuspringen und auf dem anderen sofort stabil zu landen – wie beim Abbremsen nach einem Sprint oder beim Landen nach einem Kopfball. Die kontrollierte Landung schützt Knie und Sprunggelenk. Von der Box herunter sind die Bremskräfte deutlich höher – die schwerste Stufe.",
+      "steps": [
+        "Auf einer niedrigen Box (ca. 20–30 cm) auf einem Bein stehen.",
+        "Nach vorn von der Box abspringen und auf dem anderen Bein am Boden landen.",
+        "Auf dem anderen Bein landen und in einer tiefen, stabilen Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinten in der Luft.",
+        "2 Sekunden halten, wieder auf die Box steigen und wiederholen, dann die Beine tauschen."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Steh wie eine Statue"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht oder auf der Ferse gelandet → Hüfte nach hinten setzen, auf dem ganzen Fuß mit Gewicht über dem Mittelfuß landen."
+      ],
+      "safety": "Nur wenn die ebenerdige Version sicher steht. Box rutschfest aufstellen, mit niedriger Höhe beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "variants": [
+        "Lateral Bound + Stick von der Box"
+      ]
+    },
+    {
+      "name": "Repeated Forward Bound + Stick",
+      "synonyms": "Repeated Forward Bounds with Stick, Bounds mit Stabilisieren in Bewegung",
+      "short": "Von einem Bein nach vorn auf das andere springen, kontrolliert landen, beide Füße abstellen und wieder abspringen – so geht es nach vorn.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, kraftvoll nach vorn von einem Bein abzuspringen und auf dem anderen sofort stabil zu landen – wie beim Abbremsen nach einem Sprint oder beim Landen nach einem Kopfball. Die kontrollierte Landung schützt Knie und Sprunggelenk. In der Bewegung kommt der Wechsel zwischen Stabilisieren und erneutem Abspringen dazu.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10–15 m, Start am ersten auf dem linken Bein.",
+        "Kraftvoll nach vorn abspringen und auf dem rechten Bein landen.",
+        "Auf dem anderen Bein landen und in einer tiefen, stabilen Position halten: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinten in der Luft.",
+        "Kurz halten, beide Füße abstellen und erneut vom linken Bein nach vorn springen.",
+        "Im nächsten Durchgang die Beine tauschen: vom rechten ab, links landen."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Steh wie eine Statue"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Distanz verkürzen, bis die Landung sofort steht.",
+        "Ohne Stopp weitergesprungen → jede Landung erst stabil halten, dann neu ansetzen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Bounds pro Seite",
+      "variants": [
+        "Forward Bound + Stick",
+        "Repeated Lateral Bound + Stick"
+      ]
+    }
+  ]
+}
