@@ -1,0 +1,150 @@
+{
+  "exercises": [
+    {
+      "name": "Extensive Hurdle Jumps",
+      "synonyms": "Extensive Hürdensprünge, Mini-Hürdensprünge, Hurdle Hops extensiv",
+      "short": "Beidbeinig in gleichmäßigem Rhythmus über eine Reihe niedriger Hürden springen, mit kurzen, lockeren Bodenkontakten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "2",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Wie Pogos in Bewegung, nur mit Hürden als Taktgeber: Die Füße lernen, über viele Kontakte gleichmäßig und federnd zu arbeiten. Eine gute Vorbereitung für höhere und intensivere Hürdensprünge.",
+      "steps": [
+        "5–8 niedrige Hürden (ca. 15–30 cm) im Abstand von etwa einem Meter aufstellen.",
+        "Hüftbreit vor der ersten Hürde auf dem Vorfuß stehen.",
+        "Beidbeinig über die erste Hürde springen, kurz landen und sofort über die nächste.",
+        "Gleichmäßiger, lockerer Rhythmus durch die ganze Reihe – kein Sprung muss maximal sein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Halte den Takt wie ein Metronom"
+      ],
+      "errors": [
+        "Landung auf der Ferse oder tief in die Knie, langer Kontakt → auf dem Vorfuß landen, Beine fast gestreckt, sofort wieder weg.",
+        "Hürden werden berührt oder umgerissen → Knie und Füße aktiv hochziehen, ggf. Hürden niedriger stellen.",
+        "Rhythmus bricht ab, Zwischenschritte → Abstand der Hürden anpassen, lockerer springen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "5–8 Hürden",
+      "regressions": [
+        "Pogo Jumps vorwärts"
+      ],
+      "progressions": [
+        "Pulsing Hurdle Jumps"
+      ]
+    },
+    {
+      "name": "Pulsing Hurdle Jumps",
+      "synonyms": "Pulsing Hurdle Hops, Hürdensprünge mit Zwischenhopser, Double Contact Hurdle Jumps",
+      "short": "Zwischen zwei Hürden zwei Kontakte: ein kleiner, lockerer Zwischenhopser, dann ein kraftvoller, hoher Sprung über die nächste Hürde.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Der lockere Zwischenhopser gibt Zeit, sich neu zu sortieren – dann wird der nächste Kontakt maximal kurz und kraftvoll. So lernen die Spieler, gezielt zwischen locker und explosiv umzuschalten, mit hoher Qualität bei jedem Power-Sprung.",
+      "steps": [
+        "4–6 Hürden (ca. 30–50 cm) mit etwas mehr Abstand aufstellen, sodass zwischen zwei Hürden Platz für einen Zwischenhopser ist.",
+        "Kraftvoll über die erste Hürde springen.",
+        "Nach der Landung einen kleinen, lockeren Hopser auf der Stelle (Puls).",
+        "Direkt danach kurz und explosiv hoch über die nächste Hürde.",
+        "Immer im Wechsel: locker – hoch – locker – hoch."
+      ],
+      "cues": [
+        "Klein, dann riesig",
+        "Der hohe Sprung ist ein Abprallen wie vom Trampolin"
+      ],
+      "errors": [
+        "Beide Kontakte gleich groß → bewusst einen ganz kleinen Puls und einen maximalen Sprung.",
+        "Landung auf der Ferse oder tief in die Knie, langer Kontakt → auf dem Vorfuß landen, Beine fast gestreckt, sofort wieder weg.",
+        "Hürden werden berührt oder umgerissen → Knie und Füße aktiv hochziehen, ggf. Hürden niedriger stellen."
+      ],
+      "safety": "Erst wenn die extensiven Hurdle Jumps locker und sauber klappen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 Hürden",
+      "progressions": [
+        "Reactive Hurdle Jumps"
+      ]
+    },
+    {
+      "name": "Reactive Hurdle Jumps",
+      "synonyms": "Reaktive Hürdensprünge, Hurdle Hops reaktiv, Continuous Hurdle Jumps",
+      "short": "Beidbeinig über eine Reihe höherer Hürden springen – jeder Bodenkontakt so kurz wie möglich, jeder Sprung so hoch wie möglich.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Die intensivste Stufe der Hürdensprünge: Jede Landung wird sofort in einen maximalen Absprung umgesetzt. Das trainiert die reaktive Sprungkraft, die für Antritte, Kopfballduelle und schnelle Richtungswechsel entscheidend ist.",
+      "steps": [
+        "4–6 Hürden (ca. 30–50 cm) im Abstand von etwa einem Meter aufstellen.",
+        "Hüftbreit vor der ersten Hürde stehen, Arme bereit.",
+        "Explosiv über die erste Hürde springen, Knie hochziehen.",
+        "Auf dem Vorfuß landen und ohne Zwischenhopser sofort maximal hoch über die nächste.",
+        "Jeder Kontakt kurz und kraftvoll – aufhören, wenn die Kontakte länger werden."
+      ],
+      "cues": [
+        "Der Boden ist heiß – sofort wieder hoch",
+        "Zieh die Knie über die Hürde"
+      ],
+      "errors": [
+        "Landung auf der Ferse oder tief in die Knie, langer Kontakt → auf dem Vorfuß landen, Beine fast gestreckt, sofort wieder weg.",
+        "Hürden werden berührt oder umgerissen → Knie und Füße aktiv hochziehen, ggf. Hürden niedriger stellen.",
+        "Sprünge werden flacher und die Kontakte länger → weniger Hürden, längere Pause zwischen den Serien."
+      ],
+      "safety": "Nur mit sicherer Landetechnik und nach Pulsing Hurdle Jumps. Wenige, hochwertige Wiederholungen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 Hürden",
+      "variants": [
+        "Tuck Jumps vorwärts",
+        "Kontinuierliche laterale Sprünge"
+      ]
+    }
+  ]
+}
