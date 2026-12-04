@@ -1,0 +1,94 @@
+{
+  "exercises": [
+    {
+      "name": "Lunge Jumps",
+      "synonyms": "Ausfallschrittsprünge, Split Jumps, Split Squat Jumps",
+      "short": "Aus dem Ausfallschritt explosiv nach oben springen und wieder im selben Ausfallschritt landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert die Sprungkraft aus einer Schrittstellung – wie beim Antritt oder Abdruck im Spiel. Das Einsinken in den Ausfallschritt kräftigt Oberschenkel und Gesäß und schult eine stabile Landung.",
+      "steps": [
+        "In den Ausfallschritt stellen: vorderes Knie über dem Fuß, hinteres Knie kurz über dem Boden, Oberkörper aufrecht.",
+        "Aus beiden Beinen explosiv nach oben springen, Arme schwingen mit.",
+        "In der Luft die Beinstellung beibehalten.",
+        "Weich im selben Ausfallschritt landen, kurz einsinken und direkt wieder abspringen.",
+        "Nach den Wiederholungen das andere Bein nach vorn."
+      ],
+      "cues": [
+        "Spring hoch wie eine Rakete",
+        "Lande weich und sink in den Ausfallschritt ein"
+      ],
+      "errors": [
+        "Vorderes Knie knickt nach innen → Knie zeigt über die Fußspitze, Füße hüftbreit versetzt statt auf einer Linie.",
+        "Oberkörper kippt nach vorn → Brust raus, Blick nach vorn, die Kraft kommt aus beiden Beinen.",
+        "Hinteres Knie knallt auf den Boden → beim Landen abbremsen, Knie bleibt knapp über dem Boden."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite",
+      "progressions": [
+        "Switching Lunge Jumps"
+      ]
+    },
+    {
+      "name": "Switching Lunge Jumps",
+      "synonyms": "Wechselnde Ausfallschrittsprünge, Scissor Jumps, Split Jumps mit Wechsel, Lunge Jumps mit Beinwechsel",
+      "short": "Aus dem Ausfallschritt explosiv hochspringen, in der Luft die Beine wechseln und im anderen Ausfallschritt landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerere Stufe der Lunge Jumps: Der Beinwechsel in der Luft verlangt mehr Sprunghöhe, Koordination und eine schnelle, stabile Landung auf wechselnden Seiten.",
+      "steps": [
+        "In den Ausfallschritt stellen: vorderes Knie über dem Fuß, hinteres Knie kurz über dem Boden, Oberkörper aufrecht.",
+        "Aus beiden Beinen explosiv nach oben springen.",
+        "In der Luft die Beine wechseln – das hintere Bein kommt nach vorn.",
+        "Weich im anderen Ausfallschritt landen, kurz einsinken und direkt wieder abspringen.",
+        "Immer im Wechsel weiter."
+      ],
+      "cues": [
+        "Spring hoch und tausch die Beine wie eine Schere",
+        "Lande weich und sink in den Ausfallschritt ein"
+      ],
+      "errors": [
+        "Vorderes Knie knickt nach innen → Knie zeigt über die Fußspitze, Füße hüftbreit versetzt statt auf einer Linie.",
+        "Oberkörper kippt nach vorn → Brust raus, Blick nach vorn, die Kraft kommt aus beiden Beinen.",
+        "Zu flach gesprungen, die Füße schleifen beim Wechsel → höher springen, Arme kräftig mitschwingen."
+      ],
+      "safety": "Erst wenn die Lunge Jumps ohne Wechsel sauber und stabil gelingen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10 (3–5 pro Seite)"
+    }
+  ]
+}
