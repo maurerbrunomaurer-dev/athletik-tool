@@ -1,0 +1,46 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Run 5–10 m hin und zurück",
+      "synonyms": "Lateral Run, Crossover Run, Seitlauf mit Überkreuzen, Seitwärtslauf",
+      "short": "Seitlich laufen mit Überkreuzen der Beine 5–10 m in eine Richtung, Richtungswechsel und zurück zum Start.",
+      "category": "COD & Agility",
+      "subcategory": "Shuffle/Crossover",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Wenn man im Spiel seitlich größere Strecken schnell überbrücken muss, ist der Lateral Run schneller als der Shuffle: Die Beine überkreuzen, die Hüfte öffnet sich leicht in Laufrichtung. Dazu kommt das Abbremsen und Umkehren am Hütchen – eine typische Spielsituation beim Verschieben und Nachsetzen.",
+      "steps": [
+        "Ein Hütchen als Start, ein zweites 5–10 m seitlich davon.",
+        "Seitlich zur Laufrichtung in einer leicht gebeugten, athletischen Position starten.",
+        "Seitlich loslaufen: Die Hüfte öffnet sich leicht in Laufrichtung, das hintere Bein kreuzt vor dem vorderen, die Arme schwingen mit.",
+        "Am Hütchen tief abbremsen – das äußere Bein stoppt die Bewegung – und die Richtung wechseln.",
+        "Genauso zurück zum Start."
+      ],
+      "cues": [
+        "Lauf seitlich, als würdest du einen Gegenspieler begleiten",
+        "Brems tief am Hütchen, dann explodier zurück"
+      ],
+      "errors": [
+        "Oberkörper dreht komplett in Laufrichtung, es wird normales Laufen → Brust bleibt eher nach vorn, nur die Hüfte öffnet sich leicht.",
+        "Beim Richtungswechsel aufrecht, man rutscht weg → tief abbremsen, Außenbein stoppt, Gewicht über dem Fuß.",
+        "Füße verhaken sich beim Überkreuzen → Tempo erst langsam, dann steigern, kurze schnelle Schritte."
+      ],
+      "social": "einzeln",
+      "intensity": "mittel",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–4 pro Seite",
+      "regressions": [
+        "Lateral Shuffle 2 m hin und zurück"
+      ]
+    }
+  ]
+}
