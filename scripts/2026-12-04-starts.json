@@ -1,0 +1,91 @@
+{
+  "exercises": [
+    {
+      "name": "Half-Kneeling Start",
+      "synonyms": "Half Kneeling Start, Kniestart, Start aus dem halben Kniestand",
+      "short": "Sprintstart aus dem halben Kniestand (ein Knie am Boden) über 5–20 m.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Der Kniestand bringt den Körper automatisch tief und nach vorn – eine gute Position, um die ersten kraftvollen Schritte der Beschleunigung zu üben. Unterschiedliche Startpositionen zwingen die Spieler, sich aus ungewohnten Lagen schnell in eine gute Beschleunigungshaltung zu bringen – wie im Spiel, wenn man nach einem Zweikampf oder aus dem Stand losspurten muss.",
+      "steps": [
+        "Start- und Ziellinie mit Hütchen markieren (5–20 m).",
+        "In den halben Kniestand gehen: vorderes Bein im 90°-Winkel, hinteres Knie am Boden, Oberkörper leicht nach vorn.",
+        "Arme gegengleich zu den Beinen bereithalten.",
+        "Auf Kommando kraftvoll aus beiden Beinen abdrücken und lossprinten.",
+        "Schräg nach vorn bleiben, sich über die ersten Meter langsam aufrichten, bis zur Ziellinie voll durchziehen."
+      ],
+      "cues": [
+        "Drück den Boden nach hinten weg",
+        "Bleib tief wie ein Flugzeug beim Start"
+      ],
+      "errors": [
+        "Oberkörper richtet sich nach dem Start sofort auf → in den ersten Metern schräg nach vorn bleiben, langsam aufrichten.",
+        "Erster Schritt zu lang, Fuß landet vor dem Körper → kurze, kraftvolle erste Schritte unter der Hüfte.",
+        "Hinteres Knie bleibt zu lange am Boden → sofort mit beiden Beinen kraftvoll abdrücken."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "4–6",
+      "dose_amount": "5–20 m",
+      "variants": [
+        "Push-Up Start",
+        "Falling Start"
+      ]
+    },
+    {
+      "name": "Push-Up Start",
+      "synonyms": "Push Up Start, Liegestützstart, Start aus der Bauchlage",
+      "short": "Sprintstart aus der Liegestütz- oder Bauchlage: hochdrücken und direkt lossprinten, über 5–20 m.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Aus der Bauchlage müssen die Spieler schnell hochkommen und dabei schon in die Beschleunigung übergehen. Das schult das schnelle Umschalten aus einer ungünstigen Position in einen kraftvollen Antritt. Unterschiedliche Startpositionen zwingen die Spieler, sich aus ungewohnten Lagen schnell in eine gute Beschleunigungshaltung zu bringen – wie im Spiel, wenn man nach einem Zweikampf oder aus dem Stand losspurten muss.",
+      "steps": [
+        "Start- und Ziellinie mit Hütchen markieren (5–20 m).",
+        "In der Liegestützposition oder flach auf dem Bauch liegen, Kopf Richtung Laufrichtung.",
+        "Auf Kommando kraftvoll hochdrücken, ein Bein unter den Körper ziehen.",
+        "Direkt aus der tiefen Position lossprinten, ohne sich erst aufzurichten.",
+        "Schräg nach vorn bleiben, über die ersten Meter langsam aufrichten, bis zur Ziellinie voll durchziehen."
+      ],
+      "cues": [
+        "Explodier vom Boden weg",
+        "Erst rennen, dann aufrichten"
+      ],
+      "errors": [
+        "Erst ganz aufstehen, dann loslaufen → direkt aus der tiefen Position in den ersten Schritt.",
+        "Oberkörper richtet sich nach dem Start sofort auf → in den ersten Metern schräg nach vorn bleiben, langsam aufrichten.",
+        "Erster Schritt zu lang, Fuß landet vor dem Körper → kurze, kraftvolle erste Schritte unter der Hüfte."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "4–6",
+      "dose_amount": "5–20 m",
+      "variants": [
+        "Falling Start"
+      ]
+    }
+  ]
+}
