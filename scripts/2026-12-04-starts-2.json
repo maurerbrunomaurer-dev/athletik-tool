@@ -1,0 +1,91 @@
+{
+  "exercises": [
+    {
+      "name": "Three-Point Start",
+      "synonyms": "3-Punkt-Start, Dreipunktstart, Three Point Start",
+      "short": "Sprintstart aus dem Dreipunktstand (eine Hand am Boden) über 5–20 m.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Der Dreipunktstand bringt den Körper tief und weit nach vorn – eine ideale Position für einen explosiven Antritt. Die Spieler lernen, die ersten Schritte kraftvoll und flach aus einer Startposition heraus zu machen.",
+      "steps": [
+        "Start- und Ziellinie mit Hütchen markieren (5–20 m).",
+        "Füße hintereinander, etwa eine Fußlänge versetzt, beide Knie gebeugt.",
+        "Die Hand auf der Seite des hinteren Beins vor der Startlinie auf den Boden setzen, der andere Arm hinten.",
+        "Gewicht nach vorn auf die Hand und das vordere Bein verlagern, Rücken gerade, Blick nach unten.",
+        "Auf Kommando kraftvoll abdrücken, Arm schwingt nach vorn, flach lossprinten und sich über die ersten Meter langsam aufrichten."
+      ],
+      "cues": [
+        "Drück den Boden nach hinten weg",
+        "Bleib tief wie ein Flugzeug beim Start"
+      ],
+      "errors": [
+        "Zu viel Gewicht hinten, man richtet sich beim Start auf → Gewicht nach vorn auf Hand und vorderes Bein.",
+        "Oberkörper richtet sich sofort auf → in den ersten Metern schräg nach vorn bleiben.",
+        "Erster Schritt zu lang → kurze, kraftvolle erste Schritte unter der Hüfte."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "4–6",
+      "dose_amount": "5–20 m",
+      "variants": [
+        "Half-Kneeling Start",
+        "Push-Up Start"
+      ]
+    },
+    {
+      "name": "Start aus verschiedenen Sitz- und Liegepositionen",
+      "synonyms": "Start aus verschiedenen Positionen, Starts aus dem Liegen, Starts aus dem Sitzen, Reaktionsstarts",
+      "short": "Spielerische Sprintstarts aus wechselnden Ausgangspositionen – Bauchlage, Rückenlage, Sitz, Kniestand, mit dem Rücken zur Laufrichtung – auf ein Signal hin.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "multidirektional"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "spielerisch",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler müssen schnell auf ein Signal reagieren, sich aus ungewohnten Positionen aufrappeln und sofort beschleunigen. Das macht Spaß, schult Reaktion und Körpergefühl und passt besonders gut zu jüngeren Spielern.",
+      "steps": [
+        "Start- und Ziellinie mit Hütchen markieren (5–10 m).",
+        "Der Trainer gibt die Startposition vor, z. B. Bauchlage, Rückenlage, Schneidersitz, Kniestand, Liegestütz oder mit dem Rücken zur Laufrichtung.",
+        "Auf ein Signal (Klatschen, Pfiff, fallender Ball) so schnell wie möglich aufstehen und zum Ziel sprinten.",
+        "Positionen nach jedem Durchgang wechseln, gern als Wettrennen zu zweit."
+      ],
+      "cues": [
+        "Wer ist zuerst am Hütchen?",
+        "Erst rennen, dann aufrichten"
+      ],
+      "errors": [
+        "Erst ganz aufstehen, dann loslaufen → direkt aus der Bewegung heraus lossprinten.",
+        "Fehlstarts vor dem Signal → verschiedene Signale nutzen, damit die Spieler wirklich reagieren müssen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "4–8",
+      "dose_amount": "5–10 m",
+      "variants": [
+        "Push-Up Start",
+        "Half-Kneeling Start"
+      ]
+    }
+  ]
+}
