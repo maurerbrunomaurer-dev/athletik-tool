@@ -1,0 +1,633 @@
+{
+  "exercises": [
+    {
+      "name": "A-March",
+      "synonyms": "A-Gehen, Kniehebe-Gehen, A-Walk",
+      "short": "Gehen mit hohem Knie: Knie auf Hüfthöhe ziehen, Fußspitze angezogen, aktiv unter dem Körper aufsetzen.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Der Einstieg in die Sprint-Drills: In Ruhe lernen die Spieler die richtige Position von Knie, Fuß und Oberkörper, die sie später beim A-Skip und im Sprint brauchen.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, Arme im 90°-Winkel.",
+        "Ein Knie in die A-Position ziehen: Knie des Schwungbeins auf Hüfthöhe, Fußspitze angezogen, Ferse unter dem Knie; Standbein gestreckt, Oberkörper aufrecht.",
+        "Den Fuß aktiv nach unten-hinten unter den Körper setzen und das andere Knie hochziehen.",
+        "Langsam und kontrolliert nach vorn gehen, Gegenarm schwingt mit."
+      ],
+      "cues": [
+        "Knie hoch, Zehen hoch",
+        "Stell den Fuß unter die Hüfte, nicht davor"
+      ],
+      "errors": [
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, Hüfte hoch.",
+        "Fuß setzt vor dem Körper auf → unter der Hüfte aufsetzen, aktiv nach hinten ziehen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m",
+      "progressions": [
+        "A-Skip"
+      ]
+    },
+    {
+      "name": "A-Skip",
+      "synonyms": "A-Skips, Kniehebe-Hopserlauf",
+      "short": "Hopserlauf mit A-Position: Knie auf Hüfthöhe, Fuß angezogen, aktiver Fußaufsatz unter dem Körper mit kleinem Hopser.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Der klassische Sprint-Drill: Er schult Kniehub, Fußhaltung und einen aktiven, federnden Fußaufsatz unter dem Körper – genau das, was einen schnellen Sprintschritt ausmacht.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aus dem A-March heraus in einen Hopser-Rhythmus wechseln.",
+        "Bei jedem Schritt ein Knie in die A-Position ziehen: Knie des Schwungbeins auf Hüfthöhe, Fußspitze angezogen, Ferse unter dem Knie; Standbein gestreckt, Oberkörper aufrecht.",
+        "Mit dem Standbein einen kleinen Hopser machen, dann das Schwungbein aktiv unter den Körper setzen.",
+        "Rhythmus: Hop-Schritt, Hop-Schritt, Arme schwingen kräftig mit."
+      ],
+      "cues": [
+        "Knie hoch, Zehen hoch",
+        "Stampf den Boden unter dir weg"
+      ],
+      "errors": [
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, Hüfte hoch."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m",
+      "progressions": [
+        "B-Skip",
+        "A-Switches"
+      ],
+      "variants": [
+        "Kniehebelauf (High Knees)"
+      ]
+    },
+    {
+      "name": "B-Skip",
+      "synonyms": "B-Skips, Pendelhopserlauf",
+      "short": "Wie A-Skip, zusätzlich den Unterschenkel nach vorn ausschwingen und das Bein aktiv nach unten-hinten ziehen.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Erweitert den A-Skip um das aktive Herunterziehen des Beins („Kratzen“). Das trainiert die hintere Oberschenkelmuskulatur in der Sprintbewegung und einen greifenden Fußaufsatz.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Wie beim A-Skip das Knie in die A-Position ziehen.",
+        "Aus der A-Position den Unterschenkel locker nach vorn ausschwingen.",
+        "Das gestreckte Bein aktiv nach unten-hinten ziehen und unter dem Körper auf den Vorfuß „kratzen“.",
+        "Mit dem Standbein der Hopser-Rhythmus wie beim A-Skip."
+      ],
+      "cues": [
+        "Schwing aus und kratz den Boden nach hinten",
+        "Fuß landet unter der Hüfte"
+      ],
+      "errors": [
+        "Bein wird nur ausgestreckt und fällt passiv herunter → aktiv nach unten-hinten ziehen.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, Hüfte hoch."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m"
+    },
+    {
+      "name": "A-Switches",
+      "synonyms": "A-Switch, A-Position Switches",
+      "short": "Aus der A-Position die Beine schnell wechseln, nur ein Fuß am Boden – nach jedem Wechsel ein Hopser auf dem Standbein.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Schult den schnellen Beinwechsel aus der A-Position, wie im Sprint: Ein Bein geht kraftvoll nach unten, das andere gleichzeitig nach oben – ohne dass beide Füße gleichzeitig auf dem Boden stehen.",
+      "steps": [
+        "Auf einem Bein in der A-Position stehen: Knie des Schwungbeins auf Hüfthöhe, Fußspitze angezogen, Ferse unter dem Knie; Standbein gestreckt, Oberkörper aufrecht.",
+        "Die Beine schnell wechseln: das hohe Bein aktiv nach unten unter den Körper, das Standbein gleichzeitig hoch in die A-Position.",
+        "Nach dem Wechsel ein kleiner Hopser auf dem neuen Standbein.",
+        "Dann der nächste Wechsel – Rhythmus: Wechsel, Hopser, Wechsel, Hopser.",
+        "Langsam nach vorn wandern."
+      ],
+      "cues": [
+        "Tausch die Beine wie eine Schere",
+        "Knie hoch, Zehen hoch"
+      ],
+      "errors": [
+        "Beide Füße stehen beim Wechsel kurz gleichzeitig am Boden → das hohe Bein schneller nach unten bringen.",
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, Hüfte hoch."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 10–20 m",
+      "variants": [
+        "Wall Drill Switches"
+      ]
+    },
+    {
+      "name": "Kniehebelauf (High Knees)",
+      "synonyms": "High Knees, Kniehebelauf, Skippings",
+      "short": "Schnelles Laufen auf der Stelle oder vorwärts mit hohen Knien und hoher Schrittfrequenz.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Trainiert schnelle Beinwechsel und Kniehub. Ein klassischer Drill zum Aufwärmen und für die Schrittfrequenz.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, auf dem Vorfuß.",
+        "Abwechselnd die Knie schnell auf Hüfthöhe ziehen.",
+        "Kurze Bodenkontakte, kleine Schritte, langsamer Raumgewinn nach vorn.",
+        "Arme schwingen schnell und kräftig mit."
+      ],
+      "cues": [
+        "Schnelle Füße, hohe Knie",
+        "Der Boden ist heiß"
+      ],
+      "errors": [
+        "Oberkörper lehnt nach hinten, Knie kommen nicht hoch → aufrecht bleiben, Knie aktiv ziehen.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Zu großer Raumgewinn, es wird Laufen → kleine Schritte, Fokus auf Frequenz."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 10–20 m"
+    },
+    {
+      "name": "Anfersen (Butt Kicks)",
+      "synonyms": "Butt Kicks, Anfersen, Heel Kicks",
+      "short": "Laufen mit schnellem Anziehen der Ferse Richtung Gesäß.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Schult das schnelle Anziehen des Schwungbeins nach dem Abdruck, das den Schritt kurz und schnell macht. Ein klassischer Aufwärm-Drill.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, auf dem Vorfuß.",
+        "Abwechselnd die Ferse schnell Richtung Gesäß ziehen.",
+        "Knie zeigt eher nach unten, kleine Schritte, hohe Frequenz.",
+        "Arme schwingen locker mit."
+      ],
+      "cues": [
+        "Ferse zum Po",
+        "Schnelle, kleine Schritte"
+      ],
+      "errors": [
+        "Oberkörper kippt nach vorn → aufrecht bleiben.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Zu langsam, es wird Joggen → Ferse aktiv und schnell hochziehen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m"
+    },
+    {
+      "name": "Fußgelenksarbeit (Ankle Dribbles)",
+      "synonyms": "Ankle Dribbles, Fußgelenksarbeit, Ankle Pops",
+      "short": "Kleine, schnelle Schritte nur über das Fußgelenk, Knie fast gestreckt, der Fuß rollt von Ballen zu Ballen.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Trainiert schnelle, federnde Fußkontakte und die Steifigkeit im Sprunggelenk – die Grundlage für einen schnellen Laufschritt.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, Knie fast gestreckt.",
+        "Abwechselnd die Ferse leicht anheben und den Fuß schnell wieder auf den Ballen setzen.",
+        "Kleine Schritte, nur wenige Zentimeter Raumgewinn pro Kontakt.",
+        "Arme schwingen schnell und locker mit."
+      ],
+      "cues": [
+        "Schnelle Füße, leise Füße",
+        "Tipp den Boden mit dem Ballen an"
+      ],
+      "errors": [
+        "Knie beugen sich stark → Beine fast gestreckt lassen, Bewegung aus dem Fußgelenk.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Zu große Schritte → kleiner und schneller."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 10–20 m",
+      "progressions": [
+        "Dribbles (low/mid/high)"
+      ]
+    },
+    {
+      "name": "Dribbles (low/mid/high)",
+      "synonyms": "Dribbles, Ankle/Calf/Knee Dribbles, Fußgelenksarbeit mit Höhe",
+      "short": "Wie Fußgelenksarbeit, aber der Fuß wird am Standbein entlang auf verschiedene Höhen gezogen: Knöchel (low), Wade (mid) oder Knie (high).",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Verbindet den schnellen Fußkontakt mit dem Hochziehen des Schwungbeins. Mit jeder Höhe nähert sich die Bewegung mehr dem echten Sprintschritt an.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Wie bei der Fußgelenksarbeit kleine, schnelle Schritte über den Ballen.",
+        "Den Fuß dabei am Standbein entlang hochziehen: low = Knöchel, mid = Wade, high = Knie.",
+        "Den Fuß aktiv wieder unter den Körper setzen.",
+        "Pro Strecke eine Höhe, von low nach high steigern."
+      ],
+      "cues": [
+        "Zieh den Fuß am Bein hoch wie an einer Leiter",
+        "Schnelle Füße"
+      ],
+      "errors": [
+        "Fuß wird nach hinten statt nach oben gezogen → am Standbein entlang hochziehen.",
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m pro Höhe"
+    },
+    {
+      "name": "Wall Drill (Wall March)",
+      "synonyms": "Wall Drill, Wall March, Wand-Drill Kniehub",
+      "short": "In Sprintschräglage an der Wand abwechselnd ein Knie hochziehen und halten – schult die Beschleunigungsposition.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "auf der Stelle",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die Spieler lernen die Körperposition beim Antritt: Körper schräg nach vorn, Knie vor, Fuß angezogen. An der Wand geht das in Ruhe und ohne Sturzgefahr.",
+      "steps": [
+        "An eine Wand stellen, Hände etwa auf Schulterhöhe an der Wand, Körper als gerade Linie schräg nach vorn gelehnt (ca. 45°), auf den Fußballen.",
+        "Ein Knie nach vorn-oben ziehen, Fußspitze angezogen, Ferse unter dem Knie.",
+        "1–2 Sekunden halten, dabei bleibt der Körper eine gerade Linie.",
+        "Bein abstellen und das andere hochziehen."
+      ],
+      "cues": [
+        "Mach dich lang wie ein Brett",
+        "Knie vor, Zehen hoch"
+      ],
+      "errors": [
+        "Hüfte knickt ein oder hängt durch → Körper von Kopf bis Fuß gerade, Gesäß anspannen.",
+        "Auf den Fersen stehen → Gewicht auf den Fußballen.",
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "5 pro Bein",
+      "progressions": [
+        "Wall Drill Switches"
+      ],
+      "variants": [
+        "Wall Drill Hüftstreckung"
+      ]
+    },
+    {
+      "name": "Wall Drill Switches",
+      "synonyms": "Wall Switches, Wall Drill Wechsel, Wand-Drill Beinwechsel",
+      "short": "In Sprintschräglage an der Wand die Beine schnell und kraftvoll wechseln – 1, 2 oder 3 Wechsel am Stück.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "wiederholt",
+        "Fortbewegung": "auf der Stelle",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ],
+        "Stufe": "Extensiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Trainiert den schnellen, kraftvollen Beinwechsel beim Antritt: Ein Bein drückt nach unten-hinten in den Boden, das andere kommt gleichzeitig nach vorn – bei stabiler Beschleunigungshaltung.",
+      "steps": [
+        "An eine Wand stellen, Hände etwa auf Schulterhöhe an der Wand, Körper als gerade Linie schräg nach vorn gelehnt (ca. 45°), auf den Fußballen.",
+        "Ein Knie in der Startposition oben halten.",
+        "Auf Kommando die Beine schnell wechseln: das obere Bein kraftvoll nach unten-hinten in den Boden, das andere nach vorn-oben.",
+        "Nach dem Wechsel kurz halten und die Position prüfen.",
+        "Steigern: 2 oder 3 Wechsel direkt hintereinander."
+      ],
+      "cues": [
+        "Stampf den Boden nach hinten weg",
+        "Bleib lang wie ein Brett"
+      ],
+      "errors": [
+        "Hüfte knickt beim Wechsel ein → Rumpf fest, Körper bleibt eine Linie.",
+        "Fuß setzt vor dem Körper auf → nach hinten unter die Hüfte drücken.",
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Serien à 1–3 Wechsel",
+      "variants": [
+        "A-Switches",
+        "Wall Drill Hüftstreckung"
+      ]
+    },
+    {
+      "name": "Wall Drill Hüftstreckung",
+      "synonyms": "Wall Drill Hip Extension, Hip Extension before Knee Extension, Wand-Drill Hüfte",
+      "short": "An der Wand die Hüfte nach hinten beugen und dann kraftvoll nach vorn strecken – Hüftstreckung vor Kniestreckung üben.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "auf der Stelle",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Beim Antritt kommt die Kraft zuerst aus der Hüfte, nicht aus dem Knie. Diese Übung schult genau diese Reihenfolge – Hüfte strecken, bevor das Knie streckt – für einen kraftvollen Abdruck.",
+      "steps": [
+        "An eine Wand stellen, Hände etwa auf Schulterhöhe an der Wand, Körper als gerade Linie schräg nach vorn gelehnt (ca. 45°), auf den Fußballen.",
+        "Ein Knie in die Startposition ziehen.",
+        "Die Hüfte leicht nach hinten schieben und beugen, Knie bleibt vorn.",
+        "Dann die Hüfte kraftvoll nach vorn strecken und das Bein über die Hüfte nach unten-hinten führen – erst Hüfte, dann Knie.",
+        "In der Endposition kurz halten, dann wiederholen. Danach das Bein wechseln."
+      ],
+      "cues": [
+        "Erst die Hüfte, dann das Knie",
+        "Schieb die Hüfte nach vorn zur Wand"
+      ],
+      "errors": [
+        "Bewegung kommt nur aus dem Knie → bewusst zuerst die Hüfte nach vorn bringen.",
+        "Hohlkreuz beim Strecken → Bauch fest, Gesäß anspannen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "5 pro Bein"
+    },
+    {
+      "name": "Wicket Runs",
+      "synonyms": "Minihürden-Lauf, Wickets, Mini Hurdle Runs",
+      "short": "Sprinten über flache Minihürden in festem Abstand – schult Schrittlänge, Haltung und Fußaufsatz bei hohem Tempo.",
+      "category": "Linear Speed",
+      "subcategory": "Maximalgeschwindigkeit",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Die Minihürden geben eine gleichmäßige Schrittlänge vor. Die Spieler laufen aufrecht, mit hohem Kniehub und aktivem Fußaufsatz – die Technik für hohe Geschwindigkeiten.",
+      "steps": [
+        "Nach 10–15 m Anlauf 6–10 flache Minihürden (ca. 15 cm) in gleichem Abstand aufstellen (je nach Spieler ca. 1,6–2,0 m).",
+        "Anlaufen und vor der ersten Hürde bereits nahe am Maximaltempo sein.",
+        "Über die Hürden sprinten, pro Zwischenraum ein Schritt.",
+        "Aufrecht bleiben, Knie hoch, Fuß aktiv unter dem Körper aufsetzen."
+      ],
+      "cues": [
+        "Lauf groß und stolz",
+        "Knie hoch, Zehen hoch"
+      ],
+      "errors": [
+        "Zu große Abstände, die Spieler springen über die Hürden → Abstand verkürzen.",
+        "Oberkörper lehnt nach hinten oder vorn → aufrecht laufen.",
+        "Fußspitze hängt nach unten → Fußspitze zum Schienbein ziehen."
+      ],
+      "safety": "Nur mit flachen, umfallenden Minihürden. Ausreichend Auslauf.",
+      "dose_unit": "Distanz",
+      "dose_sets": "3–4",
+      "dose_amount": "Hürdenstrecke ca. 15–20 m"
+    },
+    {
+      "name": "Falling Start",
+      "synonyms": "Falling Starts, Fallstart, Fall-Start",
+      "short": "Aus dem aufrechten Stand nach vorn fallen lassen und im letzten Moment explosiv lossprinten.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Bringt die Spieler automatisch in die richtige Schräglage für die Beschleunigung. Sie lernen, aus dieser Position kraftvoll die ersten Schritte zu machen.",
+      "steps": [
+        "Aufrecht stehen, Füße hüftbreit, auf den Fußballen.",
+        "Als gerade Linie nach vorn kippen lassen.",
+        "Im letzten Moment ein Bein nach vorn bringen und explosiv lossprinten.",
+        "10–15 m Beschleunigung, dann auslaufen."
+      ],
+      "cues": [
+        "Fall wie ein Baum, dann renn los",
+        "Drück den Boden nach hinten weg"
+      ],
+      "errors": [
+        "Hüfte knickt beim Fallen ein → Körper bleibt eine gerade Linie.",
+        "Erster Schritt zu groß, Fuß landet weit vorn → kurze, kraftvolle erste Schritte unter dem Körper."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "3–5",
+      "dose_amount": "10–15 m",
+      "variants": [
+        "Wall Drill (Wall March)"
+      ]
+    },
+    {
+      "name": "Sprunglauf (Bounding)",
+      "synonyms": "Bounding, Bounds, Sprunglauf",
+      "short": "Raumgreifende Laufsprünge von einem Bein aufs andere mit langer Flugphase und kraftvollem Abdruck.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "4",
+        "Equipment": [
+          "Hütchen"
+        ],
+        "Stufe": "Reaktiv",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ]
+      },
+      "why": "Übertreibt den Laufschritt: Jeder Abdruck ist maximal kraftvoll nach vorn. Das trainiert die Hüftstreckung und die Kraft, die für schnelle Antritte und hohe Geschwindigkeiten gebraucht wird.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aus einem lockeren Anlauf in große Laufsprünge wechseln.",
+        "Mit jedem Schritt kraftvoll nach vorn-oben abdrücken, das Schwungknie weit nach vorn treiben.",
+        "Lange Flugphase, auf dem Vorfuß unter dem Körper landen und sofort wieder abdrücken.",
+        "Arme schwingen kräftig im Gegentakt mit."
+      ],
+      "cues": [
+        "Spring von Stein zu Stein über einen Fluss",
+        "Treib das Knie nach vorn"
+      ],
+      "errors": [
+        "Zu flach, kaum Flugphase → etwas mehr nach oben abdrücken.",
+        "Fuß landet weit vor dem Körper und bremst → unter der Hüfte landen.",
+        "Landung auf der Ferse → auf dem Vorfuß unter dem Körper aufsetzen."
+      ],
+      "safety": "Intensiv: erst nach Hopserlauf auf Weite und guter Aufwärmung, wenige Durchgänge.",
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20–30 m",
+      "variants": [
+        "Hopserlauf auf Weite"
+      ]
+    }
+  ]
+}
