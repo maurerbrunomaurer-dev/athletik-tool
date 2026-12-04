@@ -1,0 +1,145 @@
+{
+  "exercises": [
+    {
+      "name": "Broad Jumps paused",
+      "synonyms": "Broad Jump, Standweitsprung, Weitsprung aus dem Stand mit Pause",
+      "short": "Weitsprung aus dem Stand mit kontrollierter Landung – vor jedem Sprung neu hinstellen und Schwung holen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert, mit beiden Beinen kraftvoll nach vorn abzuspringen und sicher zu landen – die Grundlage für explosive Antritte und Sprünge nach vorn.",
+      "steps": [
+        "Hüftbreit stehen, Arme locker.",
+        "Arme nach hinten schwingen, Hüfte nach hinten schieben und leicht in die Knie gehen.",
+        "Explosiv nach vorn-oben abspringen, Arme schwingen kräftig nach vorn.",
+        "Weich landen, Füße hüftbreit, Po nach hinten, Knie über den Fußspitzen, Oberkörper lang. Kurz halten.",
+        "Wieder ordentlich hinstellen und erst dann den nächsten Sprung machen."
+      ],
+      "cues": [
+        "Spring so weit, als müsstest du über einen Bach",
+        "Lande leise und friere ein"
+      ],
+      "errors": [
+        "Knie knicken bei der Landung nach innen → Knie über den Fußspitzen, lieber etwas kürzer springen.",
+        "Kein Armschwung, Sprung kommt nur aus den Beinen → Arme kräftig von hinten nach vorn-oben schwingen.",
+        "Landung zu aufrecht oder nach hinten fallen → Hüfte nach hinten, Oberkörper leicht nach vorn, Gewicht über den Füßen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5",
+      "progressions": [
+        "Double/Triple Broad Jumps"
+      ],
+      "regressions": [
+        "Hop Hop Stick"
+      ],
+      "variants": [
+        "Forward Bound + Stick"
+      ]
+    },
+    {
+      "name": "Double/Triple Broad Jumps",
+      "synonyms": "Double Broad Jump, Triple Broad Jump, Zwei- und Dreifach-Standweitsprung",
+      "short": "Zwei oder drei Weitsprünge direkt hintereinander, nach dem letzten sicher landen – Pause, dann die nächste Serie.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Jetzt muss die Landung direkt in den nächsten kraftvollen Absprung umgesetzt werden. Das trainiert, Schwung mitzunehmen und trotzdem stabil zu bleiben – wie bei mehreren explosiven Schritten hintereinander.",
+      "steps": [
+        "Hüftbreit stehen, mit Armschwung und Hüfte nach hinten Schwung holen.",
+        "Kraftvoll nach vorn springen.",
+        "Bei der Landung kurz einsinken und direkt den nächsten Sprung anschließen – insgesamt 2 oder 3 Sprünge.",
+        "Nach dem letzten Sprung sicher landen und halten: Weich landen, Füße hüftbreit, Po nach hinten, Knie über den Fußspitzen, Oberkörper lang.",
+        "Zurückgehen, neu hinstellen und die nächste Serie."
+      ],
+      "cues": [
+        "Nimm den Schwung in den nächsten Sprung mit",
+        "Beim letzten Sprung: lande und friere ein"
+      ],
+      "errors": [
+        "Knie knicken bei der Landung nach innen → Knie über den Fußspitzen, lieber etwas kürzer springen.",
+        "Zwischenlandung zu lang, der Schwung geht verloren → kurz einsinken, Arme sofort wieder nach vorn schwingen.",
+        "Letzte Landung nicht kontrolliert → lieber etwas kürzer springen, die Landung muss stehen."
+      ],
+      "safety": "Erst wenn einzelne Broad Jumps sicher gelandet werden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "2–4 Serien à 2–3 Sprünge",
+      "progressions": [
+        "Continuous Broad Jumps"
+      ]
+    },
+    {
+      "name": "Continuous Broad Jumps",
+      "synonyms": "Continuous Broad Jump, fortlaufende Standweitsprünge, Hüpfweitsprünge",
+      "short": "Mehr als drei Weitsprünge direkt hintereinander, jede Landung fließt in den nächsten Absprung.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerste Stufe der Broad Jumps: Über mehrere Sprünge hinweg Kraft, Rhythmus und Stabilität halten. Das baut Sprungkraft und Belastbarkeit für wiederholte explosive Aktionen auf.",
+      "steps": [
+        "Hüftbreit stehen, mit Armschwung Schwung holen.",
+        "Kraftvoll nach vorn springen, kurz einsinken und direkt weiterspringen.",
+        "Gleichmäßiger Rhythmus über 4 oder mehr Sprünge.",
+        "Nach dem letzten Sprung kontrolliert landen und halten."
+      ],
+      "cues": [
+        "Spring im Rhythmus, als würdest du über Steine im Bach springen",
+        "Arme schwingen wie ein Pendel mit"
+      ],
+      "errors": [
+        "Knie knicken bei der Landung nach innen → Knie über den Fußspitzen, lieber etwas kürzer springen.",
+        "Sprünge werden immer kürzer und die Landungen tiefer → weniger Sprünge pro Serie, Qualität vor Menge."
+      ],
+      "safety": "Sehr belastend: nur mit sicherer Landetechnik, wenige Serien, aufhören, wenn die Landungen unsauber werden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 Sprünge"
+    }
+  ]
+}
