@@ -1,0 +1,40 @@
+{
+  "exercises": [
+    {
+      "name": "Assisted Pogo Jumps",
+      "synonyms": "Band Assisted Pogos, Pogo Jumps mit Band-Unterstützung, Overspeed Pogos",
+      "short": "Pogo-Sprünge auf der Stelle, bei denen man sich an einem oben befestigten Band festhält, das einen Teil des Körpergewichts trägt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": ["vertikal"],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": ["Band"]
+      },
+      "why": "Das Band nimmt einen Teil des Körpergewichts ab. Dadurch fallen die Bodenkontakte noch kürzer und schneller aus, und die Füße lernen das richtige federnde Gefühl. Gut für Einsteiger, schwerere Spieler oder um gezielt an der Schnelligkeit der Kontakte zu arbeiten.",
+      "steps": [
+        "Ein Widerstandsband oben befestigen, z. B. an einer Klimmzugstange oder einem Rack.",
+        "Unter das Band stellen und es mit beiden Händen vor der Brust oder über dem Kopf greifen, sodass es leicht gespannt ist.",
+        "Hüftbreit auf dem Vorfuß stehen, Knie fast gestreckt.",
+        "Kleine, schnelle Pogo-Sprünge aus dem Fußgelenk – das Band hilft dabei nach oben.",
+        "Gleichmäßiger Takt, sofort nach der Landung wieder abspringen."
+      ],
+      "cues": ["Spring vom Boden weg, als wäre er heiß", "Lass dich vom Band nach oben ziehen"],
+      "errors": [
+        "Mit den Armen am Band hochziehen → Arme nur halten, die Sprünge kommen aus den Füßen.",
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt.",
+        "Band zu schwach oder zu locker, es hilft nicht → kürzer greifen oder ein stärkeres Band nehmen."
+      ],
+      "safety": "Band sicher befestigen und vorher auf Risse prüfen. Nicht loslassen, solange das Band gespannt ist.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20",
+      "variants": ["Pogo Jumps auf der Stelle"]
+    }
+  ]
+}
