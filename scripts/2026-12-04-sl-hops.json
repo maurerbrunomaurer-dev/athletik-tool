@@ -1,0 +1,41 @@
+{
+  "exercises": [
+    {
+      "name": "SL Hops vorwärts",
+      "synonyms": "Single Leg Hops, einbeinige Sprünge vorwärts, Hopserlauf einbeinig",
+      "short": "Einbeinige Sprünge nach vorn mit Knieeinsatz. Je nach Intensität Level 3 (rhythmisch, ca. 60 %) bis Level 5 (jeder Hop maximal hoch).",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": ["horizontal", "vertikal"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": ["Hütchen"]
+      },
+      "why": "Ein Bein muss den Körper immer wieder nach vorn und oben bringen und jede Landung allein abfangen. Das kräftigt Wade, Knie und Hüfte für Sprints und Absprünge im Spiel. Über die Intensität lässt sich die Übung vom lockeren Rhythmus-Training bis zur sehr harten Sprungkraft-Übung steigern.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 10 m, Start am ersten auf einem Bein.",
+        "Vom Vorfuß abspringen und mit dem Knie des Sprungbeins nach vorn-oben ziehen, die Arme schwingen gegengleich mit.",
+        "Auf demselben Bein landen und sofort wieder abspringen.",
+        "Intensität vorgeben: locker (ca. 60 %) = gleichmäßiger Rhythmus, Knie nur wenig anziehen. Voll = jeder Hop so hoch und kraftvoll wie möglich.",
+        "Bis zum zweiten Hütchen, dann Beinwechsel."
+      ],
+      "cues": ["Zieh das Knie Richtung Brust", "Kurzer Kontakt, dann sofort wieder hoch"],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Intensität rausnehmen.",
+        "Landung auf der Ferse, lange Kontakte → auf dem Vorfuß landen, lieber niedriger, dafür schneller springen.",
+        "Oberkörper fällt nach vorn → aufrecht bleiben, Arme aktiv mitschwingen."
+      ],
+      "safety": "Bei voller Intensität ist die Übung sehr belastend: nur wenige Hops, gute Vorbereitung durch beidbeinige und einbeinige Pogos.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10 m pro Bein",
+      "notes": "Level je nach Intensität 3–5 (im Tag steht 3 als Einstieg). Bei voller Intensität eher 4–6 Hops pro Bein statt Strecke.",
+      "regressions": ["SL Pogo Jumps vorwärts"]
+    }
+  ]
+}
