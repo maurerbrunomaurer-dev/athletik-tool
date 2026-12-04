@@ -1,0 +1,105 @@
+{
+  "exercises": [
+    {
+      "name": "SL Broad Jumps paused",
+      "synonyms": "Single Leg Broad Jump, einbeiniger Standweitsprung, Single Leg Broad Jump paused",
+      "short": "Einbeiniger Weitsprung aus dem Stand, auf demselben Bein kontrolliert landen – vor jedem Sprung neu hinstellen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Ein Bein muss den Körper maximal weit nach vorn bringen und die Landung allein abfangen. Das baut einbeinige Sprungkraft und Stabilität auf hohem Niveau auf – wie beim Absprung und Abbremsen auf einem Bein im Spiel.",
+      "steps": [
+        "Auf einem Bein stehen, Arme locker.",
+        "Arme nach hinten schwingen, Hüfte nach hinten schieben und leicht in die Knie gehen.",
+        "Explosiv nach vorn abspringen, Arme schwingen kräftig nach vorn.",
+        "Auf demselben Bein weich landen: Knie über der Fußspitze, Po nach hinten, Oberkörper lang und leicht nach vorn. 2 Sekunden halten.",
+        "Neu hinstellen, wiederholen und danach das Bein wechseln."
+      ],
+      "cues": [
+        "Spring so weit, als müsstest du über einen Bach",
+        "Lande auf einem Bein und friere ein"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Weite reduzieren, bis die Landung sofort steht.",
+        "Hüfte kippt zur Seite → Becken gerade halten, Gesäß anspannen."
+      ],
+      "safety": "Hohes Niveau: erst wenn Broad Jumps beidbeinig und einbeinige Landungen (SL Hop Hop Stick, Forward Bound + Stick) sicher sitzen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–4 pro Bein",
+      "regressions": [
+        "Broad Jumps paused"
+      ],
+      "progressions": [
+        "SL Broad Jumps continuous"
+      ]
+    },
+    {
+      "name": "SL Broad Jumps continuous",
+      "synonyms": "Double Single Leg Broad Jump, Single Leg Broad Jumps continuous, einbeinige Weitsprünge fortlaufend",
+      "short": "Zwei oder mehr einbeinige Weitsprünge direkt hintereinander, nach dem letzten kontrolliert auf demselben Bein landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "5",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerste Stufe der Broad Jumps: Ein Bein muss Landung und nächsten maximalen Absprung nach vorn verbinden. Anders als bei den SL Hops geht es hier um maximale Weite pro Sprung mit etwas längerem Bodenkontakt, nicht um einen schnellen Rhythmus.",
+      "steps": [
+        "Auf einem Bein stehen, mit Armschwung und Hüfte nach hinten Schwung holen.",
+        "Maximal weit nach vorn springen und auf demselben Bein landen.",
+        "Kurz einsinken und direkt den nächsten weiten Sprung anschließen – 2 Sprünge (Double) oder mehr.",
+        "Nach dem letzten Sprung kontrolliert landen und halten: Auf demselben Bein weich landen: Knie über der Fußspitze, Po nach hinten, Oberkörper lang und leicht nach vorn.",
+        "Danach das Bein wechseln."
+      ],
+      "cues": [
+        "Spring jedes Mal so weit wie möglich",
+        "Beim letzten Sprung: lande und friere ein"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Sprünge werden immer kürzer, Landungen wackeln → weniger Sprünge pro Serie, Qualität vor Menge."
+      ],
+      "safety": "Sehr hohes Niveau und sehr belastend: nur für erfahrene Spieler, wenige Serien.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "2–3 Sprünge pro Bein",
+      "regressions": [
+        "Continuous Broad Jumps"
+      ],
+      "variants": [
+        "SL Hops vorwärts"
+      ]
+    }
+  ]
+}
