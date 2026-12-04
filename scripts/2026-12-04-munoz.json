@@ -3,7 +3,7 @@
     {
       "name": "Munoz Drill 1–6",
       "synonyms": "Munoz Drill, Muñoz Drill, Munoz Drill 1-6, Retreating Zigzag Hops, Retreating Patterns of Power, Rückwärts-Zickzack im Raster",
-      "short": "Sehr schnelle beidbeinige Sprünge im Zickzack schräg nach hinten durch ein Bodenraster, am Ende mit einem Sprung zurück nach vorn – reaktiv in rückwärtsgerichteten Mustern.",
+      "short": "Sehr schnelle beidbeinige Sprünge im Zickzack durch 6 gedachte Felder schräg nach hinten (Feld 1 vorne links bis Feld 6 hinten rechts), dann mit einem Sprung zurück nach vorn – reaktiv in rückwärtsgerichteten Mustern.",
       "category": "Plyo, Jumps & Throws",
       "subcategory": "Sprünge (beidbeinig)",
       "tags": {
@@ -26,11 +26,11 @@
       },
       "why": "Im Spiel muss man oft schnell nach hinten-seitlich ausweichen oder zurücksetzen – zum Beispiel beim Verteidigen. Der Drill trainiert schnelle, kraftvolle Bodenkontakte in genau diesen rückwärtsgerichteten Bewegungsmustern („Retreating Patterns of Power“).",
       "steps": [
-        "Ein Raster auf den Boden kleben oder mit flachen Markierungen auslegen: zwei Reihen (links/rechts) mit mehreren Feldern nach hinten.",
-        "Vorne links starten, Knie leicht gebeugt, Gewicht auf dem Vorfuß.",
-        "Beidbeinig schräg nach rechts hinten springen, dann schräg nach links hinten, dann wieder rechts – im Zickzack Feld für Feld nach hinten.",
-        "Hinten rechts angekommen, mit einem Sprung zurück nach vorne links und das Zickzack erneut durchspringen, dann wieder nach vorn.",
-        "Gleich viele Durchgänge pro Seite: einmal vorne links starten, einmal vorne rechts."
+        "6 gedachte Felder vorstellen (bei Bedarf mit flachen Markierungen auslegen): abwechselnd links und rechts, jedes Feld ein Stück weiter hinten. Feld 1 liegt vorne links, Feld 6 ganz hinten rechts.",
+        "In Feld 1 starten, Knie leicht gebeugt, Gewicht auf dem Vorfuß.",
+        "Beidbeinig im Zickzack von Feld zu Feld springen: 1 → 2 (schräg rechts hinten) → 3 (schräg links hinten) → 4 → 5 → 6.",
+        "Aus Feld 6 mit einem Sprung zurück nach vorne in Feld 1 und das Zickzack direkt noch einmal durchspringen.",
+        "Gleich viele Durchgänge pro Seite: einmal vorne links starten, einmal gespiegelt vorne rechts."
       ],
       "cues": [
         "Der Boden ist heiß – sofort wieder weg",
