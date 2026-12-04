@@ -1,0 +1,53 @@
+{
+  "exercises": [
+    {
+      "name": "Munoz Drill",
+      "synonyms": "Muñoz Drill, Retreating Zigzag Hops, Retreating Patterns of Power, Rückwärts-Zickzack im Raster",
+      "short": "Sehr schnelle beidbeinige Sprünge im Zickzack schräg nach hinten durch ein Bodenraster, am Ende mit einem Sprung zurück nach vorn – reaktiv in rückwärtsgerichteten Mustern.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "lateral",
+          "horizontal",
+          "multidirektional"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Im Spiel muss man oft schnell nach hinten-seitlich ausweichen oder zurücksetzen – zum Beispiel beim Verteidigen. Der Drill trainiert schnelle, kraftvolle Bodenkontakte in genau diesen rückwärtsgerichteten Bewegungsmustern („Retreating Patterns of Power“).",
+      "steps": [
+        "Ein Raster auf den Boden kleben oder mit flachen Markierungen auslegen: zwei Reihen (links/rechts) mit mehreren Feldern nach hinten.",
+        "Vorne links starten, Knie leicht gebeugt, Gewicht auf dem Vorfuß.",
+        "Beidbeinig schräg nach rechts hinten springen, dann schräg nach links hinten, dann wieder rechts – im Zickzack Feld für Feld nach hinten.",
+        "Hinten rechts angekommen, mit einem Sprung zurück nach vorne links und das Zickzack erneut durchspringen, dann wieder nach vorn.",
+        "Gleich viele Durchgänge pro Seite: einmal vorne links starten, einmal vorne rechts."
+      ],
+      "cues": [
+        "Der Boden ist heiß – sofort wieder weg",
+        "Bleib tief und mit dem Gewicht vorne"
+      ],
+      "errors": [
+        "Lange Bodenkontakte, Fersen setzen auf → auf dem Vorfuß bleiben, kleine schnelle Sprünge.",
+        "Gewicht nach hinten, man fällt rückwärts → Oberkörper leicht nach vorn, Hüfte über den Füßen.",
+        "Felder werden verfehlt oder Sprünge zu groß → Raster kleiner, Tempo vor Weite."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3 Durchgänge pro Seite",
+      "variants": [
+        "Reverse V-Jumps",
+        "V-Jumps"
+      ]
+    }
+  ]
+}
