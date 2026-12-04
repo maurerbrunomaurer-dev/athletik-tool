@@ -1,0 +1,58 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Bound to Forward Hop",
+      "synonyms": "Lateral Bound to Forward Hop, Seitsprung in Vorwärtshop, Lateral to Linear Bound",
+      "short": "Seitlich von einem Bein aufs andere springen und ohne Pause mit einem längeren Bodenkontakt direkt auf demselben Bein nach vorn hoppen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral",
+          "horizontal",
+          "multidirektional"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Genau wie beim Richtungswechsel im Spiel: Das seitliche Momentum muss abgefangen und in eine Beschleunigung nach vorn umgelenkt werden. Die Spieler lernen, die seitliche Kraft auf einem Bein zu kontrollieren und direkt in einen kraftvollen Abdruck nach vorn umzuwandeln.",
+      "steps": [
+        "Auf dem linken Bein stehen, leicht in die Knie gehen.",
+        "Kraftvoll komplett seitlich nach rechts abspringen und auf dem rechten Bein landen.",
+        "Bei der Landung einsinken und das seitliche Momentum abfangen – keine Pause, aber ein bewusst längerer Bodenkontakt.",
+        "Aus diesem Kontakt direkt kraftvoll nach vorn abspringen und wieder auf dem rechten Bein landen.",
+        "Die Landung kontrolliert halten, zurück zum Start und wiederholen – danach die andere Seite (rechts ab, links landen, links nach vorn)."
+      ],
+      "cues": [
+        "Fang seitlich ab, dann schieß nach vorn",
+        "Das Knie zeigt bei der Landung zur Fußspitze"
+      ],
+      "errors": [
+        "Das Knie knickt bei der seitlichen Landung nach innen → Knie über der Fußspitze, kürzer springen.",
+        "Pause nach der seitlichen Landung, der Schwung geht verloren → direkt aus dem Einsinken nach vorn abdrücken.",
+        "Oberkörper kippt zur Seite und zieht nach außen → Brust aufrecht, Hüfte über dem Standbein, erst dann nach vorn."
+      ],
+      "safety": "Erst wenn Lateral Bound + Stick und Forward Bound + Stick sicher stehen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–3",
+      "dose_amount": "ca. 6 pro Seite",
+      "regressions": [
+        "Lateral Bound + Stick"
+      ],
+      "variants": [
+        "Skater Jumps",
+        "Forward Bound + Stick"
+      ]
+    }
+  ]
+}
