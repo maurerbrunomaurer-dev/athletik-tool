@@ -1,0 +1,47 @@
+{
+  "exercises": [
+    {
+      "name": "Rapid Hip Flips on a Line",
+      "synonyms": "Hip Flips, Wrap Hip Flips, Hip Flips rückwärts, Hüftwechsel rückwärts auf der Linie, PJF Hip Flips",
+      "short": "Rückwärts entlang einer Linie bewegen und dabei die Hüfte mit schnellen kleinen Schritten ständig von einer Seite zur anderen drehen, die Brust bleibt möglichst nach vorn.",
+      "category": "COD & Agility",
+      "subcategory": "Shuffle/Crossover",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "rotatorisch"
+        ],
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Schult das schnelle Öffnen und Drehen der Hüfte, während der Oberkörper zur Situation gerichtet bleibt – wie beim Rückwärtsbewegen und Abdecken eines Gegenspielers. Wer die Hüfte schnell umdrehen kann, reagiert in jede Richtung schneller (bekannt u. a. von Paul Fabritz / PJF Performance).",
+      "steps": [
+        "Eine Linie von 10–15 m markieren (Hütchen am Anfang und Ende).",
+        "Am Start mit dem Rücken zur Laufrichtung auf der Linie stehen, leicht gebeugte athletische Position, Brust nach vorn.",
+        "Rückwärts entlang der Linie bewegen und dabei die Hüfte schnell zur einen Seite drehen …",
+        "… und sofort zur anderen Seite – mit schnellen, kleinen Schritten, die Füße bleiben nah an der Linie.",
+        "Die Brust zeigt möglichst die ganze Zeit nach vorn, nur Hüfte und Beine drehen."
+      ],
+      "cues": [
+        "Die Hüfte dreht, die Brust bleibt",
+        "Schnelle, kleine Schritte – wie auf heißem Boden"
+      ],
+      "errors": [
+        "Der ganze Oberkörper dreht mit → Brust bewusst nach vorn halten, nur die Hüfte wechselt.",
+        "Große, langsame Schritte → Schritte klein und schnell, Füße nah an der Linie.",
+        "Aufrecht und steif → leicht in den Knien bleiben, Gewicht auf den Fußballen."
+      ],
+      "social": "einzeln",
+      "intensity": "mittel",
+      "dose_unit": "Distanz",
+      "dose_sets": "2",
+      "dose_amount": "2 × 10–15 m",
+      "variants": [
+        "Lateral Run 5–10 m hin und zurück"
+      ]
+    }
+  ]
+}
