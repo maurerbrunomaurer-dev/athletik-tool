@@ -1,0 +1,53 @@
+{
+  "exercises": [
+    {
+      "name": "Dreh-dich-weg-Fangspiel zu dritt",
+      "synonyms": "3er-Fangspiel, Hip Turn Fangspiel, Antrittsspiel zu dritt, Wer ist Fänger",
+      "short": "Drei Spieler nebeneinander: Der mittlere dreht sich mit einem 90°-Sprung zu einem Partner – der wird zum Fänger –, dreht sich dann weg und sprintet zur Ziellinie, der Fänger versucht ihn zu erwischen.",
+      "category": "Linear Speed",
+      "subcategory": "Beschleunigung",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "rotatorisch"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "einzeln (mit Stopp)",
+        "Fortbewegung": "in Bewegung",
+        "Format": "spielerisch",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Der mittlere Spieler übt, die Hüfte schnell zu drehen und aus der Drehung explosiv anzutreten. Die äußeren Spieler müssen aufmerksam sein und blitzschnell reagieren, wenn sie zum Fänger werden. Antritt und Reaktion im Wettkampfcharakter – mit viel Spaß, ideal für jüngere Spieler.",
+      "steps": [
+        "Drei Spieler stehen nebeneinander mit etwa 1–2 m Abstand, Blick nach vorn. Ziellinien links und rechts in ca. 10–15 m Entfernung mit Hütchen markieren.",
+        "Der mittlere Spieler entscheidet frei: Er macht einen 90°-Sprung und dreht sich damit zu einem der beiden Außenspieler – dieser ist jetzt der Fänger.",
+        "Direkt danach dreht sich der mittlere Spieler weg und sprintet zur Ziellinie auf der anderen Seite.",
+        "Der Fänger reagiert sofort und versucht, ihn vor der Linie abzuschlagen.",
+        "Rollen tauschen, bis jeder mehrmals in der Mitte war."
+      ],
+      "cues": [
+        "Dreh die Hüfte und explodier weg",
+        "Außen: bleib wach, du kannst jederzeit dran sein"
+      ],
+      "errors": [
+        "Der mittlere Spieler läuft schon los, bevor die Drehung klar ist → erst deutlich zum Fänger öffnen, dann wegdrehen.",
+        "Außenspieler stehen aufrecht und unaufmerksam → in athletischer Position bereitstehen, Gewicht auf den Fußballen.",
+        "Beim Wegdrehen ein großer Bogen statt eines schnellen Antritts → Hüfte schnell drehen, kurze kraftvolle erste Schritte."
+      ],
+      "players_min": 3,
+      "players_max": 30,
+      "social": "Kleingruppe",
+      "intensity": "hoch",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "3–4 Durchgänge pro Spieler in der Mitte",
+      "variants": [
+        "Rapid Hip Flips on a Line",
+        "Start aus verschiedenen Sitz- und Liegepositionen"
+      ]
+    }
+  ]
+}
