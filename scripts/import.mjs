@@ -209,7 +209,15 @@ for (const p of ok) {
   for (const t of p.links.regressions) linkRows.push({ from_id: idByName.get(norm(t)), to_id: p.id, kind: "progression" });
   for (const t of p.links.variants) linkRows.push({ from_id: p.id, to_id: idByName.get(norm(t)), kind: "variant" });
 }
-const valid = linkRows.filter((l) => l.from_id && l.to_id && l.from_id !== l.to_id);
+// Varianten gelten in beide Richtungen → "A↔B" nur einmal speichern, auch wenn beide Übungen sich nennen
+const seen = new Set();
+const valid = linkRows.filter((l) => {
+  if (!l.from_id || !l.to_id || l.from_id === l.to_id) return false;
+  const key = l.kind === "variant" ? [l.from_id, l.to_id].sort().join("|") + "|v" : `${l.from_id}|${l.to_id}|p`;
+  if (seen.has(key)) return false;
+  seen.add(key);
+  return true;
+});
 if (valid.length) {
   const r = await sb.from("exercise_links").upsert(valid, { ignoreDuplicates: true });
   if (r.error) throw new Error(`Verknüpfungen: ${r.error.message}`);

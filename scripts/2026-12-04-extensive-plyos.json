@@ -1,0 +1,183 @@
+{
+  "exercises": [
+    {
+      "name": "Zickzack-Hops vorwärts und rückwärts",
+      "synonyms": "Zigzag Hops Forward Backward, Zickzack-Sprünge",
+      "short": "Beidbeinige kleine Sprünge im Zickzack 5 m nach vorn und rückwärts wieder zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "lateral"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Füße und Sprunggelenke lernen, viele kleine Landungen locker und federnd abzufangen. Das ist die Grundlage für alle schnelleren und höheren Sprünge später und macht die Gelenke robuster.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 5 m aufstellen, Start am ersten Hütchen.",
+        "Beidbeinig in kleinen Sprüngen schräg nach vorn springen, immer abwechselnd nach links und nach rechts (Zickzack).",
+        "Am zweiten Hütchen stehen bleiben, nicht umdrehen.",
+        "Rückwärts im Zickzack zum Start zurückspringen.",
+        "Die ganze Zeit locker und gleichmäßig bleiben, kein Sprung muss weit sein."
+      ],
+      "cues": [
+        "Sei leise wie eine Katze",
+        "Spring vom Boden weg, als wäre er heiß"
+      ],
+      "errors": [
+        "Laute, schwere Landungen auf der ganzen Sohle → auf dem Vorfuß landen, Knie nur leicht beugen.",
+        "Sprünge werden zu groß und langsam → kleiner springen, dafür schneller und gleichmäßig."
+      ],
+      "safety": "Rückwärts nur mit freiem Raum hinter sich. Mit wenigen Wiederholungen beginnen, die Waden ermüden schnell.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück",
+      "variants": [
+        "Vor-Zurück-Hops mit Seitwärtsbewegung"
+      ]
+    },
+    {
+      "name": "Vor-Zurück-Hops mit Seitwärtsbewegung",
+      "synonyms": "Line Hops Forward Backward Travelling Sideways, Linienhops vor-zurück seitlich",
+      "short": "Beidbeinig über eine gedachte Linie vor und zurück springen und dabei seitlich 5 m hin und wieder zurück wandern.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "lateral"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Trainiert kurze, federnde Bodenkontakte und gleichzeitig die Kontrolle, sich dabei seitlich zu bewegen. Das bereitet Füße und Knie auf schnelle Richtungswechsel im Spiel vor.",
+      "steps": [
+        "Vor einer gedachten Linie stehen, ein Hütchen 5 m seitlich als Ziel.",
+        "Beidbeinig über die Linie nach vorn und sofort wieder zurück springen.",
+        "Bei jedem Sprung ein kleines Stück seitlich in Richtung Hütchen wandern.",
+        "Am Hütchen die Richtung wechseln und genauso zur anderen Seite zurück."
+      ],
+      "cues": [
+        "Berühr den Boden nur ganz kurz",
+        "Bleib mit der Brust zur Linie"
+      ],
+      "errors": [
+        "Lange Bodenkontakte, Fersen setzen auf → auf dem Vorfuß bleiben, schneller abspringen.",
+        "Oberkörper dreht mit in die Laufrichtung → Hüfte und Brust bleiben nach vorn gerichtet."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück",
+      "variants": [
+        "Zickzack-Hops vorwärts und rückwärts"
+      ]
+    },
+    {
+      "name": "Pendel-Hops vorwärts und rückwärts",
+      "synonyms": "Forward Backward Hops, 2 vor 1 zurück, Shuttle Hops",
+      "short": "Abwechselnd ein Sprung nach vorn und ein kürzerer zurück, so geht es langsam vorwärts – danach genauso rückwärts zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Der ständige Wechsel zwischen vorwärts und rückwärts schult Rhythmus und Gleichgewicht. Die Spieler lernen, in beide Richtungen sauber abzubremsen und sofort wieder abzuspringen.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 5 m, Start am ersten.",
+        "Beidbeinig einen Sprung nach vorn, dann einen etwas kürzeren Sprung zurück.",
+        "Immer im Wechsel weiter, so geht es Stück für Stück nach vorn bis zum zweiten Hütchen.",
+        "Zurück genauso, nur umgekehrt: der Sprung rückwärts ist jetzt länger als der nach vorn.",
+        "Die Bodenkontakte bleiben gleichmäßig kurz, wie ein Pendel."
+      ],
+      "cues": [
+        "Spring im Takt wie ein Pendel",
+        "Kurzer Kontakt, dann sofort wieder weg"
+      ],
+      "errors": [
+        "Rhythmus bricht ab, Pausen zwischen den Sprüngen → kleinere Sprünge, gleichmäßiger Takt.",
+        "Beim Rückwärtsspringen nach hinten fallen → Gewicht über dem Vorfuß lassen, Oberkörper leicht nach vorn."
+      ],
+      "safety": "Freien Raum hinter sich lassen, vor allem auf dem Rückweg.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück",
+      "variants": [
+        "Pendel-Hops seitlich"
+      ]
+    },
+    {
+      "name": "Pendel-Hops seitlich",
+      "synonyms": "Lateral Shuttle Hops, Links-Rechts-Sprünge mit Raumgewinn",
+      "short": "Abwechselnd ein Sprung nach rechts und ein kürzerer nach links, so geht es langsam seitwärts – am Hütchen genauso zurück.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Seitliche Sprünge kräftigen Sprunggelenke und Knie für Seitwärtsbewegungen, wie sie im Spiel ständig vorkommen. Der Wechsel zwischen weitem und kurzem Sprung schult Kontrolle und Rhythmus.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand von etwa 5 m, Start am ersten.",
+        "Beidbeinig einen Sprung nach rechts, dann einen etwas kürzeren nach links.",
+        "Im Wechsel weiter, so geht es langsam nach rechts bis zum zweiten Hütchen.",
+        "Dort umkehren: Jetzt ist der Sprung nach links länger, und es geht langsam zurück nach links.",
+        "Brust und Blick bleiben die ganze Zeit nach vorn."
+      ],
+      "cues": [
+        "Lande leise und spring sofort weiter",
+        "Bleib mit der Brust nach vorn"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, kleinere Sprünge.",
+        "Füße landen nacheinander statt gleichzeitig → beide Füße zusammen, wie auf einer Feder."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück",
+      "variants": [
+        "Pendel-Hops vorwärts und rückwärts"
+      ]
+    }
+  ]
+}
