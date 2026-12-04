@@ -1,0 +1,196 @@
+{
+  "exercises": [
+    {
+      "name": "Pogo Jumps links-rechts auf der Stelle",
+      "synonyms": "Lateral Pogos in place, Side-to-Side Pogos, Pogos seitlich über die Linie",
+      "short": "Kleine Pogo-Sprünge über eine gedachte Linie nach links und rechts, ohne sich fortzubewegen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "lateral"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Wie normale Pogos trainiert die Übung federnde Füße und Waden, jetzt aber mit seitlichem Wechsel. Das bereitet Sprunggelenke auf seitliche Belastungen und schnelle Seitwärtsbewegungen im Spiel vor.",
+      "steps": [
+        "Neben einer gedachten Linie stehen, Füße hüftbreit, Gewicht auf dem Vorfuß, Knie fast gestreckt.",
+        "Klein und schnell seitlich über die Linie springen.",
+        "Sofort wieder zurück springen – immer links, rechts im Wechsel.",
+        "Brust bleibt nach vorn, die Sprünge kommen aus dem Fußgelenk."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Bleib mit der Brust nach vorn"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Sprünge werden zu breit, der Takt geht verloren → nur knapp über die Linie springen, Tempo halten."
+      ],
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20",
+      "variants": [
+        "Pogo Jumps auf der Stelle",
+        "Pogo Jumps vor-zurück auf der Stelle"
+      ]
+    },
+    {
+      "name": "Pogo Jumps vor-zurück auf der Stelle",
+      "synonyms": "Forward Backward Pogos in place, Pogos vor und zurück über die Linie",
+      "short": "Kleine Pogo-Sprünge über eine gedachte Linie nach vorn und zurück, ohne sich fortzubewegen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Wie normale Pogos trainiert die Übung federnde Füße und Waden, jetzt mit Wechsel nach vorn und hinten. Das schult zusätzlich Gleichgewicht und kurze Bodenkontakte in beide Richtungen.",
+      "steps": [
+        "Vor einer gedachten Linie stehen, Füße hüftbreit, Gewicht auf dem Vorfuß, Knie fast gestreckt.",
+        "Klein und schnell nach vorn über die Linie springen.",
+        "Sofort wieder zurück springen – immer vor, zurück im Wechsel.",
+        "Die Sprünge kommen aus dem Fußgelenk, der Oberkörper bleibt ruhig."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Berühr den Boden nur ganz kurz"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Beim Zurückspringen nach hinten fallen → Gewicht über dem Vorfuß lassen, Oberkörper leicht nach vorn."
+      ],
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20",
+      "variants": [
+        "Pogo Jumps auf der Stelle",
+        "Vor-Zurück-Hops mit Seitwärtsbewegung"
+      ]
+    },
+    {
+      "name": "SL Pogo Jumps links-rechts auf der Stelle",
+      "synonyms": "Single Leg Lateral Pogos in place, einbeinige Pogos",
+      "short": "Einbeinige Pogo-Sprünge über eine gedachte Linie nach links und rechts, ohne sich fortzubewegen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "lateral"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Version: Ein Fuß muss allein federn und die Richtungswechsel abfangen. Das macht Sprunggelenk und Knie stabiler für einbeinige Landungen im Spiel.",
+      "steps": [
+        "Auf einem Bein neben einer gedachten Linie stehen, Gewicht auf dem Vorfuß.",
+        "Klein und schnell seitlich über die Linie springen und sofort zurück.",
+        "Immer links, rechts im Wechsel, Brust bleibt nach vorn.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprünge kleiner machen.",
+        "Oberkörper kippt zur Seite → Brust aufrecht, Arme helfen beim Ausbalancieren."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10–15 pro Bein",
+      "regressions": [
+        "Pogo Jumps links-rechts auf der Stelle"
+      ],
+      "variants": [
+        "SL Pogo Jumps auf der Stelle",
+        "SL Pogo Jumps vor-zurück auf der Stelle"
+      ]
+    },
+    {
+      "name": "SL Pogo Jumps vor-zurück auf der Stelle",
+      "synonyms": "Single Leg Forward Backward Pogos in place, einbeinige Pogos",
+      "short": "Einbeinige Pogo-Sprünge über eine gedachte Linie nach vorn und zurück, ohne sich fortzubewegen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Version: Ein Fuß muss allein federn und die Richtungswechsel abfangen. Das macht Sprunggelenk und Knie stabiler für einbeinige Landungen im Spiel.",
+      "steps": [
+        "Auf einem Bein vor einer gedachten Linie stehen, Gewicht auf dem Vorfuß.",
+        "Klein und schnell nach vorn über die Linie springen und sofort zurück.",
+        "Immer vor, zurück im Wechsel, der Oberkörper bleibt ruhig.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprünge kleiner machen."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 10–15 pro Bein",
+      "regressions": [
+        "Pogo Jumps vor-zurück auf der Stelle"
+      ],
+      "variants": [
+        "SL Pogo Jumps auf der Stelle",
+        "SL Vor-Zurück-Hops mit Seitwärtsbewegung"
+      ]
+    }
+  ]
+}
