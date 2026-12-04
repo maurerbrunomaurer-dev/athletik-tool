@@ -1,0 +1,207 @@
+{
+  "exercises": [
+    {
+      "name": "Tuck Jumps auf der Stelle",
+      "synonyms": "Tuck Jumps, Hocksprünge, Taktjumps",
+      "short": "Wiederholte explosive Sprünge auf der Stelle, bei denen die Knie in der Luft zur Brust gezogen werden – mit kurzem Bodenkontakt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Eine intensive reaktive Sprungübung: kurz landen, explosiv hoch und die Knie zur Brust ziehen. Das trainiert, die Landeenergie sofort in einen kraftvollen Absprung umzusetzen – wichtig für Kopfballduelle, Sprints und Antritte.",
+      "steps": [
+        "Hüftbreit stehen, Gewicht auf dem Vorfuß.",
+        "Mit Armschwung explosiv nach oben springen.",
+        "In der Luft beide Knie Richtung Brust ziehen.",
+        "Beine vor der Landung wieder strecken, auf dem Vorfuß landen und sofort wieder abspringen.",
+        "Jede Wiederholung so hoch wie möglich, der Bodenkontakt bleibt kurz."
+      ],
+      "cues": [
+        "Zieh die Knie zur Brust",
+        "Spring vom Boden weg, als wäre er heiß"
+      ],
+      "errors": [
+        "Landung auf der Ferse oder tief in die Knie, langer Bodenkontakt → auf dem Vorfuß landen und sofort wieder hoch, wie vom heißen Boden.",
+        "Knie werden nicht angezogen, stattdessen kippt der Oberkörper nach vorn → aufrecht bleiben, die Knie kommen zur Brust, nicht die Brust zu den Knien."
+      ],
+      "safety": "Nur mit sauberer Landetechnik und nach Vorbereitung durch extensive Sprünge. Wenige, dafür hochwertige Wiederholungen – aufhören, wenn die Kontakte länger werden.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "2–3",
+      "dose_amount": "5–8",
+      "regressions": [
+        "Pogo Jumps auf der Stelle"
+      ],
+      "variants": [
+        "Tuck Jumps vorwärts"
+      ]
+    },
+    {
+      "name": "Tuck Jumps vorwärts",
+      "synonyms": "Tuck Jumps forward, Hocksprünge vorwärts, Taktjumps vorwärts",
+      "short": "Wiederholte explosive Hocksprünge mit leichtem Raumgewinn nach vorn – Knie zur Brust, kurzer Bodenkontakt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Eine intensive reaktive Sprungübung: kurz landen, explosiv hoch und die Knie zur Brust ziehen. Das trainiert, die Landeenergie sofort in einen kraftvollen Absprung umzusetzen – wichtig für Kopfballduelle, Sprints und Antritte.",
+      "steps": [
+        "Hüftbreit am Start stehen, Gewicht auf dem Vorfuß.",
+        "Mit Armschwung explosiv nach oben und leicht nach vorn springen.",
+        "In der Luft beide Knie Richtung Brust ziehen.",
+        "Auf dem Vorfuß landen und sofort den nächsten Sprung anschließen.",
+        "Die Höhe ist wichtiger als die Weite – nur wenig Raumgewinn pro Sprung."
+      ],
+      "cues": [
+        "Zieh die Knie zur Brust",
+        "Hoch vor weit"
+      ],
+      "errors": [
+        "Landung auf der Ferse oder tief in die Knie, langer Bodenkontakt → auf dem Vorfuß landen und sofort wieder hoch, wie vom heißen Boden.",
+        "Knie werden nicht angezogen, stattdessen kippt der Oberkörper nach vorn → aufrecht bleiben, die Knie kommen zur Brust, nicht die Brust zu den Knien.",
+        "Sprünge werden flach und weit → Ziel ist Höhe, nur ein kleines Stück nach vorn."
+      ],
+      "safety": "Nur mit sauberer Landetechnik und nach Vorbereitung durch extensive Sprünge. Aufhören, wenn die Kontakte länger werden.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "2–3",
+      "dose_amount": "5–8",
+      "regressions": [
+        "Pogo Jumps vorwärts"
+      ],
+      "variants": [
+        "Tuck Jumps auf der Stelle"
+      ]
+    },
+    {
+      "name": "SL Tuck Jumps auf der Stelle",
+      "synonyms": "Single Leg Tuck Jumps, einbeinige Hocksprünge",
+      "short": "Explosive einbeinige Sprünge auf der Stelle, Knie in der Luft zur Brust ziehen, kurzer Bodenkontakt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "5",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die härteste Stufe der Tuck Jumps: Ein Bein muss Landung und explosiven Absprung allein schaffen. Sehr wirksam für einbeinige Sprungkraft und Stabilität, aber auch sehr belastend.",
+      "steps": [
+        "Auf einem Bein stehen, Gewicht auf dem Vorfuß.",
+        "Mit Armschwung explosiv nach oben springen.",
+        "In der Luft das Knie des Sprungbeins (und das freie Knie) Richtung Brust ziehen.",
+        "Auf demselben Bein auf dem Vorfuß landen und sofort wieder abspringen.",
+        "Danach Beinwechsel."
+      ],
+      "cues": [
+        "Zieh das Knie zur Brust",
+        "Lande leise und spring sofort wieder"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprunghöhe reduzieren.",
+        "Landung auf der Ferse oder tief in die Knie, langer Bodenkontakt → auf dem Vorfuß landen und sofort wieder hoch, wie vom heißen Boden.",
+        "Knie werden nicht angezogen, stattdessen kippt der Oberkörper nach vorn → aufrecht bleiben, die Knie kommen zur Brust, nicht die Brust zu den Knien."
+      ],
+      "safety": "Sehr intensiv: nur für Spieler, die beidbeinige Tuck Jumps und einbeinige Pogos sicher beherrschen. Nur wenige Wiederholungen pro Bein.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Bein",
+      "regressions": [
+        "Tuck Jumps auf der Stelle",
+        "SL Pogo Jumps auf der Stelle"
+      ],
+      "variants": [
+        "SL Tuck Jumps vorwärts"
+      ]
+    },
+    {
+      "name": "SL Tuck Jumps vorwärts",
+      "synonyms": "Single Leg Tuck Jumps forward, einbeinige Hocksprünge vorwärts",
+      "short": "Explosive einbeinige Hocksprünge mit leichtem Raumgewinn nach vorn, Knie zur Brust, kurzer Bodenkontakt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "5",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die härteste Stufe der Tuck Jumps: Ein Bein muss Landung und explosiven Absprung allein schaffen. Sehr wirksam für einbeinige Sprungkraft und Stabilität, aber auch sehr belastend.",
+      "steps": [
+        "Auf einem Bein am Start stehen, Gewicht auf dem Vorfuß.",
+        "Mit Armschwung explosiv nach oben und leicht nach vorn springen.",
+        "In der Luft das Knie Richtung Brust ziehen.",
+        "Auf demselben Bein landen und sofort den nächsten Sprung anschließen.",
+        "Danach Beinwechsel."
+      ],
+      "cues": [
+        "Zieh das Knie zur Brust",
+        "Hoch vor weit"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, Sprunghöhe reduzieren.",
+        "Landung auf der Ferse oder tief in die Knie, langer Bodenkontakt → auf dem Vorfuß landen und sofort wieder hoch, wie vom heißen Boden.",
+        "Sprünge werden flach und weit → Ziel ist Höhe, nur ein kleines Stück nach vorn."
+      ],
+      "safety": "Sehr intensiv: nur für Spieler, die beidbeinige Tuck Jumps und einbeinige Hops sicher beherrschen. Nur wenige Wiederholungen pro Bein.",
+      "dose_unit": "Kontakte",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Bein",
+      "regressions": [
+        "Tuck Jumps vorwärts",
+        "SL Hops vorwärts"
+      ],
+      "variants": [
+        "SL Tuck Jumps auf der Stelle"
+      ]
+    }
+  ]
+}
