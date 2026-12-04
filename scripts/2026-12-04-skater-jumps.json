@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "name": "Skater Jump + Stick",
+      "synonyms": "Skater Jumps mit Stabilisieren, Skater Stick, Eisschnellläufer-Sprünge mit Halten",
+      "short": "Seitlich von einem Bein aufs andere springen, kontrolliert halten, dann zurück auf das erste Bein springen und wieder halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, seitlich kraftvoll abzuspringen und auf dem anderen Bein sofort stabil zu landen – und das in beide Richtungen direkt hintereinander. Das bereitet auf Richtungswechsel und Ausweichbewegungen im Spiel vor und schützt Knie und Sprunggelenk.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand der gewünschten Sprungweite, auf dem linken Bein am linken Hütchen stehen.",
+        "Mit Armschwung nach rechts abspringen und auf dem rechten Bein landen.",
+        "In der tiefen Skater-Position halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein) – 2 Sekunden.",
+        "Vom rechten Bein zurück nach links springen, auf dem linken Bein landen und wieder 2 Sekunden halten.",
+        "Immer hin und her, jede Landung mit Stopp."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lande leise und steh sofort"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der Landung → Abstand verkürzen, bis die Landung sofort steht.",
+        "Zu aufrecht gelandet → Hüfte nach hinten setzen, tief in die Skater-Position."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Seite",
+      "progressions": [
+        "Skater Jumps"
+      ],
+      "variants": [
+        "Lateral Bound + Stick",
+        "Repeated Lateral Bound + Stick"
+      ]
+    },
+    {
+      "name": "Skater Jumps",
+      "synonyms": "Skaters, Eisschnellläufer-Sprünge, Speed Skaters",
+      "short": "Fortlaufend seitlich von einem Bein aufs andere springen, bei jeder Landung kurz einsinken und direkt zurückspringen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die nächste Stufe nach dem Skater Jump mit Stopp: Jetzt wird die Landung nicht mehr gehalten, sondern direkt in den nächsten Absprung umgesetzt. Die Spieler lernen, seitlich abzubremsen und sofort wieder kraftvoll in die andere Richtung zu starten.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand der gewünschten Sprungweite, auf dem linken Bein starten.",
+        "Nach rechts abspringen und auf dem rechten Bein landen.",
+        "Bei der Landung kurz in die Skater-Position einsinken (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein) – ohne Pause.",
+        "Direkt aus dem Einsinken zurück nach links springen und genauso landen.",
+        "Gleichmäßig hin und her, jede Landung kontrolliert, aber fließend."
+      ],
+      "cues": [
+        "Sink ein wie in eine Feder, dann ab zur anderen Seite",
+        "Schieb den Boden seitlich weg"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Landung wird nicht abgefangen, man kippt nach außen → kürzer springen, Hüfte tief und über dem Standbein.",
+        "Zu kurzer, hektischer Kontakt → bewusst kurz einsinken, dann kraftvoll abdrücken."
+      ],
+      "safety": "Erst wenn Skater Jump + Stick auf beiden Seiten sicher steht.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10 (3–5 pro Seite)",
+      "variants": [
+        "Repeated Lateral Bound + Stick"
+      ]
+    }
+  ]
+}
