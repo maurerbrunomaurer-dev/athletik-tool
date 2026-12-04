@@ -3,33 +3,44 @@
     {
       "name": "Staggered Stance Pogo Jumps mit Switch",
       "synonyms": "Staggered Pogos, Pogo-Sprünge in Schrittstellung, versetzte Pogos mit Wechsel",
-      "short": "Kleine federnde Pogo-Sprünge mit versetzten Füßen, nach jedem dritten Sprung wechselt das vordere Bein.",
+      "short": "Kleine federnde Pogo-Sprünge mit versetzten Füßen, langsam nach vorn wandernd; nach jedem dritten Sprung wechselt das vordere Bein.",
       "category": "Plyo, Jumps & Throws",
       "subcategory": "Sprünge (beidbeinig)",
       "tags": {
-        "Richtung": ["vertikal"],
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
         "Seitigkeit": "bilateral",
-        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
         "Ausführung": "kontinuierlich",
         "Stufe": "Extensiv",
         "Level": "1",
-        "Equipment": ["ohne"]
+        "Equipment": [
+          "Hütchen"
+        ]
       },
       "why": "Eine kleine Abwandlung der normalen Pogos für die Koordination: Die Spieler lernen, mit beiden Beinen gleichzeitig kurz und federnd abzudrücken, obwohl ein Fuß vorne und einer hinten steht – so wie beim Laufen und Antritt im Spiel.",
       "steps": [
-        "In Schrittstellung stehen: ein Fuß etwa eine halbe Fußlänge vor dem anderen, beide auf dem Vorfuß.",
-        "Drei kleine Pogo-Sprünge auf der Stelle, beide Füße landen und drücken gleichzeitig ab.",
+        "Zwei Hütchen im Abstand von etwa 10 m. Am ersten in Schrittstellung stehen: ein Fuß etwa eine halbe Fußlänge vor dem anderen, beide auf dem Vorfuß.",
+        "Drei kleine Pogo-Sprünge, beide Füße landen und drücken gleichzeitig ab. Jeder Sprung bringt dich ein kleines Stück nach vorn.",
         "Im dritten Sprung in der Luft die Beine wechseln, sodass jetzt das andere Bein vorne ist.",
-        "Wieder drei Sprünge, dann wieder wechseln – ohne Pause im Rhythmus."
+        "So weiter bis zum zweiten Hütchen – immer drei Sprünge, dann wechseln, ohne Pause im Rhythmus."
       ],
-      "cues": ["Spring vom Boden weg, als wäre er heiß", "Beide Füße klatschen gleichzeitig auf"],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Beide Füße klatschen gleichzeitig auf"
+      ],
       "errors": [
         "Nur das vordere Bein drückt ab, das hintere schleift mit → bewusst mit beiden Füßen gleich stark abdrücken.",
-        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge."
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Sprünge werden zu weit nach vorn, der Takt geht verloren → nur wenig Raumgewinn, der Schwerpunkt liegt auf schnellen, kurzen Kontakten."
       ],
-      "dose_unit": "Kontakte",
+      "dose_unit": "Distanz",
       "dose_sets": "1–2",
-      "dose_amount": "ca. 18–24 (je 3 pro Seite)",
+      "dose_amount": "ca. 10 m",
       "variants": []
     }
   ]
