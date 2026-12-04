@@ -1,0 +1,94 @@
+{
+  "exercises": [
+    {
+      "name": "Hop Hop Stick",
+      "synonyms": "Hop Hop Stick beidbeinig, Landetraining, Snap and Stick",
+      "short": "Zwei Mini-Hops auf beiden Beinen, dann ein etwas größerer Sprung und in einer tiefen, stabilen Landeposition halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Bringt die richtige Landetechnik bei: Kräfte sicher abfangen statt mit steifen Knien oder zu tief zu landen. Das ist die Grundlage für alle Sprünge und Richtungswechsel und schützt Knie und Sprunggelenke.",
+      "steps": [
+        "Hüftbreit stehen, locker auf dem Vorfuß.",
+        "Zwei ganz kleine, schnelle Hops auf der Stelle („Hop, Hop“).",
+        "Ein etwas größerer Sprung, bei der Landung Füße etwas breiter als hüftbreit setzen.",
+        "In der tiefen Landeposition halten: Po nach hinten schieben, Oberkörper lang und leicht nach vorn, Knie über den Fußspitzen.",
+        "2 Sekunden halten, aufstehen und wiederholen."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Schieb den Po nach hinten wie zum Hinsetzen"
+      ],
+      "errors": [
+        "Knie knicken nach innen → Knie zeigen über die Fußspitzen, Füße etwas breiter.",
+        "Landung mit steifen Beinen und lautem Aufprall → Hüfte und Knie beugen, die Landung abfedern.",
+        "Oberkörper rundet sich oder kippt weit nach vorn → Rücken lang, Brust raus."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5",
+      "progressions": [
+        "SL Hop Hop Stick"
+      ]
+    },
+    {
+      "name": "SL Hop Hop Stick",
+      "synonyms": "Single Leg Hop Hop Stick, einbeiniges Landetraining",
+      "short": "Leicht gebeugt auf einem Bein: zwei Mini-Hops, dann ein etwas größerer Hop und tief und stabil auf demselben Bein landen.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die einbeinige Stufe des Landetrainings: Ein Bein muss die Landung allein abfangen und stabil halten. Genau das passiert im Spiel bei Landungen nach Kopfbällen oder beim Abbremsen – und schützt besonders das Knie.",
+      "steps": [
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Zwei ganz kleine, schnelle Hops auf der Stelle („Hop, Hop“).",
+        "Ein etwas größerer Hop und auf demselben Bein landen.",
+        "Tief und stabil halten: Po nach hinten, Oberkörper lang und leicht nach vorn, Knie über der Fußspitze.",
+        "2 Sekunden halten, wiederholen und danach das Bein wechseln."
+      ],
+      "cues": [
+        "Lande leise und friere ein",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt nach innen → Knie über der Fußspitze halten, kleinere Hops.",
+        "Wackeln oder Nachtippeln nach der Landung → letzten Sprung kleiner machen, bis die Landung sofort steht.",
+        "Hüfte kippt zur Seite → Becken gerade halten, Gesäß anspannen."
+      ],
+      "safety": "Erst wenn Hop Hop Stick auf beiden Beinen sauber gelingt.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 pro Bein"
+    }
+  ]
+}
