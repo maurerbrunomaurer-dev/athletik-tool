@@ -20,7 +20,8 @@
         "Level": "1",
         "Equipment": [
           "Hütchen"
-        ]
+        ],
+        "Fortbewegung": "in Bewegung"
       },
       "why": "Eine kleine Abwandlung der normalen Pogos für die Koordination: Die Spieler lernen, mit beiden Beinen gleichzeitig kurz und federnd abzudrücken, obwohl ein Fuß vorne und einer hinten steht – so wie beim Laufen und Antritt im Spiel.",
       "steps": [
@@ -41,7 +42,9 @@
       "dose_unit": "Distanz",
       "dose_sets": "1–2",
       "dose_amount": "ca. 10 m",
-      "variants": []
+      "variants": [
+        "Staggered Stance Pogo Jumps mit Switch auf der Stelle"
+      ]
     }
   ]
 }

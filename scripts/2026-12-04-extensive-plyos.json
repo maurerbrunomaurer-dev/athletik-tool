@@ -20,7 +20,8 @@
         "Level": "1",
         "Equipment": [
           "Hütchen"
-        ]
+        ],
+        "Fortbewegung": "in Bewegung"
       },
       "why": "Die Füße und Sprunggelenke lernen, viele kleine Landungen locker und federnd abzufangen. Das ist die Grundlage für alle schnelleren und höheren Sprünge später und macht die Gelenke robuster.",
       "steps": [
@@ -66,7 +67,8 @@
         "Level": "1",
         "Equipment": [
           "Hütchen"
-        ]
+        ],
+        "Fortbewegung": "in Bewegung"
       },
       "why": "Trainiert kurze, federnde Bodenkontakte und gleichzeitig die Kontrolle, sich dabei seitlich zu bewegen. Das bereitet Füße und Knie auf schnelle Richtungswechsel im Spiel vor.",
       "steps": [
@@ -109,7 +111,8 @@
         "Level": "1",
         "Equipment": [
           "Hütchen"
-        ]
+        ],
+        "Fortbewegung": "in Bewegung"
       },
       "why": "Der ständige Wechsel zwischen vorwärts und rückwärts schult Rhythmus und Gleichgewicht. Die Spieler lernen, in beide Richtungen sauber abzubremsen und sofort wieder abzuspringen.",
       "steps": [
@@ -154,7 +157,8 @@
         "Level": "1",
         "Equipment": [
           "Hütchen"
-        ]
+        ],
+        "Fortbewegung": "in Bewegung"
       },
       "why": "Seitliche Sprünge kräftigen Sprunggelenke und Knie für Seitwärtsbewegungen, wie sie im Spiel ständig vorkommen. Der Wechsel zwischen weitem und kurzem Sprung schult Kontrolle und Rhythmus.",
       "steps": [

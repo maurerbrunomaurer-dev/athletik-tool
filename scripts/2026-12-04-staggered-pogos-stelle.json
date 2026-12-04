@@ -1,0 +1,49 @@
+{
+  "exercises": [
+    {
+      "name": "Staggered Stance Pogo Jumps mit Switch auf der Stelle",
+      "synonyms": "Staggered Pogos in Place, Pogo-Sprünge in Schrittstellung auf der Stelle, versetzte Pogos mit Wechsel",
+      "short": "Kleine federnde Pogo-Sprünge auf der Stelle mit versetzten Füßen, nach jedem dritten Sprung wechselt das vordere Bein.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Eine kleine Abwandlung der normalen Pogos für die Koordination: Die Spieler lernen, mit beiden Beinen gleichzeitig kurz und federnd abzudrücken, obwohl ein Fuß vorne und einer hinten steht – so wie beim Laufen und Antritt im Spiel. Auf der Stelle ist es der leichtere Einstieg, weil man sich ganz auf den Rhythmus konzentrieren kann.",
+      "steps": [
+        "In Schrittstellung stehen: ein Fuß etwa eine halbe Fußlänge vor dem anderen, beide auf dem Vorfuß.",
+        "Drei kleine Pogo-Sprünge auf der Stelle, beide Füße landen und drücken gleichzeitig ab.",
+        "Im dritten Sprung in der Luft die Beine wechseln, sodass jetzt das andere Bein vorne ist.",
+        "Wieder drei Sprünge, dann wieder wechseln – ohne Pause im Rhythmus."
+      ],
+      "cues": [
+        "Spring vom Boden weg, als wäre er heiß",
+        "Beide Füße klatschen gleichzeitig auf"
+      ],
+      "errors": [
+        "Nur das vordere Bein drückt ab, das hintere schleift mit → bewusst mit beiden Füßen gleich stark abdrücken.",
+        "Fersen setzen auf, Kontakte werden lang → auf dem Vorfuß bleiben, Knie fast gestreckt, kleine Sprünge.",
+        "Man wandert ungewollt nach vorn → bewusst auf einem Punkt bleiben, Sprünge gerade nach oben."
+      ],
+      "dose_unit": "Kontakte",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 18–24 (je 3 pro Seite)",
+      "variants": [
+        "Staggered Stance Pogo Jumps mit Switch"
+      ]
+    }
+  ]
+}
