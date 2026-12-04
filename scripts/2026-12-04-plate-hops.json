@@ -1,0 +1,55 @@
+{
+  "exercises": [
+    {
+      "name": "SL Plate Hops",
+      "synonyms": "Single Leg Plate Hops, einbeinige Hantelscheiben-Hops, Plate Hops",
+      "short": "Auf einem Bein abwechselnd auf zwei am Boden liegende Hantelscheiben hoppen und wieder herunter, seitlich zwischen ihnen wechseln – ca. 8 Sekunden pro Bein.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal",
+          "lateral",
+          "multidirektional"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Kurze, federnde Kontakte auf einem Bein in mehrere Richtungen: hoch auf die Scheibe, herunter, seitlich nach innen und außen. Das macht Sprunggelenk und Fuß reaktiv und stabil für die vielen kleinen einbeinigen Richtungswechsel im Spiel.",
+      "steps": [
+        "Zwei Hantelscheiben nebeneinander auf den Boden legen, mit etwa einer Scheibenbreite Abstand dazwischen.",
+        "Auf dem rechten Bein vor der rechten Scheibe stehen, Knie leicht gebeugt, auf dem Vorfuß.",
+        "Auf die rechte Scheibe hoppen und sofort wieder herunter.",
+        "Seitlich nach innen (medial) vor die linke Scheibe hoppen, auf die Scheibe und wieder herunter.",
+        "Seitlich nach außen (lateral) zurück vor die rechte Scheibe – und so weiter, ca. 8 Sekunden. Dann Beinwechsel.",
+        "Steigern: den Abstand zwischen den Scheiben vergrößern."
+      ],
+      "cues": [
+        "Kurz und leise wie auf heißem Boden",
+        "Knie zeigt immer zur Fußspitze"
+      ],
+      "errors": [
+        "Ferse setzt auf, Kontakte werden lang → auf dem Vorfuß bleiben, kleiner hoppen.",
+        "Knie knickt beim seitlichen Hop nach innen → Knie über der Fußspitze halten, Abstand verkleinern.",
+        "Man rutscht auf der Scheibe → nur rutschfeste Scheiben (z. B. Bumper Plates) verwenden, mittig landen."
+      ],
+      "safety": "Scheiben müssen fest und rutschfest liegen. Mit kleinem Abstand beginnen.",
+      "dose_unit": "Zeit",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 8 s pro Bein",
+      "variants": [
+        "SL Pogo Jumps links-rechts auf der Stelle"
+      ]
+    }
+  ]
+}
