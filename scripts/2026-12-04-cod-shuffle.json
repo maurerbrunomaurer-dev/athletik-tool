@@ -1,0 +1,43 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Shuffle 2 m hin und zurück",
+      "synonyms": "Lateral Shuffle, Side Shuffle, Seitwärts-Shuffle, Sidesteps",
+      "short": "Aus einer tiefen, athletischen Position 2 m seitlich zum Hütchen shuffeln und zurück – selbstständig oder auf Kommando. Fokus: tief bleiben.",
+      "category": "COD & Agility",
+      "subcategory": "Shuffle/Crossover",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Seitliches Verschieben ist im Spiel ständig gefragt – beim Verteidigen, Pressing oder Absichern. Wer dabei tief bleibt, kann jederzeit schnell die Richtung wechseln oder antreten. Dieser Drill trainiert genau diese tiefe, stabile Position.",
+      "steps": [
+        "Ein Hütchen als Startpunkt, je ein Hütchen 2 m links und 2 m rechts davon.",
+        "Am Start in die athletische Position: Füße etwas breiter als schulterbreit, Knie gebeugt, Hüfte nach hinten, Oberkörper leicht nach vorn, Gewicht auf den Fußballen.",
+        "Mit kurzen, schnellen Seitschritten zum rechten Hütchen shuffeln, die Füße berühren sich nicht.",
+        "Am Hütchen abbremsen und zurück zum Startpunkt shuffeln.",
+        "Dann zur anderen Seite. Variante: Trainer zeigt oder ruft die Richtung (links/rechts) als Kommando."
+      ],
+      "cues": [
+        "Bleib so tief, als würdest du unter einer Stange durch",
+        "Kopf bleibt auf einer Höhe – kein Hüpfen"
+      ],
+      "errors": [
+        "Man richtet sich beim Shuffeln auf → Hüfte tief halten, Kopf bleibt auf gleicher Höhe.",
+        "Füße schlagen zusammen oder kreuzen → kurze Schritte, die Füße bleiben auseinander.",
+        "Oberkörper dreht in Laufrichtung → Brust und Hüfte bleiben nach vorn gerichtet."
+      ],
+      "social": "einzeln",
+      "intensity": "mittel",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite"
+    }
+  ]
+}
