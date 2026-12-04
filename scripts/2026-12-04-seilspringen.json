@@ -1,0 +1,38 @@
+{
+  "exercises": [
+    {
+      "name": "Seilspringen",
+      "synonyms": "Rope Skipping, Jump Rope, Seilhüpfen",
+      "short": "Beidbeinig über das Springseil hüpfen – kleine, federnde Sprünge aus dem Fußgelenk wie bei Pogos.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": ["vertikal"],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": ["Springseil"]
+      },
+      "why": "Seilspringen trainiert wie Pogos die federnden Füße und Waden – kurz landen, sofort wieder abspringen. Das Seil gibt dabei den Takt vor und schult zusätzlich Rhythmus und Koordination.",
+      "steps": [
+        "Seil hinter dem Körper, Griffe locker auf Hüfthöhe, Ellbogen nah am Körper.",
+        "Das Seil aus den Handgelenken nach vorn über den Kopf schwingen.",
+        "Kurz bevor es den Boden berührt, beidbeinig klein abspringen und auf dem Vorfuß landen.",
+        "Gleichmäßig weiter, nur so hoch springen, dass das Seil gerade durchpasst."
+      ],
+      "cues": ["Spring vom Boden weg, als wäre er heiß", "Dreh das Seil aus den Handgelenken, nicht aus den Armen"],
+      "errors": [
+        "Zu hohe Sprünge oder Hocksprung → nur ein paar Zentimeter hoch, die Federung kommt aus dem Fußgelenk.",
+        "Arme kreisen weit, das Seil verheddert sich → Ellbogen am Körper, kleine Kreise aus den Handgelenken.",
+        "Fersen setzen auf → auf dem Vorfuß bleiben, leise landen."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "1–2",
+      "dose_amount": "ca. 20–30 s",
+      "variants": ["Pogo Jumps auf der Stelle"]
+    }
+  ]
+}
