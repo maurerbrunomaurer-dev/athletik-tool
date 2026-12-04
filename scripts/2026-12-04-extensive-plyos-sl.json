@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "name": "SL Zickzack-Hops vorwärts und rückwärts",
+      "synonyms": "Single Leg Zigzag Hops Forward Backward, einbeinige Zickzack-Sprünge",
+      "short": "Einbeinige kleine Sprünge im Zickzack 5 m nach vorn und rückwärts zurück, dann Beinwechsel.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": ["horizontal", "lateral"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "3",
+        "Equipment": ["Hütchen"]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Zickzack-Hops: Jetzt muss ein Bein allein jede Landung abfangen und dabei das Gleichgewicht halten. Das macht Sprunggelenk, Knie und Hüfte stabiler für Situationen im Spiel, in denen man auf einem Bein landet.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 5 m aufstellen, Start am ersten Hütchen auf einem Bein.",
+        "Auf diesem Bein in kleinen Sprüngen schräg nach vorn springen, abwechselnd nach links und nach rechts (Zickzack).",
+        "Am zweiten Hütchen nicht umdrehen, sondern auf demselben Bein rückwärts im Zickzack zurück.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein.",
+        "Sprünge klein halten – Kontrolle geht vor Weite."
+      ],
+      "cues": ["Sei leise wie eine Katze", "Knie zeigt immer zur Fußspitze"],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → kleinere Sprünge, Knie bewusst über den Zehen halten.",
+        "Oberkörper kippt zur Seite → Brust aufrecht, Arme helfen beim Ausbalancieren."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt. Rückwärts nur mit freiem Raum hinter sich.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück pro Bein",
+      "regressions": ["Zickzack-Hops vorwärts und rückwärts"],
+      "variants": ["SL Vor-Zurück-Hops mit Seitwärtsbewegung"]
+    },
+    {
+      "name": "SL Vor-Zurück-Hops mit Seitwärtsbewegung",
+      "synonyms": "Single Leg Line Hops Forward Backward Travelling Sideways, einbeinige Linienhops",
+      "short": "Auf einem Bein über eine gedachte Linie vor und zurück springen und dabei seitlich 5 m hin und zurück wandern, dann Beinwechsel.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": ["horizontal", "lateral"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "3",
+        "Equipment": ["Hütchen"]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Vor-Zurück-Hops: Ein Bein muss die kurzen, federnden Kontakte allein schaffen und dabei die Seitwärtsbewegung kontrollieren. Das bereitet gezielt auf einbeinige Richtungswechsel im Spiel vor.",
+      "steps": [
+        "Auf einem Bein vor einer gedachten Linie stehen, ein Hütchen 5 m seitlich als Ziel.",
+        "Über die Linie nach vorn und sofort wieder zurück springen.",
+        "Bei jedem Sprung ein kleines Stück seitlich in Richtung Hütchen wandern.",
+        "Am Hütchen auf demselben Bein zur anderen Seite zurück.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": ["Berühr den Boden nur ganz kurz", "Bleib mit der Brust zur Linie"],
+      "errors": [
+        "Ferse setzt auf, Kontakte werden lang → auf dem Vorfuß bleiben, Sprünge kleiner machen.",
+        "Knie knickt nach innen → Knie über den Zehen halten, Tempo rausnehmen."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück pro Bein",
+      "regressions": ["Vor-Zurück-Hops mit Seitwärtsbewegung"],
+      "variants": ["SL Zickzack-Hops vorwärts und rückwärts"]
+    },
+    {
+      "name": "SL Pendel-Hops vorwärts und rückwärts",
+      "synonyms": "Single Leg Forward Backward Hops, einbeinig 2 vor 1 zurück",
+      "short": "Auf einem Bein abwechselnd ein Sprung nach vorn und ein kürzerer zurück, so geht es langsam vorwärts – danach rückwärts zurück, dann Beinwechsel.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": ["horizontal"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "3",
+        "Equipment": ["Hütchen"]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen Pendel-Hops: Ein Bein muss in beide Richtungen abbremsen und sofort wieder abspringen. Das schult Gleichgewicht und Stabilität im Knie und Sprunggelenk.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 5 m, Start am ersten auf einem Bein.",
+        "Einen Sprung nach vorn, dann einen etwas kürzeren zurück.",
+        "Im Wechsel weiter, so geht es Stück für Stück nach vorn bis zum zweiten Hütchen.",
+        "Zurück genauso auf demselben Bein, jetzt ist der Sprung rückwärts länger als der nach vorn.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": ["Spring im Takt wie ein Pendel", "Kurzer Kontakt, dann sofort wieder weg"],
+      "errors": [
+        "Rhythmus bricht ab, Wackeln bei der Landung → kleinere Sprünge, ruhiger Takt.",
+        "Beim Rückwärtsspringen nach hinten fallen → Gewicht über dem Vorfuß lassen, Oberkörper leicht nach vorn."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt. Freien Raum hinter sich lassen.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück pro Bein",
+      "regressions": ["Pendel-Hops vorwärts und rückwärts"],
+      "variants": ["SL Pendel-Hops seitlich"]
+    },
+    {
+      "name": "SL Pendel-Hops seitlich",
+      "synonyms": "Single Leg Lateral Shuttle Hops, einbeinige Links-Rechts-Sprünge mit Raumgewinn",
+      "short": "Auf einem Bein abwechselnd ein Sprung zur Seite und ein kürzerer zurück, so geht es langsam seitwärts – am Hütchen zurück, dann Beinwechsel.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": ["lateral"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["DVZ kurz (< 250 ms)"],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Level": "3",
+        "Equipment": ["Hütchen"]
+      },
+      "why": "Die schwerere Stufe der beidbeinigen seitlichen Pendel-Hops: Seitliche Landungen auf einem Bein fordern Sprunggelenk, Knie und Hüfte besonders. Genau diese Stabilität schützt bei seitlichen Bewegungen und Zweikämpfen im Spiel.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand von etwa 5 m, Start am ersten auf einem Bein.",
+        "Einen Sprung nach rechts, dann einen etwas kürzeren nach links.",
+        "Im Wechsel weiter, so geht es langsam nach rechts bis zum zweiten Hütchen.",
+        "Dort umkehren: Jetzt ist der Sprung nach links länger, und es geht langsam zurück.",
+        "Danach Beinwechsel und das Gleiche mit dem anderen Bein."
+      ],
+      "cues": ["Lande leise und spring sofort weiter", "Knie zeigt immer zur Fußspitze"],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über den Zehen halten, kleinere Sprünge.",
+        "Oberkörper kippt zur Seite → Brust aufrecht und nach vorn, Arme helfen beim Ausbalancieren."
+      ],
+      "safety": "Erst wenn die beidbeinige Version locker und sauber klappt.",
+      "dose_unit": "Distanz",
+      "dose_sets": "1–2",
+      "dose_amount": "5 m hin + 5 m zurück pro Bein",
+      "regressions": ["Pendel-Hops seitlich"],
+      "variants": ["SL Pendel-Hops vorwärts und rückwärts"]
+    }
+  ]
+}
