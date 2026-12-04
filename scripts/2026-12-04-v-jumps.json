@@ -1,0 +1,99 @@
+{
+  "exercises": [
+    {
+      "name": "V-Jumps",
+      "synonyms": "V Jumps, V-Sprünge, V-Hops",
+      "short": "Sehr schnelle beidbeinige Sprünge im V: vom Startpunkt schräg nach vorn links, zurück zum Start, schräg nach vorn rechts, zurück – ca. 8 Sekunden.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "lateral",
+          "multidirektional"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, aus verschiedenen Fußpositionen blitzschnell vom Boden wegzukommen. Genau das braucht man im Spiel, wenn man aus einer ungünstigen Position sofort reagieren, antreten oder die Richtung wechseln muss.",
+      "steps": [
+        "Ein Hütchen als Startpunkt, zwei Hütchen schräg vorn links und schräg vorn rechts (ca. 50 cm entfernt) – so entsteht ein V.",
+        "Am Startpunkt stehen, Knie leicht gebeugt, Gewicht auf dem Vorfuß.",
+        "Beidbeinig schräg nach vorn links springen, sofort zurück zum Startpunkt.",
+        "Sofort schräg nach vorn rechts, sofort zurück zum Start – immer im Wechsel.",
+        "So schnell wie möglich, ca. 8 Sekunden lang."
+      ],
+      "cues": [
+        "Der Boden ist heiß – sofort wieder weg",
+        "Mach die Kontakte so kurz wie ein Fingerschnipsen"
+      ],
+      "errors": [
+        "Kontakte werden langsamer, Fersen setzen auf → Serie abbrechen; nur so lange springen, wie es richtig schnell ist.",
+        "Sprünge werden zu groß → das V klein halten, Tempo vor Weite.",
+        "Oberkörper dreht mit → Brust und Hüfte bleiben nach vorn gerichtet."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 8 s",
+      "variants": [
+        "Reverse V-Jumps",
+        "Pogo Jumps vor-zurück auf der Stelle",
+        "Pogo Jumps links-rechts auf der Stelle"
+      ]
+    },
+    {
+      "name": "Reverse V-Jumps",
+      "synonyms": "Reverse V Jumps, umgekehrte V-Sprünge, V-Sprünge rückwärts",
+      "short": "Sehr schnelle beidbeinige Sprünge im umgekehrten V: vom Startpunkt schräg nach hinten links, zurück, schräg nach hinten rechts, zurück – ca. 8 Sekunden.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "lateral",
+          "multidirektional"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, aus verschiedenen Fußpositionen blitzschnell vom Boden wegzukommen. Genau das braucht man im Spiel, wenn man aus einer ungünstigen Position sofort reagieren, antreten oder die Richtung wechseln muss. Rückwärts kommt zusätzlich die Kontrolle beim Zurückspringen dazu.",
+      "steps": [
+        "Ein Hütchen als Startpunkt, zwei Hütchen schräg hinten links und schräg hinten rechts (ca. 50 cm entfernt).",
+        "Am Startpunkt stehen, Knie leicht gebeugt, Gewicht auf dem Vorfuß.",
+        "Beidbeinig schräg nach hinten links springen, sofort zurück zum Startpunkt.",
+        "Sofort schräg nach hinten rechts, sofort zurück zum Start – immer im Wechsel.",
+        "So schnell wie möglich, ca. 8 Sekunden lang."
+      ],
+      "cues": [
+        "Der Boden ist heiß – sofort wieder weg",
+        "Bleib mit dem Gewicht vorne"
+      ],
+      "errors": [
+        "Kontakte werden langsamer, Fersen setzen auf → Serie abbrechen; nur so lange springen, wie es richtig schnell ist.",
+        "Beim Rückwärtsspringen nach hinten fallen → Gewicht über dem Vorfuß, Oberkörper leicht nach vorn.",
+        "Sprünge werden zu groß → das V klein halten, Tempo vor Weite."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 8 s"
+    }
+  ]
+}
