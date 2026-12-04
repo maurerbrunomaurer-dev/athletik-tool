@@ -1,0 +1,279 @@
+{
+  "exercises": [
+    {
+      "name": "Straight Leg Bounds auf Frequenz",
+      "synonyms": "Straight Leg Bounce, Straight Leg Bounds frequency, Schere mit gestreckten Beinen",
+      "short": "Mit fast gestreckten Beinen laufen, kurze, schnelle Bodenkontakte unter dem Körper – Schwerpunkt auf möglichst vielen Kontakten.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Trainiert einen steifen, federnden Fußaufsatz direkt unter dem Körper und schnelle Beinwechsel. Das überträgt sich auf einen effizienten Laufstil mit kurzen Bodenkontakten beim Sprint.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, Beine fast gestreckt, Fußspitzen angezogen.",
+        "Abwechselnd die gestreckten Beine nach vorn pendeln und aktiv unter dem Körper auf den Vorfuß „kratzen“.",
+        "Kleine Schritte, hohe Frequenz – so viele Kontakte wie möglich auf der Strecke.",
+        "Arme schwingen locker im Laufrhythmus mit."
+      ],
+      "cues": [
+        "Schnelle Füße – tippe den Boden nur an",
+        "Zieh den Boden unter dir nach hinten weg"
+      ],
+      "errors": [
+        "Landung auf der Ferse, der Fuß bremst → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Knie beugen sich, es wird normales Laufen → Beine bewusst fast gestreckt lassen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, leicht nach vorn, Hüfte hoch."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m",
+      "variants": [
+        "Straight Leg Bounds auf Geschwindigkeit"
+      ]
+    },
+    {
+      "name": "Straight Leg Bounds auf Geschwindigkeit",
+      "synonyms": "Straight Leg Run, Straight Leg Bounce, Straight Leg Bounds speed",
+      "short": "Mit fast gestreckten Beinen schnell nach vorn laufen, jeder Kontakt drückt aktiv nach vorn – Schwerpunkt auf Tempo und Raumgewinn.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Verbindet den steifen, federnden Fußaufsatz mit Vortrieb: Jeder Kontakt schiebt den Körper aktiv nach vorn. Das schult die Hüftstreckung und einen kraftvollen Abdruck wie beim Sprinten.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aufrecht stehen, Beine fast gestreckt, Fußspitzen angezogen.",
+        "Abwechselnd die gestreckten Beine nach vorn pendeln und kraftvoll unter dem Körper aufsetzen.",
+        "Mit jedem Kontakt aktiv nach vorn drücken, das Tempo steigt bis zum Ende der Strecke.",
+        "Arme schwingen kräftig im Laufrhythmus mit."
+      ],
+      "cues": [
+        "Schieb dich mit jedem Schritt nach vorn",
+        "Lauf wie auf Stelzen, aber schnell"
+      ],
+      "errors": [
+        "Landung auf der Ferse, der Fuß bremst → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Fuß setzt weit vor dem Körper auf und bremst → unter der Hüfte aufsetzen.",
+        "Oberkörper lehnt nach hinten → aufrecht bleiben, leicht nach vorn, Hüfte hoch."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m"
+    },
+    {
+      "name": "Hopserlauf",
+      "synonyms": "Skipping, Skips, Hopserlauf locker",
+      "short": "Lockerer Hopserlauf: Schritt – Hopser – Schritt – Hopser im Wechsel, rhythmisch und federnd.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal",
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Extensiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Schult Rhythmus, Koordination und das Zusammenspiel von Armen und Beinen. Ein klassischer Lauf-Drill zum Aufwärmen und als Grundlage für kraftvollere Varianten.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Mit einem Bein abspringen, auf demselben Bein landen (Hopser) und dann auf das andere Bein wechseln.",
+        "Das Knie des Schwungbeins wird leicht angehoben, der Gegenarm schwingt mit.",
+        "Locker und rhythmisch bis zum zweiten Hütchen."
+      ],
+      "cues": [
+        "Spring im Takt: Hop-und-Hop-und",
+        "Arm und Gegenbein arbeiten zusammen"
+      ],
+      "errors": [
+        "Arme schwingen mit dem gleichen Bein (Passgang) → Gegenarm zum Knie.",
+        "Landung auf der Ferse, der Fuß bremst → auf dem Vorfuß unter dem Körper aufsetzen.",
+        "Zu steif und verkrampft → locker und leicht bleiben, es ist ein Rhythmus-Drill."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m",
+      "progressions": [
+        "Hopserlauf auf Höhe",
+        "Hopserlauf auf Weite"
+      ]
+    },
+    {
+      "name": "Hopserlauf auf Höhe",
+      "synonyms": "Power Skips, Skips for height, Hopserlauf hoch",
+      "short": "Hopserlauf mit maximaler Höhe: kraftvoller Abdruck, Knie und Gegenarm schwingen weit nach oben.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "vertikal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Trainiert einen kraftvollen, senkrechten Abdruck aus der Laufbewegung mit vollem Arm- und Kniehub. Das stärkt die Sprungkraft und die Hüftstreckung, die beim Antritt und im Sprint gebraucht wird.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aus dem lockeren Hopserlauf heraus jeden Absprung kraftvoll nach oben ausführen.",
+        "Schwungknie bis auf Hüfthöhe oder höher, der Gegenarm schwingt weit nach oben.",
+        "Das Absprungbein streckt sich vollständig, kurz und kräftig abdrücken.",
+        "Möglichst hoch, wenig Raumgewinn."
+      ],
+      "cues": [
+        "Spring so hoch, als wolltest du etwas von der Decke holen",
+        "Knie hoch, Arm hoch"
+      ],
+      "errors": [
+        "Absprungbein wird nicht ganz gestreckt → aktiv durch Hüfte, Knie und Fuß strecken.",
+        "Arme schwingen nur schwach → Gegenarm kräftig nach oben reißen.",
+        "Landung auf der Ferse, der Fuß bremst → auf dem Vorfuß unter dem Körper aufsetzen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m",
+      "variants": [
+        "Hopserlauf auf Weite",
+        "Galopp auf Höhe"
+      ]
+    },
+    {
+      "name": "Hopserlauf auf Weite",
+      "synonyms": "Skips for distance, Power Skips for distance, Hopserlauf weit",
+      "short": "Hopserlauf mit maximalem Raumgewinn: kraftvoller Abdruck nach vorn, so wenig Hopser wie möglich auf der Strecke.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Trainiert einen kraftvollen Abdruck nach vorn – die Kraftrichtung, die beim Beschleunigen gebraucht wird. Die Spieler lernen, die Hüfte vollständig zu strecken und Vortrieb zu erzeugen.",
+      "steps": [
+        "Zwei Hütchen im Abstand von etwa 20 m aufstellen.",
+        "Aus dem lockeren Hopserlauf heraus jeden Absprung kraftvoll nach vorn-oben ausführen.",
+        "Schwungknie nach vorn treiben, der Gegenarm schwingt kräftig mit.",
+        "Möglichst weit pro Hopser, so wenige Kontakte wie möglich bis zum zweiten Hütchen."
+      ],
+      "cues": [
+        "Schieb dich mit jedem Hopser so weit wie möglich nach vorn",
+        "Zähl deine Kontakte – nächstes Mal weniger"
+      ],
+      "errors": [
+        "Zu flach, kaum Flugphase → leicht nach oben-vorn abspringen, nicht nur nach vorn.",
+        "Fuß setzt weit vor dem Körper auf und bremst → unter der Hüfte landen.",
+        "Landung auf der Ferse, der Fuß bremst → auf dem Vorfuß unter dem Körper aufsetzen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m"
+    },
+    {
+      "name": "Galopp auf Höhe",
+      "synonyms": "Seitgalopp hoch, Side Gallop for height, Lateral Skips for height",
+      "short": "Seitgalopp mit maximaler Höhe: seitlich galoppieren und bei jedem Absprung kraftvoll nach oben, Arme schwingen mit.",
+      "category": "Linear Speed",
+      "subcategory": "Sprint-Drills",
+      "tags": {
+        "Richtung": [
+          "lateral",
+          "vertikal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Kraftvoller Abdruck aus einer seitlichen Bewegung – wichtig für seitliche Antritte, Kopfballduelle aus der Bewegung und Richtungswechsel. Gleichzeitig ein guter Koordinations-Drill für Arme und Beine.",
+      "steps": [
+        "Zwei Hütchen im seitlichen Abstand von etwa 20 m aufstellen.",
+        "Seitlich zur Laufrichtung stehen, Seitgalopp beginnen (Beine gehen zusammen und auseinander).",
+        "Bei jedem Galoppsprung kraftvoll nach oben abdrücken, beide Arme schwingen nach oben.",
+        "Möglichst hoch, wenig Raumgewinn zur Seite.",
+        "Rückweg mit der anderen Schulter voraus."
+      ],
+      "cues": [
+        "Spring hoch wie ein Basketballer zum Rebound",
+        "Arme reißen mit nach oben"
+      ],
+      "errors": [
+        "Füße kreuzen oder schlagen zusammen → Füße zusammenführen, aber nicht kreuzen.",
+        "Oberkörper dreht in die Laufrichtung → Brust bleibt nach vorn, seitlich bewegen.",
+        "Kaum Höhe, nur seitliches Hüpfen → bewusst nach oben abdrücken, Arme kräftig mitnehmen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 20 m (Hin- und Rückweg)"
+    }
+  ]
+}
