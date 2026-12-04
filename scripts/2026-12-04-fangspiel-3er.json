@@ -3,7 +3,7 @@
     {
       "name": "Dreh-dich-weg-Fangspiel zu dritt",
       "synonyms": "3er-Fangspiel, Hip Turn Fangspiel, Antrittsspiel zu dritt, Wer ist Fänger",
-      "short": "Drei Spieler nebeneinander: Der mittlere dreht sich mit einem 90°-Sprung zu einem Partner – der wird zum Fänger –, dreht sich dann weg und sprintet zur Ziellinie, der Fänger versucht ihn zu erwischen.",
+      "short": "Drei Spieler nebeneinander hinter einer Linie, Blick nach vorn: Der mittlere dreht sich kurz mit einem 90°-Sprung zu einem Nachbarn – der wird zum Fänger –, dreht zurück nach vorn und sprintet los. Der Fänger muss es erkennen und ihn vor der Ziellinie fangen.",
       "category": "Linear Speed",
       "subcategory": "Beschleunigung",
       "tags": {
@@ -20,22 +20,22 @@
           "Hütchen"
         ]
       },
-      "why": "Der mittlere Spieler übt, die Hüfte schnell zu drehen und aus der Drehung explosiv anzutreten. Die äußeren Spieler müssen aufmerksam sein und blitzschnell reagieren, wenn sie zum Fänger werden. Antritt und Reaktion im Wettkampfcharakter – mit viel Spaß, ideal für jüngere Spieler.",
+      "why": "Der mittlere Spieler übt eine schnelle Drehung des ganzen Körpers zur Seite und zurück und beschleunigt direkt daraus nach vorn. Die äußeren Spieler müssen aufmerksam sein, erkennen, dass sie gemeint sind, und sofort hinterhersprinten. Antritt und Reaktion im Wettkampfcharakter – mit viel Spaß, ideal für jüngere Spieler.",
       "steps": [
-        "Drei Spieler stehen nebeneinander mit etwa 1–2 m Abstand, Blick nach vorn. Ziellinien links und rechts in ca. 10–15 m Entfernung mit Hütchen markieren.",
-        "Der mittlere Spieler entscheidet frei: Er macht einen 90°-Sprung und dreht sich damit zu einem der beiden Außenspieler – dieser ist jetzt der Fänger.",
-        "Direkt danach dreht sich der mittlere Spieler weg und sprintet zur Ziellinie auf der anderen Seite.",
-        "Der Fänger reagiert sofort und versucht, ihn vor der Linie abzuschlagen.",
+        "Drei Spieler stehen nebeneinander hinter einer Startlinie, mit etwa 1 m Abstand, alle schauen nach vorn. Ziellinie in ca. 10–15 m Entfernung vor ihnen mit Hütchen markieren.",
+        "Der mittlere Spieler entscheidet frei: Er dreht sich mit einem kurzen 90°-Sprung zu einem seiner Nachbarn (z. B. nach links) – dieser ist jetzt der Fänger.",
+        "Sofort springt er zurück nach vorn und sprintet los Richtung Ziellinie.",
+        "Der Fänger muss erkennen, dass er gemeint ist, und hinterhersprinten. Er versucht, den Läufer vor der Ziellinie abzuschlagen.",
         "Rollen tauschen, bis jeder mehrmals in der Mitte war."
       ],
       "cues": [
-        "Dreh die Hüfte und explodier weg",
+        "Dreh dich schnell zur Seite und zurück – dann explodier nach vorn",
         "Außen: bleib wach, du kannst jederzeit dran sein"
       ],
       "errors": [
-        "Der mittlere Spieler läuft schon los, bevor die Drehung klar ist → erst deutlich zum Fänger öffnen, dann wegdrehen.",
+        "Die Drehung ist zu klein oder unklar → deutlich mit dem ganzen Körper zum Fänger drehen, dann zurück.",
         "Außenspieler stehen aufrecht und unaufmerksam → in athletischer Position bereitstehen, Gewicht auf den Fußballen.",
-        "Beim Wegdrehen ein großer Bogen statt eines schnellen Antritts → Hüfte schnell drehen, kurze kraftvolle erste Schritte."
+        "Nach dem Zurückdrehen kurz stehen bleiben → aus der Drehung direkt in kurze, kraftvolle erste Schritte."
       ],
       "players_min": 3,
       "players_max": 30,
