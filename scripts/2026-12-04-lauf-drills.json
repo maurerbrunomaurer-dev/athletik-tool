@@ -88,11 +88,13 @@
       "dose_sets": "2–3",
       "dose_amount": "ca. 20 m",
       "progressions": [
-        "B-Skip",
-        "A-Switches"
+        "B-Skip"
       ],
       "variants": [
         "Kniehebelauf (High Knees)"
+      ],
+      "regressions": [
+        "A-Switches"
       ]
     },
     {
@@ -154,7 +156,7 @@
         "Ausführung": "kontinuierlich",
         "Fortbewegung": "in Bewegung",
         "Format": "Drill",
-        "Level": "3",
+        "Level": "1",
         "Equipment": [
           "Hütchen"
         ],
