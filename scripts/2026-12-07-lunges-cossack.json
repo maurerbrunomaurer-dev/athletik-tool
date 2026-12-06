@@ -1,0 +1,660 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Lunge",
+      "synonyms": "seitlicher Ausfallschritt, Lateral Lunges, Lateral Squat, Side Lunge, ohne Gewicht",
+      "short": "Seitlicher Ausfallschritt ohne Gewicht – Grundform zum Lernen der Technik.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte",
+          "Leiste"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Bein und Gesäß in einer seitlichen Bewegung und dehnt gleichzeitig die Innenseite des Oberschenkels (Leiste) – wichtig für seitliche Richtungswechsel im Spiel.",
+      "steps": [
+        "Ohne Gewicht, Hände an der Hüfte oder vor der Brust.",
+        "Breit stehen oder aus dem hüftbreiten Stand einen großen Schritt zur Seite machen.",
+        "In das Bein der Schrittseite setzen: Hüfte nach hinten, Knie über der Fußspitze, das andere Bein bleibt gestreckt.",
+        "Beide Füße bleiben flach am Boden, Oberkörper aufrecht und leicht nach vorn.",
+        "Kraftvoll über das gebeugte Bein zurück in die Mitte drücken. Seiten abwechseln."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Ferse des gebeugten Beins hebt ab → Gewicht über dem ganzen Fuß, nur so tief wie möglich."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "KB/DB Lateral Lunge"
+      ]
+    },
+    {
+      "name": "KB/DB Lateral Lunge",
+      "synonyms": "seitlicher Ausfallschritt, Lateral Lunges, Lateral Squat, Side Lunge, Kettlebell Lunge, Dumbbell Lunge, Kurzhantel",
+      "short": "Seitlicher Ausfallschritt mit Kettlebell oder Kurzhanteln.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte",
+          "Leiste"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Kräftigt Bein und Gesäß in einer seitlichen Bewegung und dehnt gleichzeitig die Innenseite des Oberschenkels (Leiste) – wichtig für seitliche Richtungswechsel im Spiel.",
+      "steps": [
+        "Eine Kettlebell vor der Brust (Goblet) oder je eine Kurzhantel/Kettlebell seitlich in den Händen halten.",
+        "Breit stehen oder aus dem hüftbreiten Stand einen großen Schritt zur Seite machen.",
+        "In das Bein der Schrittseite setzen: Hüfte nach hinten, Knie über der Fußspitze, das andere Bein bleibt gestreckt.",
+        "Beide Füße bleiben flach am Boden, Oberkörper aufrecht und leicht nach vorn.",
+        "Kraftvoll über das gebeugte Bein zurück in die Mitte drücken. Seiten abwechseln."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Ferse des gebeugten Beins hebt ab → Gewicht über dem ganzen Fuß, nur so tief wie möglich."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "Cossack Squat"
+      ]
+    },
+    {
+      "name": "Forward Lunge",
+      "synonyms": "Ausfallschritt nach vorn, Forward Lunges, ohne Gewicht",
+      "short": "Ausfallschritt nach vorn ohne Gewicht – Grundform zum Lernen der Technik.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit Abbremsen nach vorn – ähnlich wie beim Abstoppen nach einem Sprint.",
+      "steps": [
+        "Ohne Gewicht, Hände an der Hüfte oder vor der Brust.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach vorn machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht auf dem vorderen Bein.",
+        "Kraftvoll über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Schritt zu kurz, das Knie schiebt weit über die Zehen → größerer Schritt, Gewicht über der Ferse des vorderen Fußes."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "KB/DB Forward Lunge"
+      ],
+      "variants": [
+        "Backward Lunge",
+        "Lateral Lunge"
+      ]
+    },
+    {
+      "name": "KB/DB Forward Lunge",
+      "synonyms": "Ausfallschritt nach vorn, Forward Lunges, Kettlebell Lunge, Dumbbell Lunge, Kurzhantel",
+      "short": "Ausfallschritt nach vorn mit Kettlebell oder Kurzhanteln.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit Abbremsen nach vorn – ähnlich wie beim Abstoppen nach einem Sprint.",
+      "steps": [
+        "Eine Kettlebell vor der Brust (Goblet) oder je eine Kurzhantel/Kettlebell seitlich in den Händen halten.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach vorn machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht auf dem vorderen Bein.",
+        "Kraftvoll über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Schritt zu kurz, das Knie schiebt weit über die Zehen → größerer Schritt, Gewicht über der Ferse des vorderen Fußes."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "SSB Forward Lunge",
+        "Barbell Forward Lunge"
+      ]
+    },
+    {
+      "name": "Barbell Forward Lunge",
+      "synonyms": "Ausfallschritt nach vorn, Forward Lunges, Langhantel",
+      "short": "Ausfallschritt nach vorn mit der Langhantel auf dem oberen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit Abbremsen nach vorn – ähnlich wie beim Abstoppen nach einem Sprint.",
+      "steps": [
+        "Langhantel auf dem oberen Rücken, wie beim Back Squat aus dem Rack ausheben.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach vorn machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht auf dem vorderen Bein.",
+        "Kraftvoll über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Schritt zu kurz, das Knie schiebt weit über die Zehen → größerer Schritt, Gewicht über der Ferse des vorderen Fußes."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "safety": "Im Rack ausheben und ablegen; ausreichend Platz zum Schreiten."
+    },
+    {
+      "name": "SSB Forward Lunge",
+      "synonyms": "Ausfallschritt nach vorn, Forward Lunges, Safety Squat Bar",
+      "short": "Ausfallschritt nach vorn mit der Safety Squat Bar auf dem oberen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Safety Squat Bar"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit Abbremsen nach vorn – ähnlich wie beim Abstoppen nach einem Sprint.",
+      "steps": [
+        "Safety Squat Bar auf dem oberen Rücken, Griffe vorn, wie beim SSB Squat aus dem Rack ausheben.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach vorn machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht auf dem vorderen Bein.",
+        "Kraftvoll über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Schritt zu kurz, das Knie schiebt weit über die Zehen → größerer Schritt, Gewicht über der Ferse des vorderen Fußes."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "safety": "Im Rack ausheben und ablegen; ausreichend Platz zum Schreiten.",
+      "variants": [
+        "Barbell Forward Lunge"
+      ]
+    },
+    {
+      "name": "Backward Lunge",
+      "synonyms": "Ausfallschritt nach hinten, Backward Lunges, Reverse Lunge, ohne Gewicht",
+      "short": "Ausfallschritt nach hinten ohne Gewicht – Grundform zum Lernen der Technik.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein. Der Schritt nach hinten ist kniefreundlicher und leichter zu kontrollieren als der Ausfallschritt nach vorn.",
+      "steps": [
+        "Ohne Gewicht, Hände an der Hüfte oder vor der Brust.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach hinten machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht bleibt auf dem vorderen Bein.",
+        "Über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Gewicht verlagert sich aufs hintere Bein → das vordere Bein macht die Arbeit, hinten nur leicht abstützen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "KB/DB Backward Lunge"
+      ]
+    },
+    {
+      "name": "KB/DB Backward Lunge",
+      "synonyms": "Ausfallschritt nach hinten, Backward Lunges, Reverse Lunge, Kettlebell Lunge, Dumbbell Lunge, Kurzhantel",
+      "short": "Ausfallschritt nach hinten mit Kettlebell oder Kurzhanteln.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein. Der Schritt nach hinten ist kniefreundlicher und leichter zu kontrollieren als der Ausfallschritt nach vorn.",
+      "steps": [
+        "Eine Kettlebell vor der Brust (Goblet) oder je eine Kurzhantel/Kettlebell seitlich in den Händen halten.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach hinten machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht bleibt auf dem vorderen Bein.",
+        "Über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Gewicht verlagert sich aufs hintere Bein → das vordere Bein macht die Arbeit, hinten nur leicht abstützen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "SSB Backward Lunge",
+        "Barbell Backward Lunge"
+      ]
+    },
+    {
+      "name": "Barbell Backward Lunge",
+      "synonyms": "Ausfallschritt nach hinten, Backward Lunges, Reverse Lunge, Langhantel",
+      "short": "Ausfallschritt nach hinten mit der Langhantel auf dem oberen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein. Der Schritt nach hinten ist kniefreundlicher und leichter zu kontrollieren als der Ausfallschritt nach vorn.",
+      "steps": [
+        "Langhantel auf dem oberen Rücken, wie beim Back Squat aus dem Rack ausheben.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach hinten machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht bleibt auf dem vorderen Bein.",
+        "Über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Gewicht verlagert sich aufs hintere Bein → das vordere Bein macht die Arbeit, hinten nur leicht abstützen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "safety": "Im Rack ausheben und ablegen; ausreichend Platz zum Schreiten."
+    },
+    {
+      "name": "SSB Backward Lunge",
+      "synonyms": "Ausfallschritt nach hinten, Backward Lunges, Reverse Lunge, Safety Squat Bar",
+      "short": "Ausfallschritt nach hinten mit der Safety Squat Bar auf dem oberen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Safety Squat Bar"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein. Der Schritt nach hinten ist kniefreundlicher und leichter zu kontrollieren als der Ausfallschritt nach vorn.",
+      "steps": [
+        "Safety Squat Bar auf dem oberen Rücken, Griffe vorn, wie beim SSB Squat aus dem Rack ausheben.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Einen großen Schritt nach hinten machen und das hintere Knie kontrolliert Richtung Boden senken.",
+        "Vorderes Knie über dem Fuß, Oberkörper aufrecht, das Gewicht bleibt auf dem vorderen Bein.",
+        "Über das vordere Bein zurück in den Stand drücken. Beine abwechseln oder pro Seite."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Gewicht verlagert sich aufs hintere Bein → das vordere Bein macht die Arbeit, hinten nur leicht abstützen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "safety": "Im Rack ausheben und ablegen; ausreichend Platz zum Schreiten.",
+      "variants": [
+        "Barbell Backward Lunge"
+      ]
+    },
+    {
+      "name": "Forward Lunge (Continuous)",
+      "synonyms": "Walking Lunges, Ausfallschritt-Gehen, Lunges auf Strecke, ohne Gewicht",
+      "short": "Ausfallschritte nach vorn auf Strecke: Statt zurückzudrücken, wird der nächste Schritt direkt nach vorn gesetzt – ohne Gewicht – Grundform zum Lernen der Technik.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbindet Kraft auf einem Bein mit Gleichgewicht und einem fließenden Übergang von Schritt zu Schritt. Durch die Strecke kommen viele Wiederholungen zusammen – gut für Kraftausdauer und Muskelaufbau.",
+      "steps": [
+        "Ohne Gewicht, Hände an der Hüfte oder vor der Brust.",
+        "Zwei Hütchen im Abstand von 10–20 m.",
+        "Großer Schritt nach vorn, das hintere Knie kontrolliert Richtung Boden senken.",
+        "Über das vordere Bein hochdrücken und das hintere Bein direkt nach vorn in den nächsten Ausfallschritt bringen.",
+        "So Schritt für Schritt bis zum zweiten Hütchen."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Jeder Schritt landet sicher, dann der nächste"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Wackeln beim Übergang → kurz stabil werden, dann den nächsten Schritt setzen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "10–20 m",
+      "variants": [
+        "Forward Lunge"
+      ],
+      "progressions": [
+        "KB/DB Forward Lunge (Continuous)"
+      ]
+    },
+    {
+      "name": "KB/DB Forward Lunge (Continuous)",
+      "synonyms": "Walking Lunges, Ausfallschritt-Gehen, Lunges auf Strecke, Kettlebell Lunge, Dumbbell Lunge, Kurzhantel",
+      "short": "Ausfallschritte nach vorn auf Strecke: Statt zurückzudrücken, wird der nächste Schritt direkt nach vorn gesetzt – mit Kettlebell oder Kurzhanteln.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Verbindet Kraft auf einem Bein mit Gleichgewicht und einem fließenden Übergang von Schritt zu Schritt. Durch die Strecke kommen viele Wiederholungen zusammen – gut für Kraftausdauer und Muskelaufbau.",
+      "steps": [
+        "Eine Kettlebell vor der Brust (Goblet) oder je eine Kurzhantel/Kettlebell seitlich in den Händen halten.",
+        "Zwei Hütchen im Abstand von 10–20 m.",
+        "Großer Schritt nach vorn, das hintere Knie kontrolliert Richtung Boden senken.",
+        "Über das vordere Bein hochdrücken und das hintere Bein direkt nach vorn in den nächsten Ausfallschritt bringen.",
+        "So Schritt für Schritt bis zum zweiten Hütchen."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Jeder Schritt landet sicher, dann der nächste"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt nach vorn → Brust aufrecht, Rumpf fest.",
+        "Wackeln beim Übergang → kurz stabil werden, dann den nächsten Schritt setzen."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "10–20 m",
+      "variants": [
+        "KB/DB Forward Lunge"
+      ]
+    },
+    {
+      "name": "Cossack Squat",
+      "synonyms": "Kosakenkniebeuge, Cossack Squats, tiefe seitliche Kniebeuge",
+      "short": "Sehr tiefe seitliche Kniebeuge auf ein Bein, das andere Bein bleibt gestreckt mit der Fußspitze nach oben – anspruchsvoll für Mobilität, Kraft und Koordination.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Technik",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte",
+          "Leiste",
+          "Sprunggelenk"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "ohne",
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Verbindet Kraft auf einem Bein mit viel Beweglichkeit in Hüfte, Leiste und Sprunggelenk. Wer tief und kontrolliert in diese Position kommt, ist für seitliche Ausfallschritte, Grätschen und Richtungswechsel im Spiel gut vorbereitet.",
+      "steps": [
+        "Sehr breit stehen, Fußspitzen leicht nach außen.",
+        "Das Gewicht auf ein Bein verlagern und tief in dieses Bein absitzen – Ferse bleibt am Boden, Knie über der Fußspitze.",
+        "Das andere Bein bleibt gestreckt, die Fußspitze zeigt nach oben, die Ferse bleibt am Boden.",
+        "Oberkörper möglichst aufrecht, ganz unten kurz stabil sein.",
+        "Über die Mitte zur anderen Seite wechseln.",
+        "Leichter machen: sich vorn an einer Stange oder einem Partner festhalten, oder eine Hantelscheibe vor der Brust halten und sie in der unteren Position nach vorn schieben – das hilft beim Gleichgewicht und man bleibt aufrechter."
+      ],
+      "cues": [
+        "Setz dich tief auf die Ferse",
+        "Zehen des langen Beins zeigen zur Decke"
+      ],
+      "errors": [
+        "Ferse des gebeugten Beins hebt ab → nur so tief wie die Ferse unten bleibt, ggf. festhalten.",
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberkörper kippt weit nach vorn → Gegengewicht nach vorn schieben, Brust aufrecht."
+      ],
+      "safety": "Langsam an die volle Tiefe herantasten, Leiste vorher aufwärmen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–8 pro Seite",
+      "variants": [
+        "Skater Squat"
+      ]
+    }
+  ]
+}
