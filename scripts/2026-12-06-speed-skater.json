@@ -1,0 +1,54 @@
+{
+  "exercises": [
+    {
+      "name": "Speed Skater mit Reset",
+      "synonyms": "Speed Skater Reset, Reactive Skater, schneller Skater mit Rückstoß",
+      "short": "Vom Standbein seitlich aufs Arbeitsbein springen, dort nur ganz kurz Bodenkontakt und sofort zurück aufs Standbein drücken – kurz zurücksetzen, nächste Wiederholung. Ca. 8 pro Seite.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Trainiert einen schnellen, kraftvollen seitlichen Bodenkontakt und das sofortige Zurückdrücken – wie beim Antäuschen oder schnellen Richtungswechsel im Spiel. Das Arbeitsbein lernt, seitliche Kraft in kürzester Zeit aufzunehmen und wieder abzugeben.",
+      "steps": [
+        "Auf dem linken Bein stehen (Standbein), leicht gebeugt, ein Hütchen als Landepunkt seitlich rechts.",
+        "Seitlich nach rechts springen und auf dem rechten Bein (Arbeitsbein) landen.",
+        "Nur ganz kurzer Bodenkontakt auf dem rechten Bein – sofort kraftvoll zurück aufs linke Bein drücken.",
+        "Auf dem linken Bein kurz länger stehen und neu ansetzen (Reset), dann die nächste Wiederholung.",
+        "Ca. 8 Wiederholungen, dann die Seiten tauschen. Steigern: Landepunkt weiter weg – solange der Kontakt trotzdem schnell bleibt."
+      ],
+      "cues": [
+        "Rechts nur antippen, als wäre der Boden heiß – sofort zurück",
+        "Drück dich weg wie von einer Wand"
+      ],
+      "errors": [
+        "Kontakt auf dem Arbeitsbein wird lang, man sinkt ein → Abstand verkürzen, bis der Kontakt wieder schnell ist.",
+        "Knie knickt auf dem Arbeitsbein nach innen → Knie über der Fußspitze, kleinerer Abstand.",
+        "Kein Reset, es wird ein durchgehender Skater → auf dem Standbein kurz stabil werden, dann neu starten."
+      ],
+      "safety": "Sobald die Kontakte langsamer werden, Abstand verkürzen oder Satz beenden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 8 pro Seite",
+      "regressions": [
+        "Skater Jump + Stick"
+      ],
+      "variants": [
+        "Skater Jumps"
+      ]
+    }
+  ]
+}
