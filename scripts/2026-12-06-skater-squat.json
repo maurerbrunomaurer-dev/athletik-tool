@@ -1,0 +1,105 @@
+{
+  "exercises": [
+    {
+      "name": "Skater Squat",
+      "synonyms": "Skater Squats, einbeinige Kniebeuge mit Knie zum Boden, Single Leg Skater Squat",
+      "short": "Einbeinige Kniebeuge: Das freie Bein ist nach hinten angewinkelt, man geht tief, bis das hintere Knie den Boden berührt – Oberkörper möglichst aufrecht.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Maximalkraft",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "ohne",
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein und fordert gleichzeitig Gleichgewicht und Kniestabilität – genau wie beim Abbremsen, Abspringen und Landen auf einem Bein im Spiel. Eine sehr wirksame Übung zur Verletzungsvorbeugung am Knie.",
+      "steps": [
+        "Auf einem Bein stehen, das andere Bein ist nach hinten angewinkelt (Unterschenkel zeigt nach hinten).",
+        "Langsam in die Knie gehen, das Standbein beugt sich, der Oberkörper bleibt möglichst aufrecht.",
+        "So tief, bis das hintere Knie den Boden leicht berührt.",
+        "Kraftvoll über das Standbein wieder hochdrücken. Danach das Bein wechseln.",
+        "Optional ein leichtes Gegengewicht (z. B. 5-kg-Hantelscheibe) mit beiden Händen halten und es in der unteren Position nach vorn schieben – das hilft beim Gleichgewicht und man bleibt aufrechter.",
+        "Leichter machen: 2–3 Polster unter das hintere Knie legen und nur bis zu den Polstern absenken."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Setz das hintere Knie leise ab wie auf ein rohes Ei"
+      ],
+      "errors": [
+        "Oberkörper kippt weit nach vorn, es wird eine Hüftbeuge → Brust aufrecht halten, Gegengewicht nach vorn schieben.",
+        "Knie des Standbeins fällt nach innen → Knie über der Fußspitze halten, langsamer und weniger tief.",
+        "Hinteres Knie knallt auf den Boden → kontrolliert absenken und nur leicht aufsetzen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "4–8 pro Bein",
+      "progressions": [
+        "Skater Squat auf Erhöhung"
+      ]
+    },
+    {
+      "name": "Skater Squat auf Erhöhung",
+      "synonyms": "Elevated Skater Squat, Deficit Skater Squat, Skater Squat auf Box",
+      "short": "Skater Squat auf einer niedrigen Erhöhung: Man steht höher und muss weiter nach unten, bis das hintere Knie den Boden berührt – größerer Bewegungsumfang.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Maximalkraft",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Box",
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Die schwerere Stufe des Skater Squats: Durch die Erhöhung wird der Bewegungsweg länger und die Kniebeuge tiefer. Das baut noch mehr Kraft und Kontrolle auf einem Bein in tiefen Gelenkwinkeln auf.",
+      "steps": [
+        "Mit einem Bein auf eine niedrige Erhöhung stellen (stabile Box, Stufe oder gestapelte Scheiben), das andere Bein nach hinten angewinkelt.",
+        "Langsam in die Knie gehen, Oberkörper möglichst aufrecht.",
+        "Tiefer als beim normalen Skater Squat absenken, bis das hintere Knie den Boden neben der Erhöhung berührt.",
+        "Kraftvoll über das Standbein hochdrücken. Danach das Bein wechseln.",
+        "Optional ein leichtes Gegengewicht (z. B. 5-kg-Hantelscheibe) mit beiden Händen halten und es in der unteren Position nach vorn schieben – das hilft beim Gleichgewicht und man bleibt aufrechter."
+      ],
+      "cues": [
+        "Brust stolz, Knie zur Fußspitze",
+        "Ganz tief – und kontrolliert wieder hoch"
+      ],
+      "errors": [
+        "Oberkörper kippt weit nach vorn, es wird eine Hüftbeuge → Brust aufrecht halten, Gegengewicht nach vorn schieben.",
+        "Knie des Standbeins fällt nach innen → Knie über der Fußspitze halten, langsamer und weniger tief.",
+        "Hinteres Knie knallt auf den Boden → kontrolliert absenken und nur leicht aufsetzen."
+      ],
+      "safety": "Erst wenn der normale Skater Squat sauber bis zum Boden gelingt. Die Erhöhung muss rutschfest stehen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "4–8 pro Bein"
+    }
+  ]
+}
