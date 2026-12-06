@@ -1,0 +1,55 @@
+{
+  "exercises": [
+    {
+      "name": "Sissy Squat",
+      "synonyms": "Sissy Squats, Sissy-Kniebeuge, Knie-zum-Boden-Kniebeuge",
+      "short": "Kniebeuge mit gestreckter Hüfte: Die Knie wandern nach vorn Richtung Boden, Körper bleibt von Knie bis Kopf eine Linie – optional mit Festhalten.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Verletzungsprävention",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert gezielt die vordere Oberschenkelmuskulatur und die Sehnen rund ums Knie in tiefer Kniebeugung – genau die Belastung beim Abbremsen und Landen. Das macht das Knie belastbarer und hilft, Knieproblemen vorzubeugen.",
+      "steps": [
+        "Hüftbreit stehen. Optional mit einer Hand an einer Wand, Stange oder einem Rack festhalten.",
+        "Hüfte gestreckt lassen – Körper ist von den Knien bis zum Kopf eine gerade Linie.",
+        "Langsam die Knie nach vorn Richtung Boden schieben, die Fersen heben dabei ab.",
+        "So tief, bis die Knie den Boden berühren (oder bis zur gewählten Tiefe).",
+        "Mit gestreckter Hüfte über die Oberschenkel wieder hochdrücken.",
+        "Leichter machen (weniger Bewegungsumfang): Polster vor sich legen und die Knie nur bis zu den Polstern absenken statt bis zum Boden."
+      ],
+      "cues": [
+        "Bleib ein Brett von Knie bis Kopf",
+        "Schieb die Knie nach vorn zum Boden"
+      ],
+      "errors": [
+        "Hüfte knickt ein, man setzt sich nach hinten → Gesäß anspannen, Hüfte bleibt gestreckt.",
+        "Zu schnell abgesenkt, die Knie knallen auf → langsam und kontrolliert absenken, ggf. Polster nutzen.",
+        "Hohlkreuz → Bauch fest, Becken leicht nach vorn kippen."
+      ],
+      "safety": "Langsam an die volle Tiefe herantasten. Bei Knieschmerzen die Tiefe mit Polstern begrenzen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "4–12",
+      "variants": [
+        "Skater Squat"
+      ]
+    }
+  ]
+}
