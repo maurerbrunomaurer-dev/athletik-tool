@@ -1,0 +1,299 @@
+{
+  "exercises": [
+    {
+      "name": "Goblet Squat mit Fersenerhöhung",
+      "synonyms": "Heel Elevated Goblet Squat, Goblet Squat auf Keil, Fersenerhöhte Kniebeuge",
+      "short": "Goblet Squat mit erhöhten Fersen: Gewicht vor der Brust, Fersen auf Keil oder Scheiben – so bleibt man leicht aufrecht und kommt tief.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel",
+          "Medizinball",
+          "Fersenkeil"
+        ]
+      },
+      "why": "Die Fersenerhöhung nimmt den Anspruch an die Beweglichkeit im Sprunggelenk weg. Dadurch bleibt der Oberkörper aufrecht und die Kniebeuge wird tiefer und sauberer – sinnvoll für Einsteiger, aber auch für Fortgeschrittene, um die volle Bewegung zu trainieren.",
+      "steps": [
+        "Fersen auf einen Keil oder flache Hantelscheiben stellen, Füße etwa schulterbreit.",
+        "Eine Kettlebell, Kurzhantel oder einen Medizinball dicht vor der Brust halten, Ellbogen zeigen nach unten.",
+        "Kontrolliert tief in die Hocke gehen, Oberkörper bleibt aufrecht, Knie schieben nach vorn über die Zehen.",
+        "Unten kurz stabil sein, dann kraftvoll durch die ganzen Füße wieder hochdrücken."
+      ],
+      "cues": [
+        "Setz dich zwischen deine Fersen",
+        "Brust stolz nach vorn"
+      ],
+      "errors": [
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Nicht tief genug oder Rücken rundet sich unten → nur so tief, wie der Rücken gerade bleibt; Fersenerhöhung nutzen.",
+        "Gewicht wandert von der Brust weg → Gewicht dicht am Körper halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "4–16",
+      "progressions": [
+        "Goblet Squat"
+      ]
+    },
+    {
+      "name": "Goblet Squat",
+      "synonyms": "KB Goblet Squat, Kettlebell Goblet Squat, DB Goblet Squat, Dumbbell Goblet Squat, MB Goblet Squat, MB Squat, Medizinball Squat, Kniebeuge mit Medizinball",
+      "short": "Kniebeuge mit einem Gewicht (Kettlebell, Kurzhantel oder Medizinball) dicht vor der Brust – die Grundübung für die Kniebeuge.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel",
+          "Medizinball"
+        ]
+      },
+      "why": "Das Gewicht vor der Brust zieht den Oberkörper automatisch in eine aufrechte Position. So lernen die Spieler eine saubere, tiefe Kniebeuge und kräftigen Oberschenkel und Gesäß – die Grundlage für Sprünge, Sprints und alle schwereren Kniebeugen. Welches Gewicht man nimmt, ist egal.",
+      "steps": [
+        "Füße etwa schulterbreit, Fußspitzen leicht nach außen.",
+        "Kettlebell, Kurzhantel oder Medizinball dicht vor der Brust halten, Ellbogen zeigen nach unten.",
+        "Kontrolliert tief in die Hocke gehen, Oberkörper bleibt aufrecht, Knie schieben nach außen über die Zehen.",
+        "Unten kurz stabil sein, dann kraftvoll durch die ganzen Füße wieder hochdrücken.",
+        "Optional mit Fersenerhöhung (Keil oder flache Hantelscheiben unter den Fersen): weniger Anspruch an die Beweglichkeit im Sprunggelenk, man bleibt aufrechter und kommt tiefer."
+      ],
+      "cues": [
+        "Setz dich zwischen deine Fersen",
+        "Drück den Boden weg"
+      ],
+      "errors": [
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Fersen heben ab → Gewicht über dem Mittelfuß, ggf. Fersenerhöhung.",
+        "Nicht tief genug oder Rücken rundet sich unten → nur so tief, wie der Rücken gerade bleibt; Fersenerhöhung nutzen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "4–16",
+      "progressions": [
+        "Squat mit Stab"
+      ]
+    },
+    {
+      "name": "Squat mit Stab",
+      "synonyms": "Front Squat mit Stab, PVC Squat, Stick Squat, Kniebeuge mit Stab",
+      "short": "Kniebeuge mit einem leichten Stab vorne auf den Schultern (Front-Squat-Position) – um das Aufrechtbleiben ohne Gewicht zu üben.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Stab"
+        ]
+      },
+      "why": "Bereitet auf Kniebeugen mit der Langhantel vor: Die Spieler lernen die Halteposition und einen aufrechten Oberkörper, ohne dass ein Gewicht die Technik stört.",
+      "steps": [
+        "Einen leichten Stab vorne auf die Schultern legen, die Arme dabei gestreckt nach vorn ausstrecken oder die Hände locker am Stab, Ellbogen hoch.",
+        "Füße etwa schulterbreit, Fußspitzen leicht nach außen.",
+        "Tief in die Hocke gehen – der Stab darf nicht nach vorn rutschen, der Oberkörper bleibt aufrecht.",
+        "Wieder hochdrücken. Optional mit Fersenerhöhung (Keil oder flache Hantelscheiben unter den Fersen): weniger Anspruch an die Beweglichkeit im Sprunggelenk, man bleibt aufrechter und kommt tiefer."
+      ],
+      "cues": [
+        "Ellbogen hoch, Brust hoch",
+        "Der Stab bleibt auf den Schultern liegen"
+      ],
+      "errors": [
+        "Stab rollt nach vorn → Oberkörper aufrechter, Ellbogen höher.",
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Fersen heben ab → Gewicht über dem Mittelfuß, ggf. Fersenerhöhung."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–10",
+      "progressions": [
+        "Safety Squat Bar Squat"
+      ]
+    },
+    {
+      "name": "Safety Squat Bar Squat",
+      "synonyms": "SSB Squat, Safety Bar Squat, Kniebeuge mit Safety Squat Bar",
+      "short": "Kniebeuge mit der Safety Squat Bar auf dem Rücken – leichter aufrecht zu halten als die Langhantel, Zwischenschritt zwischen Goblet Squat und Front/Back Squat.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Safety Squat Bar"
+        ]
+      },
+      "why": "Die Safety Squat Bar liegt durch ihre Griffe und Form weiter vorn – man bleibt leichter aufrecht und braucht weniger Schulterbeweglichkeit als bei der Langhantel. So lässt sich schon mit höherem Gewicht trainieren, bevor Front und Back Squat sicher sitzen.",
+      "steps": [
+        "Die Bar im Rack auf Schulterhöhe einhängen, darunter gehen, Polster auf den oberen Rücken, Griffe vorn fassen.",
+        "Mit beiden Beinen ausheben, 1–2 Schritte zurück, Füße schulterbreit.",
+        "Einatmen, Rumpf fest, tief in die Hocke gehen, Oberkörper aufrecht.",
+        "Kraftvoll hochdrücken. Optional mit Fersenerhöhung (Keil oder flache Hantelscheiben unter den Fersen): weniger Anspruch an die Beweglichkeit im Sprunggelenk, man bleibt aufrechter und kommt tiefer."
+      ],
+      "cues": [
+        "Brust stolz, Blick nach vorn",
+        "Drück den Boden weg"
+      ],
+      "errors": [
+        "Bar zieht den Oberkörper nach vorn → Griffe aktiv nach unten drücken, Brust hoch.",
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Nicht tief genug oder Rücken rundet sich unten → nur so tief, wie der Rücken gerade bleibt; Fersenerhöhung nutzen."
+      ],
+      "safety": "Im Rack mit Sicherheitsablagen trainieren.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8",
+      "progressions": [
+        "Back Squat",
+        "Front Squat"
+      ]
+    },
+    {
+      "name": "Back Squat",
+      "synonyms": "Langhantel-Kniebeuge, Kniebeuge, Barbell Back Squat, Nackenkniebeuge",
+      "short": "Kniebeuge mit der Langhantel auf dem oberen Rücken – die finale Kniebeuge-Variante für maximale Kraft.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Mit der Langhantel lässt sich am meisten Gewicht bewegen. Das baut maximale Kraft in Beinen und Hüfte auf – die Grundlage für Sprungkraft und Antrittsschnelligkeit.",
+      "steps": [
+        "Langhantel im Rack auf Schulterhöhe, darunter gehen, Stange auf den oberen Rücken (nicht auf den Nacken), Hände etwas breiter als schulterbreit.",
+        "Ausheben, 1–2 Schritte zurück, Füße schulterbreit.",
+        "Einatmen, Rumpf fest, tief in die Hocke gehen, Knie nach außen über die Zehen.",
+        "Kraftvoll hochdrücken, oben ausatmen. Optional mit Fersenerhöhung (Keil oder flache Hantelscheiben unter den Fersen): weniger Anspruch an die Beweglichkeit im Sprunggelenk, man bleibt aufrechter und kommt tiefer."
+      ],
+      "cues": [
+        "Brust stolz, Blick nach vorn",
+        "Spreiz den Boden mit den Füßen auseinander"
+      ],
+      "errors": [
+        "Oberkörper kippt weit nach vorn, die Hüfte kommt zuerst hoch → Brust hoch, Gewicht reduzieren.",
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Nicht tief genug oder Rücken rundet sich unten → nur so tief, wie der Rücken gerade bleibt; Fersenerhöhung nutzen."
+      ],
+      "safety": "Im Rack mit Sicherheitsablagen trainieren. Erst schweres Gewicht, wenn die Technik sitzt.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8",
+      "variants": [
+        "Front Squat"
+      ]
+    },
+    {
+      "name": "Front Squat",
+      "synonyms": "Frontkniebeuge, Barbell Front Squat, Langhantel Front Squat",
+      "short": "Kniebeuge mit der Langhantel vorn auf den Schultern – gleichwertig zum Back Squat, mit sehr aufrechtem Oberkörper.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Die Stange vorn zwingt zu einem sehr aufrechten Oberkörper und betont die Oberschenkelvorderseite. Eine gleichwertige Alternative zum Back Squat, oft rückenschonender.",
+      "steps": [
+        "Langhantel im Rack auf Schulterhöhe, Stange vorn auf die Schultern legen, Finger locker unter der Stange, Ellbogen weit nach vorn-oben.",
+        "Ausheben, 1–2 Schritte zurück, Füße schulterbreit.",
+        "Einatmen, Rumpf fest, tief in die Hocke gehen, Ellbogen bleiben hoch.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Ellbogen hoch, Brust hoch",
+        "Setz dich zwischen deine Fersen"
+      ],
+      "errors": [
+        "Ellbogen sinken ab, die Stange rollt nach vorn → Ellbogen aktiv hoch halten.",
+        "Knie fallen nach innen → Knie in Richtung der Fußspitzen nach außen schieben.",
+        "Nicht tief genug oder Rücken rundet sich unten → nur so tief, wie der Rücken gerade bleibt; Fersenerhöhung nutzen."
+      ],
+      "safety": "Im Rack mit Sicherheitsablagen trainieren. Bei Problemen im Handgelenk Kreuzgriff oder Zughilfen verwenden.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8"
+    }
+  ]
+}
