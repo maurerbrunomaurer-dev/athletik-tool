@@ -1,0 +1,156 @@
+{
+  "exercises": [
+    {
+      "name": "Zercher Squat",
+      "synonyms": "Zercher Kniebeuge, Zercher Squats, Kniebeuge mit Langhantel in der Ellenbogenbeuge",
+      "short": "Kniebeuge mit der Langhantel in den Ellenbogenbeugen vor dem Körper – fördert eine aufrechte Haltung und einen starken Rumpf.",
+      "category": "Kraft",
+      "subcategory": "Squat",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Durch die Stange vor dem Körper bleibt man automatisch aufrecht und der Rumpf muss stark mitarbeiten. Eine gute Alternative, wenn Front oder Back Squat wegen Schulter oder Handgelenk schwierig sind.",
+      "steps": [
+        "Langhantel in den Ellenbogenbeugen halten (Zercher-Position): Unterarme nach oben, Hände vor der Brust, Stange dicht am Körper. Am einfachsten aus dem Rack auf Bauchhöhe aufnehmen.",
+        "Füße etwa schulterbreit, Fußspitzen leicht nach außen.",
+        "Einatmen, Rumpf fest, tief in die Hocke gehen, die Ellbogen zeigen nach unten zwischen die Knie.",
+        "Kraftvoll hochdrücken, Stange bleibt dicht am Körper. Ein Polster oder Handtuch um die Stange macht die Position in den Ellenbogen angenehmer."
+      ],
+      "cues": [
+        "Brust hoch, Stange an den Körper",
+        "Drück den Boden weg"
+      ],
+      "errors": [
+        "Oberer Rücken rundet sich, die Stange zieht nach vorn → Ellbogen hoch, Brust hoch, Gewicht reduzieren.",
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Nicht tief genug → nur so tief, wie der Rücken gerade bleibt; ggf. Fersenerhöhung nutzen."
+      ],
+      "safety": "Im Rack mit Sicherheitsablagen trainieren. Mit leichtem Gewicht an die Position gewöhnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8",
+      "variants": [
+        "Front Squat",
+        "Safety Squat Bar Squat"
+      ]
+    },
+    {
+      "name": "Zercher Forward Lunge",
+      "synonyms": "Zercher Lunge vorwärts, Zercher Ausfallschritt nach vorn",
+      "short": "Ausfallschritt nach vorn mit der Langhantel in den Ellenbogenbeugen.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Kräftigt Bein und Gesäß auf einem Bein. Die Zercher-Position hält den Oberkörper aufrecht und fordert den Rumpf zusätzlich – ein guter Mix aus Beinkraft und Stabilität.",
+      "steps": [
+        "Langhantel in den Ellenbogenbeugen halten (Zercher-Position): Unterarme nach oben, Hände vor der Brust, Stange dicht am Körper. Am einfachsten aus dem Rack auf Bauchhöhe aufnehmen.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Großer Schritt nach vorn, das hintere Knie kontrolliert Richtung Boden senken.",
+        "Kraftvoll über das vordere Bein zurück in den Stand drücken. Beine abwechseln. Ein Polster oder Handtuch um die Stange macht die Position in den Ellenbogen angenehmer."
+      ],
+      "cues": [
+        "Brust hoch, Stange an den Körper",
+        "Drück dich über das Standbein zurück"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberer Rücken rundet sich, die Stange zieht nach vorn → Ellbogen hoch, Brust hoch, Gewicht reduzieren.",
+        "Schritt zu kurz, Knie schiebt weit über die Zehen → größerer Schritt."
+      ],
+      "safety": "Ausreichend Platz zum Schreiten. Mit leichtem Gewicht an die Position gewöhnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "variants": [
+        "Barbell Forward Lunge",
+        "Zercher Backward Lunge"
+      ]
+    },
+    {
+      "name": "Zercher Backward Lunge",
+      "synonyms": "Zercher Reverse Lunge, Zercher Lunge rückwärts, Zercher Ausfallschritt nach hinten",
+      "short": "Ausfallschritt nach hinten mit der Langhantel in den Ellenbogenbeugen.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Kräftigt Bein und Gesäß auf einem Bein, kniefreundlich durch den Schritt nach hinten. Die Zercher-Position hält den Oberkörper aufrecht und fordert den Rumpf zusätzlich.",
+      "steps": [
+        "Langhantel in den Ellenbogenbeugen halten (Zercher-Position): Unterarme nach oben, Hände vor der Brust, Stange dicht am Körper. Am einfachsten aus dem Rack auf Bauchhöhe aufnehmen.",
+        "Aufrecht stehen, Füße hüftbreit.",
+        "Großer Schritt nach hinten, das hintere Knie kontrolliert Richtung Boden senken, Gewicht auf dem vorderen Bein.",
+        "Über das vordere Bein zurück in den Stand drücken. Beine abwechseln. Ein Polster oder Handtuch um die Stange macht die Position in den Ellenbogen angenehmer."
+      ],
+      "cues": [
+        "Brust hoch, Stange an den Körper",
+        "Das vordere Bein macht die Arbeit"
+      ],
+      "errors": [
+        "Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Oberer Rücken rundet sich, die Stange zieht nach vorn → Ellbogen hoch, Brust hoch, Gewicht reduzieren.",
+        "Gewicht verlagert sich aufs hintere Bein → vorderes Bein arbeitet, hinten nur leicht abstützen."
+      ],
+      "safety": "Ausreichend Platz nach hinten. Mit leichtem Gewicht an die Position gewöhnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein",
+      "variants": [
+        "Barbell Backward Lunge"
+      ]
+    }
+  ]
+}
