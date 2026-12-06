@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "name": "Hopback to Broad Jump",
+      "synonyms": "Hop Back to Broad Jump, Rückwärtshop in Standweitsprung, Hopback Broad Jump",
+      "short": "Aus dem beidbeinigen Stand ein kleiner Hop nach hinten und direkt daraus ein Broad Jump nach vorn – für den steilen Schienbeinwinkel wie beim Antritt.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Der kleine Hop nach hinten bringt den Körper in eine Position mit stark nach vorn geneigten Schienbeinen – wie in den ersten Schritten eines Antritts. Aus dieser Position kraftvoll nach vorn abzuspringen, trainiert genau die Kraftrichtung und den Winkel, die für eine starke Beschleunigung gebraucht werden.",
+      "steps": [
+        "Hüftbreit stehen, Arme locker.",
+        "Einen kleinen Hop nach hinten machen und beidbeinig auf dem Vorfuß landen.",
+        "Bei der Landung nach dem Rückwärtshop sind die Schienbeine deutlich nach vorn geneigt – genau dieser steile Winkel ist das Ziel.",
+        "Ohne Pause aus dieser Landung mit Armschwung kraftvoll nach vorn in einen Broad Jump abspringen.",
+        "Weich landen und halten: Füße hüftbreit, Po nach hinten, Knie über den Fußspitzen. Neu hinstellen und wiederholen."
+      ],
+      "cues": [
+        "Kipp die Schienbeine nach vorn wie beim Start",
+        "Hüpf zurück und schieß nach vorn"
+      ],
+      "errors": [
+        "Zu großer Hop nach hinten, man fällt nach hinten → nur ein kleiner Hop, Gewicht bleibt über dem Vorfuß.",
+        "Pause nach dem Rückwärtshop → direkt aus der Landung nach vorn abspringen.",
+        "Schienbeine bleiben senkrecht, der Absprung geht nach oben → Knie bei der Landung nach vorn schieben, Absprung flach nach vorn."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5",
+      "regressions": [
+        "Broad Jumps paused"
+      ],
+      "progressions": [
+        "SL Hopback to Broad Jump"
+      ]
+    },
+    {
+      "name": "SL Hopback to Broad Jump",
+      "synonyms": "Single Leg Hopback to Broad Jump, einbeiniger Rückwärtshop in Weitsprung",
+      "short": "Auf einem Bein ein kleiner Hop nach hinten und direkt daraus ein einbeiniger Weitsprung nach vorn – für den steilen Antrittswinkel auf einem Bein.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "5",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Wie die beidbeinige Version, aber auf einem Bein – so wie beim echten Antritt, bei dem immer ein Bein allein abdrückt. Das Bein muss den Rückwärtshop abfangen und aus dem steilen Schienbeinwinkel heraus maximal nach vorn beschleunigen.",
+      "steps": [
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Einen kleinen Hop nach hinten auf demselben Bein, Landung auf dem Vorfuß.",
+        "Bei der Landung nach dem Rückwärtshop sind die Schienbeine deutlich nach vorn geneigt – genau dieser steile Winkel ist das Ziel.",
+        "Ohne Pause kraftvoll nach vorn in einen einbeinigen Weitsprung abspringen und auf demselben Bein landen.",
+        "Landung halten: Knie über der Fußspitze, Po nach hinten. Wiederholen, dann Beinwechsel."
+      ],
+      "cues": [
+        "Kipp das Schienbein nach vorn wie beim Start",
+        "Lande auf einem Bein und friere ein"
+      ],
+      "errors": [
+        "Knie knickt bei einer der Landungen nach innen → Knie über der Fußspitze, kleiner springen.",
+        "Zu großer Hop nach hinten → nur ein kleiner Hop, Gewicht bleibt über dem Vorfuß.",
+        "Wackeln nach der Weitsprung-Landung → Weite reduzieren, bis die Landung sofort steht."
+      ],
+      "safety": "Hohes Niveau: erst wenn die beidbeinige Version und SL Broad Jumps paused sicher sitzen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–4 pro Bein",
+      "regressions": [
+        "SL Broad Jumps paused"
+      ]
+    }
+  ]
+}
