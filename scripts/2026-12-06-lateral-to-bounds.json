@@ -1,0 +1,111 @@
+{
+  "exercises": [
+    {
+      "name": "Lateral Bound to Forward Bound",
+      "synonyms": "Lateral to Forward Bound, Seitsprung in Sprung nach vorn, Lateral Bound Forward Bound",
+      "short": "Seitlich von einem Bein aufs andere springen, kontrolliert landen und von diesem Bein direkt nach vorn auf das erste Bein springen – Richtungswechsel um 90° auf einem Bein.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral",
+          "horizontal",
+          "multidirektional"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, auf einem Bein eine stabile Position zu halten und die Bewegungsrichtung um 90° umzulenken – von seitlich nach vorn. Das ist genau die Situation beim Richtungswechsel aus einer Seitwärtsbewegung in einen Antritt. Im Fokus stehen saubere Landungen und eine kontrollierte einbeinige Position im Wechsel.",
+      "steps": [
+        "Auf dem linken Bein stehen, leicht in die Knie gehen.",
+        "Mit dem linken Bein seitlich nach rechts abdrücken und auf dem rechten Bein landen.",
+        "Die Landung kontrollieren: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn – die Position muss stabil sein.",
+        "Direkt vom rechten Bein nach vorn abspringen und auf dem linken Bein landen.",
+        "Landung halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn), neu ansetzen und wiederholen – danach gespiegelt (rechts ab, links landen, nach vorn auf rechts)."
+      ],
+      "cues": [
+        "Lande wie eine Statue, dann dreh die Richtung",
+        "Das Knie zeigt bei jeder Landung zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei einer der Landungen nach innen → Knie über der Fußspitze, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der seitlichen Landung → kürzer springen, erst stabil werden, dann weiter.",
+        "Oberkörper kippt zur Seite und zieht nach außen → Brust aufrecht, Hüfte über dem Standbein, dann nach vorn."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite",
+      "regressions": [
+        "Lateral Bound + Stick"
+      ],
+      "variants": [
+        "Lateral Bound to Forward Hop",
+        "Forward Bound + Stick"
+      ]
+    },
+    {
+      "name": "Lateral Bound to Backward Bound",
+      "synonyms": "Lateral to Backward Bound, Seitsprung in Sprung nach hinten, Lateral Bound Backward Bound",
+      "short": "Seitlich von einem Bein aufs andere springen, kontrolliert landen und von diesem Bein direkt nach hinten auf das erste Bein springen – Richtungswechsel um 90° auf einem Bein.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral",
+          "horizontal",
+          "multidirektional"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Spieler lernen, auf einem Bein eine stabile Position zu halten und die Bewegungsrichtung um 90° umzulenken – von seitlich nach hinten. Das trainiert kraftvolles Zurücksetzen aus einer seitlichen Bewegung, wie beim Verteidigen. Im Fokus stehen saubere Landungen und eine kontrollierte einbeinige Position im Wechsel.",
+      "steps": [
+        "Auf dem linken Bein stehen, leicht in die Knie gehen.",
+        "Mit dem linken Bein seitlich nach rechts abdrücken und auf dem rechten Bein landen.",
+        "Die Landung kontrollieren: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn – die Position muss stabil sein.",
+        "Direkt vom rechten Bein nach hinten abspringen und auf dem linken Bein landen.",
+        "Landung halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn), neu ansetzen und wiederholen – danach gespiegelt (rechts ab, links landen, nach hinten auf rechts)."
+      ],
+      "cues": [
+        "Lande wie eine Statue, dann dreh die Richtung",
+        "Das Knie zeigt bei jeder Landung zur Fußspitze"
+      ],
+      "errors": [
+        "Knie knickt bei einer der Landungen nach innen → Knie über der Fußspitze, kürzer springen.",
+        "Wackeln oder Nachhüpfen nach der seitlichen Landung → kürzer springen, erst stabil werden, dann weiter.",
+        "Gewicht fällt beim Sprung nach hinten auf die Fersen → Oberkörper leicht nach vorn, Landung auf dem ganzen Fuß mit Gewicht über dem Mittelfuß."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite",
+      "regressions": [
+        "Lateral Bound + Stick"
+      ],
+      "variants": [
+        "Lateral Bound to Forward Hop",
+        "Lateral Bound to Forward Bound",
+        "SL Hopback to Bilateral Broad Jump"
+      ]
+    }
+  ]
+}
