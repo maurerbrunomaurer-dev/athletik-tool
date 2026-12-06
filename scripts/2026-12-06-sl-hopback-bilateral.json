@@ -1,0 +1,57 @@
+{
+  "exercises": [
+    {
+      "name": "SL Hopback to Bilateral Broad Jump",
+      "synonyms": "Single Leg Hopback to Bilateral Broad Jump, einbeiniger Rückwärtshop in beidbeinigen Weitsprung, Retreating Hop to Broad Jump",
+      "short": "Von einem Bein kraftvoll nach hinten abspringen, beidbeinig landen und direkt daraus einen Broad Jump nach vorn – Fokus auf dem Abdruck nach hinten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Sprünge (beidbeinig)",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ lang (> 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Der einbeinige Abdruck nach hinten trainiert kraftvolles Zurücksetzen („Retreating Patterns of Power“), wie beim schnellen Rückwärtsbewegen im Spiel. Weil man beidbeinig landet und beidbeinig in den Broad Jump geht, ist der schnelle Kontakt danach weniger intensiv als bei der komplett einbeinigen Version – gleichzeitig entsteht wieder der steile Schienbeinwinkel für den Antritt.",
+      "steps": [
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Kraftvoll von diesem Bein nach hinten abspringen.",
+        "Beidbeinig auf dem Vorfuß landen, die Schienbeine sind deutlich nach vorn geneigt.",
+        "Ohne Pause aus dieser Landung mit Armschwung kraftvoll nach vorn in einen Broad Jump abspringen.",
+        "Weich und tief landen und halten. Neu hinstellen, wiederholen, dann das Absprungbein wechseln."
+      ],
+      "cues": [
+        "Stoß dich nach hinten weg, dann schieß nach vorn",
+        "Kipp die Schienbeine nach vorn wie beim Start"
+      ],
+      "errors": [
+        "Der Abdruck nach hinten ist zu klein, es wird nur ein Schritt → bewusst kraftvoll vom Bein nach hinten abspringen.",
+        "Landung nach hinten mit Gewicht auf den Fersen → auf dem Vorfuß landen, Oberkörper leicht nach vorn.",
+        "Pause vor dem Broad Jump → direkt aus der Landung nach vorn abspringen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–4 pro Bein",
+      "regressions": [
+        "Hopback to Broad Jump"
+      ],
+      "progressions": [
+        "SL Hopback to Broad Jump"
+      ],
+      "variants": [
+        "Munoz Drill 1–6"
+      ]
+    }
+  ]
+}
