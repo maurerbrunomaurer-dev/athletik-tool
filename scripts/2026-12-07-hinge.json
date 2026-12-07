@@ -1,0 +1,1007 @@
+{
+  "exercises": [
+    {
+      "name": "Hip Hinge mit Stab",
+      "synonyms": "Hip Hinge Drill, Hüftbeuge mit Stab, Dowel Hinge",
+      "short": "Hüftbeuge üben mit einem Stab am Rücken, der Kopf, oberen Rücken und Becken berührt – Grundlage für alle Kreuzheben-Varianten.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Stab"
+        ]
+      },
+      "why": "Die Spieler lernen, aus der Hüfte statt aus dem Rücken zu beugen. Der Stab gibt sofort Rückmeldung, ob der Rücken gerade bleibt – die wichtigste Technik für alle Hebe- und Hinge-Übungen.",
+      "steps": [
+        "Einen Stab hinten längs an den Rücken halten: eine Hand hinter dem Nacken, eine am unteren Rücken. Der Stab berührt Hinterkopf, oberen Rücken und Becken.",
+        "Hüftbreit stehen, Knie leicht gebeugt.",
+        "Hüfte nach hinten schieben und den Oberkörper nach vorn neigen – alle drei Kontaktpunkte bleiben am Stab.",
+        "Bis etwa zur Waagerechten, dann über die Hüfte wieder aufrichten."
+      ],
+      "cues": [
+        "Schieb den Po nach hinten, als würdest du eine Tür mit dem Po schließen",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Stab verliert den Kontakt am Kopf oder Becken → Rücken lang machen, nicht rund oder ins Hohlkreuz.",
+        "Es wird eine Kniebeuge, die Knie schieben nach vorn → Hüfte nach hinten schieben, Knie nur leicht gebeugt."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–10",
+      "progressions": [
+        "KB Deadlift"
+      ]
+    },
+    {
+      "name": "KB Deadlift",
+      "synonyms": "Kettlebell Deadlift, Kreuzheben mit Kettlebell",
+      "short": "Kreuzheben mit einer Kettlebell zwischen den Füßen – der Einstieg ins Heben vom Boden.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule",
+          "Knie"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Kettlebell"
+        ]
+      },
+      "why": "Die Hüftbeuge wird jetzt mit Gewicht vom Boden geübt. Die Kettlebell steht zentral zwischen den Füßen, so ist die Technik leicht zu lernen und sicher.",
+      "steps": [
+        "Kettlebell mittig zwischen die Füße stellen, Füße hüftbreit.",
+        "Hüfte nach hinten schieben, Knie beugen, mit geradem Rücken den Griff fassen.",
+        "Schultern über der Kettlebell, Rücken lang, Spannung aufbauen.",
+        "Durch die Füße drücken und mit der Hüfte nach vorn aufrichten.",
+        "Kontrolliert genauso wieder absetzen."
+      ],
+      "cues": [
+        "Drück den Boden weg",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Mit den Armen hochgezogen → Arme bleiben lang, die Beine und die Hüfte heben."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "KB/DB Romanian Deadlift",
+        "Trap Bar Deadlift",
+        "KB Swing"
+      ]
+    },
+    {
+      "name": "KB/DB Romanian Deadlift",
+      "synonyms": "KB RDL, DB RDL, Kettlebell RDL, Dumbbell RDL, Rumänisches Kreuzheben mit Kurzhanteln",
+      "short": "Rumänisches Kreuzheben mit Kettlebell oder Kurzhanteln: Hüfte nach hinten, Gewicht gleitet an den Beinen nach unten – Fokus auf die hintere Oberschenkelmuskulatur.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Kräftigt die hintere Oberschenkelmuskulatur und das Gesäß in der Dehnung – genau dort, wo beim Sprinten Zerrungen entstehen. Eine der wichtigsten Übungen zur Verletzungsvorbeugung im Fußball.",
+      "steps": [
+        "Eine Kettlebell oder zwei Kurzhanteln vor den Oberschenkeln halten.",
+        "Hüftbreit stehen, Knie leicht gebeugt.",
+        "Die Hüfte nach hinten schieben und den Oberkörper mit geradem Rücken nach vorn neigen, das Gewicht gleitet dicht an den Beinen entlang.",
+        "So weit absenken, bis man eine deutliche Dehnung hinten im Oberschenkel spürt (meist knapp unter dem Knie).",
+        "Hüfte kraftvoll nach vorn schieben und aufrichten, oben das Gesäß anspannen."
+      ],
+      "cues": [
+        "Schieb den Po nach hinten, als würdest du eine Tür mit dem Po schließen",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Es wird eine Kniebeuge, die Knie schieben nach vorn → Hüfte nach hinten schieben, Knie nur leicht gebeugt.",
+        "Gewicht pendelt weit vom Körper weg → dicht an den Beinen entlang führen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "Barbell Romanian Deadlift"
+      ]
+    },
+    {
+      "name": "Barbell Romanian Deadlift",
+      "synonyms": "Barbell RDL, Rumänisches Kreuzheben, Langhantel RDL, Romanian Deadlift",
+      "short": "Rumänisches Kreuzheben mit der Langhantel – schwerer Hinge mit Fokus auf hintere Oberschenkel und Gesäß.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Mit der Langhantel lässt sich die hintere Kette mit viel Gewicht trainieren. Starke Hamstrings und ein starkes Gesäß schützen vor Zerrungen und verbessern Sprint und Sprungkraft.",
+      "steps": [
+        "Langhantel aus dem Rack auf Hüfthöhe nehmen, schulterbreiter Griff.",
+        "Hüftbreit stehen, Knie leicht gebeugt.",
+        "Die Hüfte nach hinten schieben und den Oberkörper mit geradem Rücken nach vorn neigen, das Gewicht gleitet dicht an den Beinen entlang.",
+        "So weit absenken, bis man eine deutliche Dehnung hinten im Oberschenkel spürt (meist knapp unter dem Knie).",
+        "Hüfte kraftvoll nach vorn schieben und aufrichten, oben das Gesäß anspannen."
+      ],
+      "cues": [
+        "Schieb den Po nach hinten, als würdest du eine Tür mit dem Po schließen",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Es wird eine Kniebeuge, die Knie schieben nach vorn → Hüfte nach hinten schieben, Knie nur leicht gebeugt.",
+        "Stange entfernt sich vom Körper → Stange an den Beinen entlang schieben, Schultern zurück."
+      ],
+      "safety": "Aus dem Rack starten. Erst schwer, wenn die Technik mit Kurzhanteln sitzt.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "4–8",
+      "variants": [
+        "Good Morning"
+      ]
+    },
+    {
+      "name": "Trap Bar Deadlift",
+      "synonyms": "Hex Bar Deadlift, Trap Bar Kreuzheben, Hexbar",
+      "short": "Kreuzheben mit der Trap Bar (Sechseckstange) – man steht in der Stange, das ist gelenkschonender und leichter zu lernen als mit der Langhantel.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Power"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Knie",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Trap Bar"
+        ]
+      },
+      "why": "Durch die Griffposition seitlich am Körper bleibt der Oberkörper aufrechter und der Rücken wird weniger belastet. So lassen sich auch Jugendliche sicher mit hohem Gewicht an Maximalkraft heranführen.",
+      "steps": [
+        "In die Mitte der Trap Bar stellen, Füße hüftbreit.",
+        "Hüfte nach hinten, Knie beugen, die Griffe seitlich fassen, Rücken gerade.",
+        "Spannung aufbauen, Brust hoch.",
+        "Durch die Füße drücken und aufrichten, oben das Gesäß anspannen.",
+        "Kontrolliert wieder absetzen."
+      ],
+      "cues": [
+        "Drück den Boden weg",
+        "Brust stolz, Rücken lang"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Hüfte kommt zuerst hoch, Beine strecken sich zu früh → Brust und Hüfte steigen gleichzeitig."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–6",
+      "progressions": [
+        "Barbell Deadlift"
+      ],
+      "variants": [
+        "Barbell Deadlift"
+      ]
+    },
+    {
+      "name": "Barbell Deadlift",
+      "synonyms": "Kreuzheben, Conventional Deadlift, Langhantel Kreuzheben, konventionelles Kreuzheben",
+      "short": "Klassisches Kreuzheben mit der Langhantel vom Boden – maximale Kraft für Beine, Hüfte und Rücken.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Knie",
+          "Wirbelsäule"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Eine der stärksten Ganzkörperübungen für Maximalkraft. Sie baut die Kraft auf, die beim Antritt, Springen und in Zweikämpfen gebraucht wird.",
+      "steps": [
+        "Hüftbreit stehen, die Stange über der Fußmitte.",
+        "Hüfte nach hinten, Knie beugen, Stange etwas außerhalb der Knie fassen.",
+        "Rücken lang, Schultern leicht vor der Stange, Spannung aufbauen („Stange an die Beine ziehen“).",
+        "Durch die Füße drücken und die Stange dicht am Körper hochführen, oben Hüfte strecken.",
+        "Kontrolliert mit Hüfte zuerst wieder ablegen."
+      ],
+      "cues": [
+        "Drück den Boden weg",
+        "Stange an die Beine"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Stange entfernt sich vom Körper → Lat anspannen, Stange dicht führen.",
+        "Hüfte schießt zuerst hoch → Brust und Hüfte steigen gemeinsam."
+      ],
+      "safety": "Nur mit sicherer Technik und angemessenem Gewicht. Bei Jugendlichen eher Trap Bar.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "2–6"
+    },
+    {
+      "name": "Good Morning",
+      "synonyms": "Good Mornings, Barbell Good Morning, SSB Good Morning",
+      "short": "Hüftbeuge mit Langhantel oder Safety Squat Bar auf dem Rücken – trainiert hintere Oberschenkel und Rückenstrecker.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel",
+          "Safety Squat Bar"
+        ]
+      },
+      "why": "Kräftigt die gesamte hintere Kette in der Hüftbeuge, mit dem Gewicht weit weg von der Hüfte. Das macht den Rücken stabil und die Hamstrings belastbar.",
+      "steps": [
+        "Langhantel oder Safety Squat Bar wie beim Squat auf den oberen Rücken legen, hüftbreit stehen.",
+        "Knie leicht beugen, Rumpf fest.",
+        "Hüfte nach hinten schieben und den Oberkörper mit geradem Rücken nach vorn neigen, bis zu einer deutlichen Dehnung hinten im Oberschenkel.",
+        "Über die Hüfte wieder aufrichten."
+      ],
+      "cues": [
+        "Schieb den Po nach hinten, als würdest du eine Tür mit dem Po schließen",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Es wird eine Kniebeuge, die Knie schieben nach vorn → Hüfte nach hinten schieben, Knie nur leicht gebeugt."
+      ],
+      "safety": "Mit leichtem Gewicht beginnen, im Rack mit Ablagen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–10"
+    },
+    {
+      "name": "SL RDL mit Stab",
+      "synonyms": "Standwaage mit Stab, Single Leg RDL mit Stab, einbeiniger Hinge mit Stab",
+      "short": "Einbeiniges rumänisches Kreuzheben mit einem Stab am Rücken als Rückmeldung – die Standwaage sauber lernen.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Stab"
+        ]
+      },
+      "why": "Der Stab am Rücken zeigt sofort, ob der Rücken gerade bleibt und die Hüfte nicht aufdreht. So lernen die Spieler die einbeinige Hüftbeuge mit gutem Gleichgewicht.",
+      "steps": [
+        "Stab hinten längs an den Rücken halten (Hinterkopf, oberer Rücken, Becken berühren den Stab).",
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Oberkörper nach vorn neigen und gleichzeitig das freie Bein gestreckt nach hinten heben – Körper und hinteres Bein bilden eine Linie.",
+        "Hüfte bleibt gerade (nicht aufdrehen), so weit absenken, bis eine Dehnung hinten im Oberschenkel spürbar ist.",
+        "Über das Standbein zurück in den Stand, dann das Bein wechseln."
+      ],
+      "cues": [
+        "Mach dich lang wie eine Waage",
+        "Hüfte bleibt parallel zum Boden"
+      ],
+      "errors": [
+        "Hüfte dreht auf, das hintere Bein zeigt zur Seite → Fußspitze des hinteren Beins zeigt zum Boden.",
+        "Stab verliert den Kontakt → Rücken lang, nicht rund."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–8 pro Bein",
+      "progressions": [
+        "SL RDL ohne Gewicht"
+      ]
+    },
+    {
+      "name": "SL RDL ohne Gewicht",
+      "synonyms": "Standwaage, Single Leg RDL, einbeiniges rumänisches Kreuzheben ohne Gewicht",
+      "short": "Einbeiniges rumänisches Kreuzheben ohne Gewicht (Standwaage) – Gleichgewicht, Hüftkontrolle und hintere Oberschenkel.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Technik",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt die hintere Kette auf einem Bein und trainiert dabei Gleichgewicht und Hüftstabilität. Das schützt Knie und hintere Oberschenkel bei einbeinigen Belastungen im Spiel.",
+      "steps": [
+        "Arme locker hängen lassen oder nach vorn strecken. Optional mit einer Hand leicht an einer Wand abstützen.",
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Oberkörper nach vorn neigen und gleichzeitig das freie Bein gestreckt nach hinten heben – Körper und hinteres Bein bilden eine Linie.",
+        "Hüfte bleibt gerade (nicht aufdrehen), so weit absenken, bis eine Dehnung hinten im Oberschenkel spürbar ist.",
+        "Über das Standbein zurück in den Stand, dann das Bein wechseln."
+      ],
+      "cues": [
+        "Mach dich lang wie eine Waage",
+        "Hüfte bleibt parallel zum Boden"
+      ],
+      "errors": [
+        "Hüfte dreht auf → Fußspitze des hinteren Beins zeigt zum Boden.",
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Standbein ganz gestreckt und steif → Knie leicht gebeugt lassen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10 pro Bein",
+      "progressions": [
+        "KB/DB SL RDL"
+      ],
+      "variants": [
+        "Kickstand RDL"
+      ]
+    },
+    {
+      "name": "KB/DB SL RDL",
+      "synonyms": "Single Leg RDL mit Kettlebell, Single Leg RDL mit Kurzhantel, Standwaage mit Gewicht",
+      "short": "Einbeiniges rumänisches Kreuzheben mit Kettlebell oder Kurzhantel – Kraft und Stabilität der hinteren Kette auf einem Bein.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Mit Gewicht wird die einbeinige Hüftbeuge zur echten Kraftübung für Hamstrings und Gesäß – bei gleichzeitigem Gleichgewichtstraining.",
+      "steps": [
+        "Gewicht in der Hand gegenüber vom Standbein halten (oder je eine Kurzhantel in beiden Händen).",
+        "Auf einem Bein stehen, Knie leicht gebeugt.",
+        "Oberkörper nach vorn neigen und gleichzeitig das freie Bein gestreckt nach hinten heben – Körper und hinteres Bein bilden eine Linie.",
+        "Hüfte bleibt gerade (nicht aufdrehen), so weit absenken, bis eine Dehnung hinten im Oberschenkel spürbar ist.",
+        "Über das Standbein zurück in den Stand, dann das Bein wechseln."
+      ],
+      "cues": [
+        "Mach dich lang wie eine Waage",
+        "Das Gewicht gleitet am Standbein nach unten"
+      ],
+      "errors": [
+        "Hüfte dreht auf → Fußspitze des hinteren Beins zeigt zum Boden.",
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Gewicht zieht den Oberkörper zur Seite → Rumpf fest, Schultern parallel."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–10 pro Bein"
+    },
+    {
+      "name": "Kickstand RDL",
+      "synonyms": "Kickstand Hinge, B-Stance RDL, Kickstand Romanian Deadlift",
+      "short": "Rumänisches Kreuzheben mit fast der ganzen Last auf einem Bein, das andere Bein steht nur mit den Zehen leicht dahinter als Stütze.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Der Zwischenschritt zwischen beidbeinig und einbeinig: Ein Bein arbeitet fast allein, das hintere Bein hilft nur beim Gleichgewicht. So kann man schon mit gutem Gewicht einbeinig trainieren.",
+      "steps": [
+        "Kettlebell oder Kurzhanteln vor den Oberschenkeln halten.",
+        "Ein Bein normal hinstellen, das andere mit der Ferse etwa auf Höhe der Ferse des Standbeins nach hinten setzen und nur auf den Zehen abstützen (Kickstand).",
+        "Etwa 80–90 % des Gewichts liegen auf dem vorderen Bein.",
+        "Hüfte nach hinten schieben, Oberkörper mit geradem Rücken nach vorn neigen bis zur Dehnung hinten im Oberschenkel.",
+        "Über die Hüfte aufrichten. Nach den Wiederholungen die Seite wechseln."
+      ],
+      "cues": [
+        "Das vordere Bein macht die Arbeit",
+        "Rücken lang wie ein Brett"
+      ],
+      "errors": [
+        "Zu viel Gewicht auf dem hinteren Bein → hinten nur leicht mit den Zehen abstützen.",
+        "Rücken rundet sich → Brust raus, Rücken lang; nur so weit runter, wie der Rücken gerade bleibt.",
+        "Es wird eine Kniebeuge, die Knie schieben nach vorn → Hüfte nach hinten schieben, Knie nur leicht gebeugt."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–10 pro Bein",
+      "progressions": [
+        "KB/DB SL RDL"
+      ]
+    },
+    {
+      "name": "Glute Bridge",
+      "synonyms": "Beckenheben, Hip Bridge, Glute Bridges",
+      "short": "Aus der Rückenlage das Becken anheben, bis Knie, Hüfte und Schultern eine Linie bilden – Grundübung fürs Gesäß.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt das Gesäß, den wichtigsten Muskel für Sprint und Sprung, und lernt die Hüfte zu strecken, ohne ins Hohlkreuz zu gehen.",
+      "steps": [
+        "Auf den Rücken legen, Knie gebeugt, Füße hüftbreit flach am Boden.",
+        "Bauch fest, Becken leicht einrollen.",
+        "Über die Fersen das Becken anheben, bis Knie, Hüfte und Schultern eine Linie bilden.",
+        "Oben kurz das Gesäß anspannen, langsam absenken."
+      ],
+      "cues": [
+        "Drück die Fersen in den Boden",
+        "Gesäß fest wie eine Nuss knacken"
+      ],
+      "errors": [
+        "Hohlkreuz oben → Bauch fest, Becken leicht einrollen.",
+        "Arbeit kommt aus dem Rücken statt aus dem Gesäß → bewusst das Gesäß anspannen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "10–15",
+      "progressions": [
+        "SL Glute Bridge",
+        "Barbell Hip Thrust"
+      ]
+    },
+    {
+      "name": "SL Glute Bridge",
+      "synonyms": "Single Leg Glute Bridge, einbeiniges Beckenheben",
+      "short": "Beckenheben auf einem Bein: Das andere Bein ist gestreckt oder angezogen, das Becken bleibt gerade.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Ein Gesäßmuskel muss allein arbeiten und das Becken gerade halten. Das stärkt die Hüftstabilität für alle einbeinigen Belastungen.",
+      "steps": [
+        "Rückenlage, ein Fuß flach am Boden, das andere Bein gestreckt in Verlängerung oder Knie zur Brust.",
+        "Über die Ferse des Standbeins das Becken anheben.",
+        "Becken bleibt gerade, nicht zur Seite kippen.",
+        "Oben halten, langsam absenken. Dann Seite wechseln."
+      ],
+      "cues": [
+        "Drück die Ferse in den Boden",
+        "Halt das Becken gerade wie ein Tablett"
+      ],
+      "errors": [
+        "Becken kippt zur Seite → Gesäß des Standbeins stärker anspannen, Höhe reduzieren.",
+        "Hohlkreuz → Bauch fest."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–12 pro Bein",
+      "progressions": [
+        "SL Hip Thrust"
+      ]
+    },
+    {
+      "name": "Barbell Hip Thrust",
+      "synonyms": "Hip Thrust, Langhantel Hip Thrust, Hüftstoß",
+      "short": "Mit dem oberen Rücken auf einer Bank, Langhantel auf der Hüfte: Becken kraftvoll nach oben strecken.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel",
+          "Bank"
+        ]
+      },
+      "why": "Die effektivste Übung, um das Gesäß mit viel Gewicht zu kräftigen. Ein starkes Gesäß bringt mehr Power in Sprint und Sprung.",
+      "steps": [
+        "Oberen Rücken (Schulterblätter) auf eine Bank legen, Langhantel mit Polster über der Hüfte.",
+        "Füße hüftbreit flach am Boden, Knie gebeugt.",
+        "Über die Fersen die Hüfte nach oben strecken, bis der Oberkörper waagerecht ist und die Knie 90° gebeugt sind.",
+        "Oben das Gesäß anspannen, Kinn leicht zur Brust, kontrolliert absenken."
+      ],
+      "cues": [
+        "Drück die Fersen in den Boden",
+        "Rippen runter, Gesäß hoch"
+      ],
+      "errors": [
+        "Hohlkreuz oben → Rippen runter, Kinn zur Brust, Becken einrollen.",
+        "Füße zu weit weg, die Hamstrings übernehmen → Füße näher, Schienbeine oben senkrecht."
+      ],
+      "safety": "Polster um die Stange. Mit leichtem Gewicht beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10"
+    },
+    {
+      "name": "SL Hip Thrust",
+      "synonyms": "Single Leg Hip Thrust, einbeiniger Hip Thrust",
+      "short": "Hip Thrust auf einem Bein mit dem oberen Rücken auf der Bank, optional mit Gewicht auf der Hüfte.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Bank",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Kräftigt das Gesäß einbeinig mit größerem Bewegungsumfang als die Glute Bridge und fordert zusätzlich die Beckenstabilität.",
+      "steps": [
+        "Oberen Rücken auf eine Bank legen, ein Fuß flach am Boden, das andere Bein angezogen.",
+        "Optional eine Kurzhantel auf die Hüfte legen.",
+        "Über die Ferse des Standbeins die Hüfte nach oben strecken, Becken bleibt gerade.",
+        "Oben anspannen, langsam absenken. Dann Seite wechseln."
+      ],
+      "cues": [
+        "Drück die Ferse in den Boden",
+        "Halt das Becken gerade wie ein Tablett"
+      ],
+      "errors": [
+        "Becken kippt → Höhe reduzieren, Gesäß anspannen.",
+        "Hohlkreuz → Rippen runter."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "variants": [
+        "Barbell Hip Thrust"
+      ]
+    },
+    {
+      "name": "Slider Leg Curl",
+      "synonyms": "Sliding Leg Curl, Handtuch Leg Curl, Hamstring Slides",
+      "short": "In der Brückenposition die Fersen auf Slidern oder einem Handtuch nach vorn ausrollen und wieder heranziehen – beidbeinig, später einbeinig.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Slider"
+        ]
+      },
+      "why": "Trainiert die hintere Oberschenkelmuskulatur am Kniegelenk, besonders beim langsamen Ausrollen (exzentrisch). Eine einfache, sehr wirksame Übung gegen Zerrungen – auch ohne Geräte.",
+      "steps": [
+        "Rückenlage, Fersen auf Slidern oder einem Handtuch auf glattem Boden.",
+        "Becken anheben (Brücke).",
+        "Langsam die Fersen nach vorn ausrollen, das Becken bleibt oben, so lange es geht.",
+        "Fersen wieder kraftvoll zum Gesäß ziehen.",
+        "Steigern: einbeinig ausführen."
+      ],
+      "cues": [
+        "Becken bleibt oben wie ein Tisch",
+        "Rolle langsam aus wie in Zeitlupe"
+      ],
+      "errors": [
+        "Becken sackt beim Ausrollen ab → kürzer ausrollen, Gesäß anspannen.",
+        "Zu schnell ausgerollt → 3–4 Sekunden für den Weg nach vorn."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10",
+      "variants": [
+        "Hamstring Bridge Walkouts"
+      ]
+    },
+    {
+      "name": "Nordic Hamstring Curl mit Band-Unterstützung",
+      "synonyms": "Assisted Nordic, Band Assisted Nordic Curl, Nordics mit Band",
+      "short": "Nordic Hamstring Curl, bei dem ein Band hinter dem Rücken einen Teil des Gewichts abnimmt – der Einstieg in die Nordics.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Band"
+        ]
+      },
+      "why": "Die Nordics sind eine der wirksamsten Übungen gegen Zerrungen der hinteren Oberschenkel, aber anfangs sehr schwer. Das Band hilft, den ganzen Bewegungsweg kontrolliert zu schaffen.",
+      "steps": [
+        "Ein Widerstandsband vor sich hoch befestigen und um die Brust legen.",
+        "Knien, die Fersen werden fixiert (Partner, Stange).",
+        "Körper von Knie bis Kopf gerade, langsam nach vorn kippen – das Band bremst mit.",
+        "So weit wie möglich kontrolliert absenken, mit den Händen abfangen und zurückdrücken.",
+        "Steigern: dünneres Band, dann ohne Band."
+      ],
+      "cues": [
+        "Bleib ein Brett von Knie bis Kopf",
+        "Fall so langsam wie möglich"
+      ],
+      "errors": [
+        "Hüfte knickt ein → Gesäß anspannen, Körper gerade.",
+        "Plötzliches Fallen → Band stärker wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6",
+      "progressions": [
+        "Nordic Hamstring Curl"
+      ]
+    },
+    {
+      "name": "Hamstring Bridge Walkouts",
+      "synonyms": "Bridge Walkouts, Hamstring Walkouts, Brücke mit Ausgehen",
+      "short": "Aus der Brückenposition die Füße in kleinen Schritten nach vorn „ausgehen“ und wieder zurück, das Becken bleibt oben.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt die hintere Oberschenkelmuskulatur in zunehmend gestreckter Kniestellung – ohne Geräte und gut für die Prävention.",
+      "steps": [
+        "Rückenlage, Becken in die Brücke anheben.",
+        "In kleinen Schritten mit den Fersen nach vorn gehen, das Becken bleibt oben.",
+        "So weit, wie das Becken gehalten werden kann.",
+        "In kleinen Schritten zurück, dann absenken."
+      ],
+      "cues": [
+        "Becken bleibt oben wie ein Tisch",
+        "Kleine Schritte auf den Fersen"
+      ],
+      "errors": [
+        "Becken sackt ab → weniger weit gehen.",
+        "Krampf in der Wade → Zehen anziehen, auf den Fersen bleiben."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 Walkouts"
+    },
+    {
+      "name": "45° Back Extension",
+      "synonyms": "Hyperextension, 45 Grad Rückenstrecker, Back Extension Hüftfokus",
+      "short": "Auf der 45°-Hyperextension-Bank aus der Hüfte nach vorn beugen und mit dem Gesäß wieder aufrichten.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Hyperextension-Bank"
+        ]
+      },
+      "why": "Kräftigt Gesäß, hintere Oberschenkel und Rückenstrecker. Mit Fokus auf die Hüfte statt auf den Rücken eine gute Ergänzung zu den RDLs.",
+      "steps": [
+        "Auf die 45°-Bank stellen, Polster knapp unter der Hüfte, Füße fixiert.",
+        "Arme vor der Brust verschränken (optional Scheibe halten).",
+        "Aus der Hüfte nach vorn-unten beugen, Rücken bleibt lang.",
+        "Mit dem Gesäß wieder bis zur geraden Linie aufrichten – nicht ins Hohlkreuz."
+      ],
+      "cues": [
+        "Beug dich aus der Hüfte wie ein Taschenmesser",
+        "Gesäß richtet dich auf"
+      ],
+      "errors": [
+        "Überstrecken oben, Hohlkreuz → nur bis zur geraden Linie.",
+        "Rücken rundet sich stark → Bewegung aus der Hüfte."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–15"
+    },
+    {
+      "name": "KB Swing",
+      "synonyms": "Kettlebell Swing, Russian Swing, Kettlebell-Schwung",
+      "short": "Die Kettlebell zwischen den Beinen zurückschwingen und mit einem explosiven Hüftstoß bis auf Brusthöhe schwingen.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Power",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kettlebell"
+        ]
+      },
+      "why": "Trainiert die explosive Hüftstreckung – die gleiche Bewegung wie beim Absprung und Antritt. Gleichzeitig kräftigt der Swing Gesäß, Hamstrings und Rumpf.",
+      "steps": [
+        "Kettlebell etwa 30 cm vor sich, Füße etwas breiter als hüftbreit.",
+        "Hüfte nach hinten, mit beiden Händen greifen und die Kettlebell zwischen den Beinen nach hinten schwingen.",
+        "Explosiv die Hüfte nach vorn strecken, die Kettlebell schwingt bis etwa Brusthöhe – die Arme führen nur.",
+        "Kettlebell zurückfallen lassen, Hüfte nach hinten, nächster Schwung.",
+        "Zum Ende die Kettlebell kontrolliert vor sich absetzen."
+      ],
+      "cues": [
+        "Spreng die Hüfte nach vorn",
+        "Die Arme sind nur Seile"
+      ],
+      "errors": [
+        "Mit den Armen hochgehoben → die Kraft kommt aus der Hüfte.",
+        "Es wird eine Kniebeuge → Hüfte nach hinten, Knie nur leicht beugen.",
+        "Hohlkreuz oben → oben Gesäß und Bauch fest, gerade stehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–15",
+      "progressions": [
+        "KB Swing einarmig"
+      ]
+    },
+    {
+      "name": "KB Swing einarmig",
+      "synonyms": "One Arm Kettlebell Swing, einarmiger Kettlebell Swing, Single Arm Swing",
+      "short": "Kettlebell Swing mit einer Hand – zusätzlich muss der Rumpf die Drehung verhindern.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Power",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Hüfte",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kettlebell"
+        ]
+      },
+      "why": "Wie der Swing, aber mit einer Hand: Der Rumpf muss zusätzlich verhindern, dass sich der Oberkörper verdreht. Das verbindet explosive Hüftkraft mit Rumpfstabilität.",
+      "steps": [
+        "Wie beim KB Swing aufstellen, die Kettlebell mit einer Hand greifen.",
+        "Zwischen den Beinen nach hinten schwingen.",
+        "Explosiv die Hüfte strecken, die Kettlebell schwingt bis Brusthöhe, der Oberkörper bleibt gerade.",
+        "Nach den Wiederholungen die Hand wechseln."
+      ],
+      "cues": [
+        "Spreng die Hüfte nach vorn",
+        "Schultern bleiben gerade"
+      ],
+      "errors": [
+        "Oberkörper dreht mit → Rumpf fest, Schultern parallel.",
+        "Mit dem Arm hochgezogen → Kraft aus der Hüfte."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    }
+  ]
+}
