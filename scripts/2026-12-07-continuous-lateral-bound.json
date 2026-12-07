@@ -1,0 +1,54 @@
+{
+  "exercises": [
+    {
+      "name": "Continuous Lateral Bound",
+      "synonyms": "Continuous Lateral Bounds, fortlaufende Seitsprünge, Lateral Bounds kontinuierlich",
+      "short": "Ein Bein drückt sich immer wieder kraftvoll seitlich ab, das andere macht nur einen kleinen Zwischenhüpfer – so bewegt man sich fortlaufend zur Seite.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Das Arbeitsbein drückt sich Sprung für Sprung kraftvoll seitlich ab – wie beim schnellen Verschieben und seitlichen Antritt im Spiel. Der kleine Zwischenhüpfer bringt den Körper jedes Mal wieder in Position für den nächsten kraftvollen Abdruck.",
+      "steps": [
+        "Zwei Hütchen seitlich im Abstand von etwa 10 m. Auf dem rechten Bein starten, das Ziel liegt links.",
+        "Mit dem rechten Bein kraftvoll seitlich nach links abdrücken und auf dem linken Bein landen.",
+        "Mit dem linken Bein nur einen kleinen, schnellen Zwischenhüpfer machen und wieder auf dem rechten Bein landen.",
+        "Sofort wieder mit dem rechten Bein kraftvoll seitlich abdrücken – Rhythmus: großer Seitsprung, kleiner Hüpfer, großer Seitsprung …",
+        "Bis zum zweiten Hütchen, dann die Richtung wechseln: jetzt drückt das linke Bein ab, das rechte macht den Zwischenhüpfer."
+      ],
+      "cues": [
+        "Groß – klein – groß – klein",
+        "Drück dich vom Außenbein weg wie ein Eisschnellläufer"
+      ],
+      "errors": [
+        "Zwischenhüpfer wird zu groß, der Rhythmus geht verloren → nur ein kleiner, schneller Hüpfer.",
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze, kürzer springen.",
+        "Oberkörper dreht in die Laufrichtung → Brust bleibt nach vorn gerichtet."
+      ],
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "ca. 10 m pro Richtung",
+      "regressions": [
+        "Repeated Lateral Bound + Stick"
+      ],
+      "variants": [
+        "Skater Jumps",
+        "Speed Skater mit Reset"
+      ]
+    }
+  ]
+}
