@@ -1,0 +1,1526 @@
+{
+  "exercises": [
+    {
+      "name": "Wand-Liegestütz",
+      "synonyms": "Wall Push-Up, Liegestütz an der Wand",
+      "short": "Liegestütz im Stehen gegen eine Wand – der leichteste Einstieg.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. An der Wand wird nur wenig Körpergewicht bewegt – ideal für Einsteiger.",
+      "steps": [
+        "Etwa eine Armlänge vor einer Wand stehen, Hände auf Schulterhöhe an die Wand.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–15",
+      "progressions": [
+        "Incline Push-Up"
+      ]
+    },
+    {
+      "name": "Incline Push-Up",
+      "synonyms": "Erhöhter Liegestütz, Liegestütz an der Bank, Schräg-Liegestütz",
+      "short": "Liegestütz mit den Händen auf einer Erhöhung (Bank, Box, Stange) – je höher, desto leichter.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Box",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Über die Höhe der Ablage lässt sich die Schwierigkeit genau anpassen.",
+      "steps": [
+        "Hände auf eine Bank, Box oder Stange im Rack legen, Füße nach hinten.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–15",
+      "progressions": [
+        "Liegestütz"
+      ],
+      "variants": [
+        "Knie-Liegestütz"
+      ]
+    },
+    {
+      "name": "Knie-Liegestütz",
+      "synonyms": "Knee Push-Up, Liegestütz auf den Knien",
+      "short": "Liegestütz mit den Knien am Boden statt den Füßen.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Auf den Knien ist es leichter, aber der Körper muss trotzdem gerade bleiben.",
+      "steps": [
+        "Auf die Knie gehen, Hände unter den Schultern, Körper von Knie bis Kopf gerade.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–15",
+      "progressions": [
+        "Liegestütz"
+      ]
+    },
+    {
+      "name": "Liegestütz",
+      "synonyms": "Push up, Push-Up, Liegestütze",
+      "short": "Klassischer Liegestütz auf Händen und Füßen – Körper bleibt eine gerade Linie.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Kraftausdauer",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar.",
+      "steps": [
+        "Hände etwas breiter als schulterbreit auf den Boden, Beine gestreckt nach hinten, auf den Zehen.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–20",
+      "progressions": [
+        "Decline Push-Up",
+        "Push-Up mit Gewicht",
+        "Archer Push-Up",
+        "Klatsch-Liegestütz"
+      ],
+      "variants": [
+        "Push-Up mit Band",
+        "T-Push-Up"
+      ]
+    },
+    {
+      "name": "Decline Push-Up",
+      "synonyms": "Liegestütz mit erhöhten Füßen, Decline Liegestütz",
+      "short": "Liegestütz mit den Füßen auf einer Erhöhung – mehr Gewicht auf Armen und Schultern.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Box",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Durch die erhöhten Füße wird es schwerer und die Schultern arbeiten mehr.",
+      "steps": [
+        "Füße auf eine Bank oder Box, Hände am Boden.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–15",
+      "variants": [
+        "Pike Push-Up"
+      ]
+    },
+    {
+      "name": "Push-Up mit Gewicht",
+      "synonyms": "Weighted Push-Up, Liegestütz mit Weste, Liegestütz mit Scheibe",
+      "short": "Liegestütz mit Gewichtsweste oder einer Hantelscheibe auf dem oberen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Mit Zusatzgewicht wird der Liegestütz zur echten Kraftübung.",
+      "steps": [
+        "Gewichtsweste anziehen oder ein Partner legt eine Hantelscheibe auf den oberen Rücken (zwischen die Schulterblätter).",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Brust zu Boden",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10",
+      "variants": [
+        "Push-Up mit Band"
+      ]
+    },
+    {
+      "name": "Push-Up mit Band",
+      "synonyms": "Banded Push-Up, Liegestütz mit Widerstandsband",
+      "short": "Liegestütz mit einem Widerstandsband über dem Rücken – oben wird es am schwersten.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Power"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Band"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Das Band macht den oberen Teil schwerer und fördert ein kraftvolles Durchdrücken.",
+      "steps": [
+        "Ein Band über den oberen Rücken legen und die Enden unter den Händen fixieren.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade."
+      ],
+      "cues": [
+        "Drück den Boden weg",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Nur halbe Bewegung → Brust bis knapp über den Boden, ggf. leichtere Version wählen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12"
+    },
+    {
+      "name": "T-Push-Up",
+      "synonyms": "Liegestütz mit Rotation, T-Liegestütz, Push-Up to Side Plank",
+      "short": "Nach jedem Liegestütz in den Seitstütz drehen und einen Arm zur Decke strecken (T-Form).",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Stabilität",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Die Drehung in den Seitstütz fordert zusätzlich Schulterstabilität und seitlichen Rumpf.",
+      "steps": [
+        "Liegestützposition.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade.",
+        "Oben den Körper zur Seite drehen, ein Arm zur Decke, Seitstütz kurz halten, zurück und nächster Liegestütz zur anderen Seite."
+      ],
+      "cues": [
+        "Bleib ein Brett",
+        "Hüfte bleibt hoch im Seitstütz"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
+        "Hüfte sackt im Seitstütz ab → Hüfte hochdrücken, Körper bleibt gerade."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10"
+    },
+    {
+      "name": "Archer Push-Up",
+      "synonyms": "Bogenschützen-Liegestütz, Archer Liegestütz",
+      "short": "Sehr breiter Liegestütz, bei dem man abwechselnd zu einer Hand absenkt – der andere Arm bleibt fast gestreckt.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Ein Arm macht fast die ganze Arbeit – die Vorstufe zum einarmigen Liegestütz.",
+      "steps": [
+        "Hände sehr breit aufsetzen, Fingerspitzen leicht nach außen.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Zu einer Hand absenken, der andere Arm streckt sich zur Seite.",
+        "Hochdrücken und zur anderen Seite absenken."
+      ],
+      "cues": [
+        "Bleib ein Brett",
+        "Der gestreckte Arm hilft nur ein bisschen"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Oberkörper dreht ab → Schultern bleiben parallel zum Boden."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "3–8 pro Seite",
+      "progressions": [
+        "Einarmiger Liegestütz"
+      ]
+    },
+    {
+      "name": "Einarmiger Liegestütz",
+      "synonyms": "One Arm Push-Up, Single Arm Push-Up, einarmiger Push-Up",
+      "short": "Liegestütz auf einem Arm mit breit gestellten Beinen – sehr hohe Kraft und Rumpfstabilität.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "5",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Auf einem Arm ist es die schwerste Liegestütz-Variante und fordert den Rumpf extrem gegen das Verdrehen.",
+      "steps": [
+        "Beine breit, ein Arm unter der Brust, der andere hinter dem Rücken.",
+        "Körper gerade, Rumpf sehr fest.",
+        "Kontrolliert absenken und wieder hochdrücken, ohne dass sich der Oberkörper stark verdreht.",
+        "Leichter machen: Hand auf einer Erhöhung."
+      ],
+      "cues": [
+        "Rumpf fest wie Beton",
+        "Drück den Boden weg"
+      ],
+      "errors": [
+        "Oberkörper dreht stark ab → Beine breiter, Hand erhöht aufsetzen.",
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "2–6 pro Seite"
+    },
+    {
+      "name": "Klatsch-Liegestütz",
+      "synonyms": "Plyo Push-Up, Clap Push-Up, explosiver Liegestütz",
+      "short": "Explosiver Liegestütz: so kraftvoll hochdrücken, dass die Hände abheben – optional klatschen – und weich landen.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Power",
+          "Reaktivkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert explosive Kraft im Oberkörper – für Zweikämpfe, Einwürfe und das schnelle Aufstehen vom Boden.",
+      "steps": [
+        "Liegestützposition.",
+        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
+        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
+        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade.",
+        "Explosiv hochdrücken, sodass die Hände kurz abheben (optional klatschen).",
+        "Weich mit leicht gebeugten Ellbogen landen und direkt in den nächsten übergehen."
+      ],
+      "cues": [
+        "Spreng den Boden weg",
+        "Lande weich wie eine Katze"
+      ],
+      "errors": [
+        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
+        "Harte Landung mit gestreckten Armen → Ellbogen bei der Landung leicht beugen."
+      ],
+      "safety": "Erst wenn normale Liegestütze sauber und kräftig gelingen. Leichter: Hände auf einer Erhöhung.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8"
+    },
+    {
+      "name": "DB Floor Press",
+      "synonyms": "Dumbbell Floor Press, Kurzhantel Bodendrücken, Floor Press",
+      "short": "Kurzhantel-Drücken in Rückenlage auf dem Boden – der Boden begrenzt die Bewegung, schulterfreundliche Regression zum Bankdrücken.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Kurzhantel"
+        ]
+      },
+      "why": "Der Boden stoppt die Ellbogen auf sicherer Höhe – so lässt sich das Drücken schulterfreundlich und sicher lernen.",
+      "steps": [
+        "Rückenlage am Boden, Knie gebeugt, je eine Kurzhantel über der Brust.",
+        "Ellbogen etwa 45° zum Körper absenken, bis die Oberarme den Boden berühren.",
+        "Kurz ablegen (nicht fallen lassen), dann kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Drück die Hanteln zur Decke",
+        "Ellbogen 45°"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Ellbogen knallen auf den Boden → kontrolliert absenken."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "DB Bankdrücken"
+      ]
+    },
+    {
+      "name": "DB Bankdrücken",
+      "synonyms": "Kurzhantel Bankdrücken, Dumbbell Bench Press, DB Bench Press",
+      "short": "Bankdrücken mit zwei Kurzhanteln auf der Flachbank.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Brust, Schultern und Trizeps. Mit Kurzhanteln arbeitet jede Seite für sich – Ungleichgewichte fallen auf und werden ausgeglichen.",
+      "steps": [
+        "Auf eine Flachbank legen, Füße fest am Boden, Schulterblätter zurück und nach unten ziehen.",
+        "Kurzhanteln über der Brust, Arme gestreckt.",
+        "Kontrolliert absenken, Ellbogen etwa 45° zum Körper, bis die Hanteln auf Brusthöhe sind.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Drück die Hanteln zur Decke",
+        "Schulterblätter in die Hosentaschen"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Hohlkreuz, Gesäß hebt ab → Gesäß bleibt auf der Bank, Rumpf fest.",
+        "Hanteln schlagen oben zusammen → kontrolliert über der Brust stoppen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "Reziprokes DB Bankdrücken",
+        "Einarmiges DB Bankdrücken",
+        "Barbell Bankdrücken"
+      ],
+      "variants": [
+        "Incline DB Bankdrücken"
+      ]
+    },
+    {
+      "name": "Reziprokes DB Bankdrücken",
+      "synonyms": "Alternierendes Kurzhantel Bankdrücken, Alternating DB Bench Press, reziprokes Kurzhantel Bankdrücken",
+      "short": "Kurzhantel-Bankdrücken abwechselnd: Ein Arm drückt, während der andere oben gestreckt hält.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Bank"
+        ]
+      },
+      "why": "Während ein Arm arbeitet, muss der andere oben stabil halten und der Rumpf ein Verdrehen verhindern. Das verbindet Drückkraft mit Schulter- und Rumpfstabilität.",
+      "steps": [
+        "Auf eine Flachbank legen, Füße fest am Boden, Schulterblätter zurück und nach unten ziehen.",
+        "Beide Kurzhanteln oben über der Brust halten.",
+        "Eine Hantel absenken und wieder hochdrücken, die andere bleibt oben gestreckt.",
+        "Dann die andere Seite – immer im Wechsel."
+      ],
+      "cues": [
+        "Der obere Arm bleibt still wie eine Säule",
+        "Rumpf fest, nicht verdrehen"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Hohlkreuz, Gesäß hebt ab → Gesäß bleibt auf der Bank, Rumpf fest.",
+        "Der haltende Arm sinkt ab → bewusst oben gestreckt halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    },
+    {
+      "name": "Einarmiges DB Bankdrücken",
+      "synonyms": "Single Arm DB Bench Press, einarmiges Kurzhantel Bankdrücken",
+      "short": "Bankdrücken mit nur einer Kurzhantel – der Rumpf muss verhindern, dass man zur Seite kippt.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kurzhantel",
+          "Bank"
+        ]
+      },
+      "why": "Mit nur einem Gewicht wirkt eine Drehkraft auf den Körper. Der Rumpf muss stark gegenhalten – eine Drückübung mit eingebautem Anti-Rotations-Training.",
+      "steps": [
+        "Auf eine Flachbank legen, Füße fest am Boden, Schulterblätter zurück und nach unten ziehen.",
+        "Eine Kurzhantel über der Brust, der andere Arm hält sich an der Bank fest oder liegt auf dem Bauch.",
+        "Kontrolliert absenken und hochdrücken, ohne zur Seite zu kippen.",
+        "Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Rumpf fest, nicht kippen",
+        "Drück die Hantel zur Decke"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Hohlkreuz, Gesäß hebt ab → Gesäß bleibt auf der Bank, Rumpf fest.",
+        "Man rollt zur Gewichtsseite → Füße fest, Rumpf anspannen, Gewicht reduzieren."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    },
+    {
+      "name": "Incline DB Bankdrücken",
+      "synonyms": "Schrägbankdrücken Kurzhantel, Incline Dumbbell Press, Schrägbank DB",
+      "short": "Kurzhantel-Drücken auf der Schrägbank (ca. 30–45°) – mehr Fokus auf obere Brust und Schultern.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Bank"
+        ]
+      },
+      "why": "Die schräge Bank verlagert die Arbeit auf obere Brust und vordere Schulter – eine gute Ergänzung zwischen Bankdrücken und Überkopfdrücken.",
+      "steps": [
+        "Bank auf ca. 30–45° einstellen, Rücken an die Lehne, Füße fest.",
+        "Kurzhanteln über der oberen Brust.",
+        "Kontrolliert absenken, Ellbogen etwa 45°.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Drück die Hanteln zur Decke",
+        "Schulterblätter in die Hosentaschen"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Hohlkreuz, Gesäß hebt ab → Gesäß bleibt auf der Bank, Rumpf fest.",
+        "Hanteln schlagen oben zusammen → kontrolliert über der Brust stoppen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12"
+    },
+    {
+      "name": "Barbell Bankdrücken",
+      "synonyms": "Bankdrücken, Bench Press, Langhantel Bankdrücken",
+      "short": "Klassisches Bankdrücken mit der Langhantel auf der Flachbank.",
+      "category": "Kraft",
+      "subcategory": "Push horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel",
+          "Bank"
+        ]
+      },
+      "why": "Mit der Langhantel lässt sich am meisten Gewicht drücken – die Standardübung für maximale Kraft im Oberkörper.",
+      "steps": [
+        "Auf eine Flachbank legen, Füße fest am Boden, Schulterblätter zurück und nach unten ziehen.",
+        "Langhantel etwas breiter als schulterbreit greifen, aus der Ablage heben, über der Brust halten.",
+        "Kontrolliert zur unteren Brust absenken, Ellbogen etwa 45°.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Drück dich von der Stange weg in die Bank",
+        "Schulterblätter in die Hosentaschen"
+      ],
+      "errors": [
+        "Ellbogen zeigen weit zur Seite → etwa 45° zum Körper.",
+        "Hohlkreuz, Gesäß hebt ab → Gesäß bleibt auf der Bank, Rumpf fest.",
+        "Stange springt von der Brust → kontrolliert ablegen, nicht abfedern."
+      ],
+      "safety": "Immer mit Partner (Spotter) oder Sicherheitsablagen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8"
+    },
+    {
+      "name": "KB/DB Overhead Press im Sitzen",
+      "synonyms": "Kurzhantel Schulterdrücken im Sitzen, Kettlebell Overhead Press im Sitzen, DB Shoulder Press, KB Press",
+      "short": "Überkopfdrücken im Sitzen mit Kettlebell oder Kurzhanteln, beide Arme.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Sitzen ist der Unterkörper ausgeschaltet – der Fokus liegt ganz auf den Schultern.",
+      "steps": [
+        "Auf einer Bank mit Lehne (aufrecht) oder ohne sitzen, Füße fest am Boden.",
+        "Kettlebells oder Kurzhanteln auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "KB/DB Overhead Press im Halbkniestand",
+        "KB/DB Overhead Press im Stehen"
+      ],
+      "variants": [
+        "KB/DB Overhead Press im Sitzen einarmig"
+      ]
+    },
+    {
+      "name": "KB/DB Overhead Press im Sitzen einarmig",
+      "synonyms": "Kurzhantel Schulterdrücken im Sitzen einarmig, Kettlebell Overhead Press im Sitzen einarmig, DB Shoulder Press, KB Press, Single Arm Press",
+      "short": "Überkopfdrücken im Sitzen mit Kettlebell oder Kurzhantel, nur ein Arm – der Rumpf muss seitlich stabilisieren.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Sitzen ist der Unterkörper ausgeschaltet – der Fokus liegt ganz auf den Schultern. Einarmig kommt eine seitliche Stabilisierung dazu (Anti-Lateralflexion).",
+      "steps": [
+        "Auf einer Bank mit Lehne (aufrecht) oder ohne sitzen, Füße fest am Boden.",
+        "Eine Kettlebell oder Kurzhantel auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken. Nach den Wiederholungen Seite wechseln.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang.",
+        "Oberkörper kippt zur Seite → Rumpf fest, gerade bleiben, Gewicht reduzieren."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    },
+    {
+      "name": "KB/DB Overhead Press im Halbkniestand",
+      "synonyms": "Kurzhantel Schulterdrücken im Halbkniestand, Kettlebell Overhead Press im Halbkniestand, DB Shoulder Press, KB Press",
+      "short": "Überkopfdrücken im Halbkniestand mit Kettlebell oder Kurzhanteln, beide Arme.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Halbkniestand muss der Rumpf stabil halten und man kann nicht ins Hohlkreuz ausweichen.",
+      "steps": [
+        "In den Halbkniestand gehen: ein Knie am Boden, das andere Bein vorn im 90°-Winkel, Gesäß fest.",
+        "Kettlebells oder Kurzhanteln auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "KB/DB Overhead Press im Stehen"
+      ],
+      "variants": [
+        "KB/DB Overhead Press im Halbkniestand einarmig"
+      ]
+    },
+    {
+      "name": "KB/DB Overhead Press im Halbkniestand einarmig",
+      "synonyms": "Kurzhantel Schulterdrücken im Halbkniestand einarmig, Kettlebell Overhead Press im Halbkniestand einarmig, DB Shoulder Press, KB Press, Single Arm Press",
+      "short": "Überkopfdrücken im Halbkniestand mit Kettlebell oder Kurzhantel, nur ein Arm – der Rumpf muss seitlich stabilisieren.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Halbkniestand muss der Rumpf stabil halten und man kann nicht ins Hohlkreuz ausweichen. Einarmig kommt eine seitliche Stabilisierung dazu (Anti-Lateralflexion).",
+      "steps": [
+        "In den Halbkniestand gehen: ein Knie am Boden, das andere Bein vorn im 90°-Winkel, Gesäß fest.",
+        "Eine Kettlebell oder Kurzhantel auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken. Nach den Wiederholungen Seite wechseln.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang.",
+        "Oberkörper kippt zur Seite → Rumpf fest, gerade bleiben, Gewicht reduzieren."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite",
+      "variants": [
+        "Landmine Press im Halbkniestand"
+      ]
+    },
+    {
+      "name": "KB/DB Overhead Press im Stehen",
+      "synonyms": "Kurzhantel Schulterdrücken im Stehen, Kettlebell Overhead Press im Stehen, DB Shoulder Press, KB Press",
+      "short": "Überkopfdrücken im Stehen mit Kettlebell oder Kurzhanteln, beide Arme.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Stehen arbeitet der ganze Körper mit – Rumpf und Beine müssen stabilisieren.",
+      "steps": [
+        "Hüftbreit stehen, Knie leicht gebeugt, Gesäß und Bauch fest.",
+        "Kettlebells oder Kurzhanteln auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "Barbell Overhead Press"
+      ],
+      "variants": [
+        "KB/DB Overhead Press im Stehen einarmig"
+      ]
+    },
+    {
+      "name": "KB/DB Overhead Press im Stehen einarmig",
+      "synonyms": "Kurzhantel Schulterdrücken im Stehen einarmig, Kettlebell Overhead Press im Stehen einarmig, DB Shoulder Press, KB Press, Single Arm Press",
+      "short": "Überkopfdrücken im Stehen mit Kettlebell oder Kurzhantel, nur ein Arm – der Rumpf muss seitlich stabilisieren.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt Schultern und Trizeps über Kopf. Im Stehen arbeitet der ganze Körper mit – Rumpf und Beine müssen stabilisieren. Einarmig kommt eine seitliche Stabilisierung dazu (Anti-Lateralflexion).",
+      "steps": [
+        "Hüftbreit stehen, Knie leicht gebeugt, Gesäß und Bauch fest.",
+        "Eine Kettlebell oder Kurzhantel auf Schulterhöhe halten, Ellbogen leicht vor dem Körper.",
+        "Gewicht kraftvoll nach oben drücken, bis der Arm neben dem Ohr gestreckt ist.",
+        "Kontrolliert zurück auf Schulterhöhe senken. Nach den Wiederholungen Seite wechseln.",
+        "Kettlebell-Tipp: Die Kugel liegt außen am Unterarm (Rack-Position)."
+      ],
+      "cues": [
+        "Drück das Gewicht zur Decke",
+        "Rippen runter, Bauch fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang.",
+        "Oberkörper kippt zur Seite → Rumpf fest, gerade bleiben, Gewicht reduzieren."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    },
+    {
+      "name": "Barbell Overhead Press",
+      "synonyms": "Military Press, Langhantel Überkopfdrücken, Strict Press, Schulterdrücken stehend",
+      "short": "Überkopfdrücken mit der Langhantel im Stehen – Maximalkraft für Schultern und Rumpf.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Die schwerste strikte Drückübung über Kopf: Schultern, Trizeps und der gesamte Rumpf müssen viel Gewicht stabil über dem Kopf halten.",
+      "steps": [
+        "Langhantel aus dem Rack auf Schulterhöhe nehmen, Griff knapp schulterbreit, Ellbogen leicht vor der Stange.",
+        "Hüftbreit stehen, Gesäß und Bauch fest.",
+        "Stange gerade nach oben drücken, Kopf kurz zurücknehmen und dann unter die Stange schieben.",
+        "Oben Arme gestreckt, Stange über der Fußmitte. Kontrolliert zurück."
+      ],
+      "cues": [
+        "Drück die Stange zur Decke und schieb den Kopf durch",
+        "Rippen runter, Gesäß fest"
+      ],
+      "errors": [
+        "Hohlkreuz beim Drücken → Rippen runter, Bauch und Gesäß fest.",
+        "Gewicht wird vor dem Kopf statt darüber gedrückt → Arme neben den Ohren durchstrecken.",
+        "Schultern ziehen zu den Ohren → oben aktiv, aber Nacken lang."
+      ],
+      "safety": "Aus dem Rack starten. Erst schwer, wenn die Kurzhantel-Varianten sitzen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8",
+      "progressions": [
+        "Push Press"
+      ]
+    },
+    {
+      "name": "Push Press",
+      "synonyms": "Schwungdrücken, Barbell Push Press, Stoßdrücken",
+      "short": "Überkopfdrücken mit Schwung aus den Beinen: kurz in die Knie, explosiv strecken und die Langhantel nach oben drücken.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Power",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Ganzkörper"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Verbindet explosive Beinkraft mit Drücken über Kopf – die Kraft wird von unten nach oben durch den Körper übertragen, wie bei vielen Bewegungen im Sport.",
+      "steps": [
+        "Langhantel auf Schulterhöhe wie beim Overhead Press.",
+        "Kurz und senkrecht in die Knie (Dip), Oberkörper bleibt aufrecht.",
+        "Explosiv die Beine strecken und den Schwung nutzen, um die Stange nach oben zu drücken.",
+        "Oben mit gestreckten Armen stabil halten, kontrolliert zurück auf die Schultern."
+      ],
+      "cues": [
+        "Kurz runter, explodier hoch",
+        "Die Beine starten, die Arme vollenden"
+      ],
+      "errors": [
+        "Oberkörper kippt beim Dip nach vorn → senkrecht in die Knie.",
+        "Zu tiefer Dip → nur ein Viertel der Kniebeuge.",
+        "Hohlkreuz oben → Rippen runter, Gesäß fest."
+      ],
+      "safety": "Erst wenn der strikte Overhead Press sauber gelingt.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–6"
+    },
+    {
+      "name": "Landmine Press im Halbkniestand",
+      "synonyms": "Half-Kneeling Landmine Press, Landmine Press, einarmiges Landmine-Drücken",
+      "short": "Einarmig im Halbkniestand das Ende einer schräg verankerten Langhantel nach vorn-oben drücken – schulterfreundlich.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Der schräge Weg nach vorn-oben ist besonders schulterfreundlich und eine gute Alternative, wenn Überkopfdrücken schwerfällt. Im Halbkniestand muss der Rumpf zusätzlich stabilisieren.",
+      "steps": [
+        "Ein Ende der Langhantel in einer Ecke oder Landmine-Halterung verankern.",
+        "Halbkniestand vor dem freien Ende, das Knie der Druckseite ist am Boden.",
+        "Stangenende auf Schulterhöhe in einer Hand halten.",
+        "Nach vorn-oben drücken, bis der Arm gestreckt ist, kontrolliert zurück. Dann Seite wechseln."
+      ],
+      "cues": [
+        "Drück die Stange nach vorn-oben weg",
+        "Rumpf fest, nicht verdrehen"
+      ],
+      "errors": [
+        "Oberkörper dreht mit → Rumpf fest, Hüfte gerade.",
+        "Hohlkreuz → Gesäß des hinteren Beins fest."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–10 pro Seite"
+    },
+    {
+      "name": "Pike Push-Up",
+      "synonyms": "Pike Liegestütz, Schulter-Liegestütz",
+      "short": "Liegestütz mit hochgestreckter Hüfte (umgedrehtes V) – der Kopf senkt sich zwischen die Hände, Fokus auf die Schultern.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Ein Überkopfdrücken mit dem eigenen Körpergewicht: Durch die hohe Hüfte arbeiten vor allem die Schultern. Die Vorstufe zum Handstand-Liegestütz.",
+      "steps": [
+        "In den Liegestütz gehen und die Hüfte hoch nach oben schieben, bis der Körper ein umgedrehtes V bildet.",
+        "Hände schulterbreit, Blick zu den Füßen.",
+        "Ellbogen beugen und den Kopf zwischen den Händen Richtung Boden senken.",
+        "Wieder hochdrücken."
+      ],
+      "cues": [
+        "Hüfte zur Decke",
+        "Kopf zwischen die Hände"
+      ],
+      "errors": [
+        "Hüfte sinkt ab, es wird ein normaler Liegestütz → Hüfte hoch halten.",
+        "Ellbogen zeigen weit zur Seite → eher nach hinten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "5–12",
+      "progressions": [
+        "Elevated Pike Push-Up"
+      ]
+    },
+    {
+      "name": "Elevated Pike Push-Up",
+      "synonyms": "Erhöhter Pike Push-Up, Pike Push-Up mit Füßen auf der Box",
+      "short": "Pike Push-Up mit den Füßen auf einer Box – mehr Körpergewicht auf den Schultern.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Durch die erhöhten Füße steht der Oberkörper steiler – es wird fast ein Handstand-Liegestütz.",
+      "steps": [
+        "Füße auf eine Box, Hände am Boden, Hüfte hoch, der Oberkörper möglichst senkrecht.",
+        "Kopf zwischen den Händen Richtung Boden senken.",
+        "Wieder hochdrücken."
+      ],
+      "cues": [
+        "Hüfte über die Schultern",
+        "Kopf zwischen die Hände"
+      ],
+      "errors": [
+        "Hüfte nicht über den Schultern → Hände näher an die Box.",
+        "Ellbogen weit zur Seite → eher nach hinten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–10",
+      "progressions": [
+        "Handstand Push-Up an der Wand"
+      ]
+    },
+    {
+      "name": "Handstand Push-Up an der Wand",
+      "synonyms": "Wall Handstand Push-Up, HSPU, Handstand-Liegestütz",
+      "short": "Im Handstand mit den Füßen an der Wand den Kopf zum Boden senken und wieder hochdrücken.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "5",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die schwerste Überkopf-Drückübung mit dem eigenen Körpergewicht – sehr viel Kraft und Stabilität in Schultern und Rumpf.",
+      "steps": [
+        "In den Handstand an die Wand gehen (Bauch oder Rücken zur Wand), Hände schulterbreit.",
+        "Körper fest und gerade.",
+        "Kontrolliert den Kopf zum Boden senken (ggf. auf ein Polster).",
+        "Kraftvoll zurück in den Handstand drücken."
+      ],
+      "cues": [
+        "Mach dich lang wie ein Pfeil",
+        "Drück den Boden weg"
+      ],
+      "errors": [
+        "Hohlkreuz → Bauch fest, Körper gerade.",
+        "Kopf knallt auf → langsam absenken, Polster unterlegen."
+      ],
+      "safety": "Nur mit sicherem Handstand an der Wand. Polster unter den Kopf.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "2–6"
+    },
+    {
+      "name": "Bank-Dips",
+      "synonyms": "Bench Dips, Dips an der Bank, Trizeps-Dips",
+      "short": "Dips mit den Händen auf einer Bank hinter dem Körper, Füße am Boden – der Einstieg in die Dips.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Kraftausdauer",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Trizeps und Schultern mit einem Teil des Körpergewichts – die Vorstufe zu Dips am Barren.",
+      "steps": [
+        "Hände schulterbreit hinter dem Körper auf eine Bank, Finger nach vorn.",
+        "Füße vorn am Boden (Knie gebeugt = leichter, Beine gestreckt = schwerer).",
+        "Ellbogen nach hinten beugen und das Gesäß absenken.",
+        "Wieder hochdrücken."
+      ],
+      "cues": [
+        "Ellbogen nach hinten, nicht zur Seite",
+        "Rücken nah an der Bank"
+      ],
+      "errors": [
+        "Schultern ziehen nach vorn zu den Ohren → Brust raus, Schultern nach hinten-unten.",
+        "Zu tief, Schmerz vorne in der Schulter → nur bis die Oberarme etwa waagerecht sind.",
+        "Gesäß weit weg von der Bank → nah an der Bank bleiben."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–15",
+      "progressions": [
+        "Dips"
+      ]
+    },
+    {
+      "name": "Dips",
+      "synonyms": "Barrendips, Parallel Bar Dips, Dips am Barren",
+      "short": "Am Barren oder an Dip-Griffen den Körper absenken und hochdrücken – Kraft für Brust, Schultern und Trizeps.",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Eine der stärksten Drückübungen mit dem eigenen Körpergewicht – kräftigt Brust, Schultern und Trizeps gleichzeitig.",
+      "steps": [
+        "Am Barren in den Stütz gehen, Arme gestreckt, Schultern nach unten.",
+        "Oberkörper leicht nach vorn, Beine gekreuzt oder gestreckt.",
+        "Kontrolliert absenken, bis die Oberarme etwa waagerecht sind.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Schultern weg von den Ohren",
+        "Drück dich aus den Griffen hoch"
+      ],
+      "errors": [
+        "Schultern ziehen nach vorn zu den Ohren → Brust raus, Schultern nach hinten-unten.",
+        "Zu tief, Schmerz vorne in der Schulter → nur bis die Oberarme etwa waagerecht sind.",
+        "Schwungholen mit den Beinen → Körper ruhig, kontrolliert."
+      ],
+      "safety": "Leichter machen: mit Band-Unterstützung oder nur langsam absenken (exzentrisch).",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–12",
+      "progressions": [
+        "Dips mit Gewicht"
+      ]
+    },
+    {
+      "name": "Dips mit Gewicht",
+      "synonyms": "Weighted Dips, Dips mit Gewichtsgürtel, Dips mit Kettlebell",
+      "short": "Dips mit Zusatzgewicht am Dip-Gürtel (Hantelscheibe oder Kettlebell).",
+      "category": "Kraft",
+      "subcategory": "Push vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Hantelscheibe",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit Zusatzgewicht werden die Dips zur Maximalkraftübung für den Oberkörper.",
+      "steps": [
+        "Dip-Gürtel anlegen und eine Hantelscheibe oder Kettlebell einhängen.",
+        "Am Barren in den Stütz, Schultern nach unten.",
+        "Kontrolliert absenken, bis die Oberarme etwa waagerecht sind.",
+        "Kraftvoll hochdrücken."
+      ],
+      "cues": [
+        "Schultern weg von den Ohren",
+        "Drück dich aus den Griffen hoch"
+      ],
+      "errors": [
+        "Schultern ziehen nach vorn zu den Ohren → Brust raus, Schultern nach hinten-unten.",
+        "Zu tief, Schmerz vorne in der Schulter → nur bis die Oberarme etwa waagerecht sind.",
+        "Gewicht pendelt → kontrolliert und ohne Schwung."
+      ],
+      "safety": "Erst wenn mindestens 8–10 saubere Dips ohne Gewicht gelingen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–8"
+    }
+  ]
+}
