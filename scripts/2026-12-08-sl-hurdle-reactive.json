@@ -1,0 +1,104 @@
+{
+  "exercises": [
+    {
+      "name": "SL Pulsing Hurdle Jumps",
+      "synonyms": "Single Leg Pulsing Hurdle Jumps, Single Leg Hurdle Hops mit 2 Kontakten, einbeinige Hürdensprünge mit Zwischenhopser",
+      "short": "Einbeinig über eine Reihe niedriger Hürden: zwischen zwei Hürden ein lockerer Zwischenhopser, dann ein kraftvoller, kurzer Kontakt über die nächste Hürde.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "4",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Die einbeinige Version der Pulsing Hurdle Jumps: Der lockere Zwischenhopser gibt Zeit zum Stabilisieren, dann folgt ein maximal kurzer, kraftvoller Absprung auf einem Bein. So wird reaktive Sprungkraft einbeinig aufgebaut – mit hoher Qualität bei jedem Power-Kontakt.",
+      "steps": [
+        "4–6 niedrige Hürden (ca. 15–30 cm) mit etwas mehr Abstand aufstellen, sodass zwischen zwei Hürden Platz für einen Zwischenhopser ist.",
+        "Auf einem Bein kraftvoll über die erste Hürde springen.",
+        "Nach der Landung einen kleinen, lockeren Hopser auf demselben Bein (Puls).",
+        "Direkt danach kurz und explosiv über die nächste Hürde.",
+        "Immer im Wechsel: locker – kraftvoll – locker – kraftvoll. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Klein, dann riesig",
+        "Der kraftvolle Kontakt ist ein Abprallen wie vom Trampolin"
+      ],
+      "errors": [
+        "Beide Kontakte gleich groß → bewusst ein ganz kleiner Puls und ein maximaler Sprung.",
+        "Landung auf der Ferse, langer Kontakt → auf dem Vorfuß landen und sofort wieder weg.",
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, Hürden niedriger."
+      ],
+      "safety": "Erst wenn Pulsing Hurdle Jumps beidbeinig und SL Hurdle Jump + Stick sicher sitzen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 Hürden pro Bein",
+      "regressions": [
+        "Pulsing Hurdle Jumps",
+        "SL Hurdle Jump + Stick"
+      ],
+      "progressions": [
+        "SL Reactive Hurdle Jumps"
+      ]
+    },
+    {
+      "name": "SL Reactive Hurdle Jumps",
+      "synonyms": "Single Leg Reactive Hurdle Jumps, Single Leg Hurdle Hops, einbeinige reaktive Hürdensprünge",
+      "short": "Einbeinig über eine Reihe niedriger Hürden mit nur einem Kontakt zwischen den Hürden – jeder Kontakt so kurz und kraftvoll wie möglich.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "vertikal",
+          "horizontal"
+        ],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)"
+        ],
+        "Ausführung": "kontinuierlich",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "in Bewegung",
+        "Level": "5",
+        "Equipment": [
+          "Hürde"
+        ]
+      },
+      "why": "Die intensivste Hürdensprung-Variante: Ein Bein muss jede Landung sofort in einen maximalen Absprung umsetzen. Das trainiert einbeinige reaktive Sprungkraft auf höchstem Niveau.",
+      "steps": [
+        "4–6 niedrige Hürden (ca. 15–30 cm) im Abstand von etwa einem Meter aufstellen.",
+        "Auf einem Bein vor der ersten Hürde stehen.",
+        "Explosiv über die erste Hürde springen, Knie hochziehen.",
+        "Auf dem Vorfuß landen und ohne Zwischenhopser sofort über die nächste.",
+        "Jeder Kontakt kurz und kraftvoll – aufhören, wenn die Kontakte länger werden. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Der Boden ist heiß – sofort wieder hoch",
+        "Zieh das Knie über die Hürde"
+      ],
+      "errors": [
+        "Landung auf der Ferse, langer Kontakt → auf dem Vorfuß landen und sofort wieder weg.",
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, Hürden niedriger.",
+        "Sprünge werden flacher und die Kontakte länger → weniger Hürden, längere Pause zwischen den Serien."
+      ],
+      "safety": "Sehr intensiv: nur mit sicherer einbeiniger Landetechnik und nach den SL Pulsing Hurdle Jumps. Wenige, hochwertige Wiederholungen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5 Hürden pro Bein",
+      "regressions": [
+        "Reactive Hurdle Jumps"
+      ]
+    }
+  ]
+}
