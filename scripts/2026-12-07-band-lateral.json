@@ -1,0 +1,150 @@
+{
+  "exercises": [
+    {
+      "name": "Band Assisted Lateral Bound + Stick",
+      "synonyms": "Band Assisted Skater Jump + Stick, Lateral Bound mit Band-Widerstand, Banded Lateral Bound Stick",
+      "short": "Lateral Bound + Stick mit einem Band um die Hüfte, das gegen die Sprungrichtung zieht – das Band bremst mit, die Landung wird leichter zu halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "1",
+        "Equipment": [
+          "Band",
+          "Hütchen"
+        ]
+      },
+      "why": "Das Band nimmt einen Teil der Bremsarbeit ab. So können die Spieler die saubere einbeinige Landeposition in Ruhe lernen und stabil halten, bevor sie ohne Hilfe springen.",
+      "steps": [
+        "Ein Widerstandsband an einem festen Punkt (Rack, Pfosten) auf Hüfthöhe befestigen und um die Hüfte legen.",
+        "Seitlich zum Befestigungspunkt stehen – das Band zieht zurück, also entgegen der Sprungrichtung.",
+        "Vom Bein nahe am Befestigungspunkt seitlich weg abspringen und auf dem anderen Bein landen.",
+        "Landung 2 Sekunden halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein) – das Band hilft beim Abbremsen.",
+        "Zurück in die Ausgangsposition, wiederholen. Danach die Seite wechseln (umdrehen)."
+      ],
+      "cues": [
+        "Lande wie ein Eisschnellläufer und friere ein",
+        "Lass dich vom Band bremsen"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Band zu locker, es hilft nicht → weiter weg stellen oder stärkeres Band.",
+        "Wackeln nach der Landung → kürzer springen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite",
+      "progressions": [
+        "Lateral Bound + Stick"
+      ],
+      "variants": [
+        "Band Accelerated Lateral Bound + Stick"
+      ]
+    },
+    {
+      "name": "Band Accelerated Lateral Bound + Stick",
+      "synonyms": "Band Accelerated Skater Jump + Stick, Lateral Bound mit Band-Zug, Overspeed Lateral Bound Stick",
+      "short": "Lateral Bound + Stick mit einem Band, das in die Sprungrichtung zieht – man wird beschleunigt und muss die schnellere Landung kontrolliert halten.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "exzentrisch",
+          "DVZ lang (> 250 ms)"
+        ],
+        "Ausführung": "einzeln (mit Stopp)",
+        "Stufe": "Force/Control",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "3",
+        "Equipment": [
+          "Band",
+          "Hütchen"
+        ]
+      },
+      "why": "Das Band zieht zusätzlich in die Sprungrichtung, dadurch kommt man schneller und mit mehr Schwung an. Die Landung muss deutlich mehr Kraft abfangen – wie beim abrupten seitlichen Abbremsen im Spiel.",
+      "steps": [
+        "Ein Widerstandsband an einem festen Punkt (Rack, Pfosten) auf Hüfthöhe befestigen und um die Hüfte legen.",
+        "Seitlich zum Befestigungspunkt stehen, sodass das Band in die Sprungrichtung zieht (der Befestigungspunkt liegt auf der Landeseite).",
+        "Seitlich in Richtung Befestigungspunkt abspringen – das Band beschleunigt den Sprung.",
+        "Auf dem anderen Bein landen und trotz Zug 2 Sekunden halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn, freies Bein hinter dem Standbein).",
+        "Zurück, wiederholen. Danach die Seite wechseln."
+      ],
+      "cues": [
+        "Fang den Zug ab und friere ein",
+        "Tief landen, nicht wegrutschen"
+      ],
+      "errors": [
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Man wird über das Standbein hinausgezogen → Band leichter, kürzer springen.",
+        "Landung zu aufrecht → Hüfte tief, Gewicht über dem Standbein."
+      ],
+      "safety": "Erst wenn Lateral Bound + Stick ohne Band sicher steht. Mit leichtem Band beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite"
+    },
+    {
+      "name": "Band Accelerated Speed Skater",
+      "synonyms": "Band Accelerated Speed Skater mit Reset, Speed Skater mit Band-Zug, Overspeed Speed Skater",
+      "short": "Speed Skater mit einem Band, das in Sprungrichtung zieht: Die Landung auf dem Arbeitsbein wird beschleunigt, und man muss sich trotzdem blitzschnell gegen den Zug zurückdrücken.",
+      "category": "Plyo, Jumps & Throws",
+      "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Seitigkeit": "alternierend",
+        "Kontraktion": [
+          "DVZ kurz (< 250 ms)",
+          "exzentrisch"
+        ],
+        "Ausführung": "wiederholt",
+        "Stufe": "Reaktiv",
+        "Fortbewegung": "auf der Stelle",
+        "Level": "4",
+        "Equipment": [
+          "Band",
+          "Hütchen"
+        ]
+      },
+      "why": "Das Band beschleunigt die Landung (schnellere Exzentrik) und leistet beim Zurückdrücken Widerstand. So lernt das Arbeitsbein, auch unter höherer Belastung extrem kurz und kraftvoll zu reagieren – wie beim schnellen Richtungswechsel.",
+      "steps": [
+        "Ein Widerstandsband an einem festen Punkt (Rack, Pfosten) auf Hüfthöhe befestigen und um die Hüfte legen.",
+        "Das Band zieht nach rechts: Auf dem linken Bein stehen, der Befestigungspunkt ist rechts.",
+        "Mit dem linken Bein nach rechts abspringen – das Band zieht mit – und auf dem rechten Bein landen.",
+        "Nur ganz kurzer Kontakt auf dem rechten Bein, sofort gegen den Zug zurück aufs linke Bein drücken.",
+        "Kurz stabilisieren (Reset), nächste Wiederholung. Ca. 6–8 pro Seite, dann umdrehen."
+      ],
+      "cues": [
+        "Rechts nur antippen, als wäre der Boden heiß – sofort zurück",
+        "Drück dich gegen das Band weg"
+      ],
+      "errors": [
+        "Kontakt auf dem Arbeitsbein wird lang → leichteres Band oder kürzerer Abstand.",
+        "Knie knickt bei der Landung nach innen → Knie über der Fußspitze halten, kürzer springen.",
+        "Kein Reset, es wird hektisch → auf dem Standbein kurz stabil werden."
+      ],
+      "safety": "Erst wenn der Speed Skater mit Reset ohne Band schnell und sauber ist. Mit leichtem Band beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–8 pro Seite",
+      "regressions": [
+        "Speed Skater mit Reset"
+      ]
+    }
+  ]
+}
