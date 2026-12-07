@@ -1,0 +1,1168 @@
+{
+  "exercises": [
+    {
+      "name": "TRX Row eng",
+      "synonyms": "TRX Rudern eng, Suspension Row, TRX Row, Schlingentrainer Rudern",
+      "short": "Rudern am Schlingentrainer mit engem Griff und Ellbogen nah am Körper – Fokus auf den breiten Rückenmuskel.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "TRX"
+        ]
+      },
+      "why": "Kräftigt den Rücken und die Schulterblattmuskulatur – das Gegengewicht zu den vielen Drückübungen und wichtig für eine stabile Schulter. Über die Körperneigung lässt sich die Schwierigkeit sehr leicht anpassen.",
+      "steps": [
+        "Griffe des Schlingentrainers greifen, Handflächen zueinander, nach hinten lehnen.",
+        "Körper von Kopf bis Fuß eine gerade Linie, Fersen am Boden. Je steiler der Körper steht, desto leichter.",
+        "Mit eng am Körper geführten Ellbogen die Brust zu den Griffen ziehen.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück, bis die Arme gestreckt sind."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zu den Griffen"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief, Nacken lang.",
+        "Hüfte hängt durch → Körper bleibt ein Brett, Gesäß fest.",
+        "Nur mit den Armen gezogen → zuerst die Schulterblätter, dann die Arme."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "8–15",
+      "progressions": [
+        "Ring Rows"
+      ],
+      "variants": [
+        "TRX Row breit"
+      ]
+    },
+    {
+      "name": "TRX Row breit",
+      "synonyms": "TRX Rudern breit, TRX Row oberer Rücken, Suspension Row wide",
+      "short": "Rudern am Schlingentrainer mit breiten Ellbogen auf Schulterhöhe – Fokus auf oberen Rücken und hintere Schulter, bewusste Schulterblattarbeit.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Stabilität",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "TRX"
+        ]
+      },
+      "why": "Trainiert gezielt den oberen Rücken, die hintere Schulter und die Muskeln, die die Schulterblätter steuern. Das sorgt für eine aufrechte Haltung und gesunde Schultern.",
+      "steps": [
+        "Griffe des Schlingentrainers greifen, Handflächen nach unten, nach hinten lehnen.",
+        "Körper von Kopf bis Fuß eine gerade Linie, Fersen am Boden. Je steiler der Körper steht, desto leichter.",
+        "Die Ellbogen breit auf Schulterhöhe nach außen ziehen, bis die Hände neben der Brust sind.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück, bis die Arme gestreckt sind."
+      ],
+      "cues": [
+        "Schulterblätter zusammen, als würdest du einen Stift einklemmen",
+        "Ellbogen breit wie ein Adler"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief, Nacken lang.",
+        "Hüfte hängt durch → Körper bleibt ein Brett, Gesäß fest.",
+        "Nur mit den Armen gezogen → zuerst die Schulterblätter, dann die Arme."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "8–15"
+    },
+    {
+      "name": "Ring Rows",
+      "synonyms": "Ring Row, Rudern an den Ringen, Turnringe Rudern",
+      "short": "Rudern an Turnringen – die Ringe sind instabiler als ein Schlingentrainer, die Schultern müssen mehr stabilisieren.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Ringe"
+        ]
+      },
+      "why": "Kräftigt Rücken und Schulterblattmuskulatur. Die frei beweglichen Ringe fordern zusätzlich die Stabilität in der Schulter und lassen die Hände natürlich mitdrehen.",
+      "steps": [
+        "Ringe auf Hüfthöhe einstellen, greifen und nach hinten lehnen.",
+        "Körper von Kopf bis Fuß eine gerade Linie, Fersen am Boden. Je steiler der Körper steht, desto leichter.",
+        "Brust zu den Ringen ziehen, die Ringe dürfen sich dabei nach außen drehen.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück."
+      ],
+      "cues": [
+        "Brust zu den Ringen",
+        "Schulterblätter zuerst"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief, Nacken lang.",
+        "Hüfte hängt durch → Körper bleibt ein Brett, Gesäß fest.",
+        "Nur mit den Armen gezogen → zuerst die Schulterblätter, dann die Arme.",
+        "Ringe wackeln stark → langsamer, Körper steiler stellen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12",
+      "progressions": [
+        "Single Arm Ring Rows"
+      ],
+      "variants": [
+        "Inverted Row an der Langhantel"
+      ]
+    },
+    {
+      "name": "Single Arm Ring Rows",
+      "synonyms": "Single Arm Ring Row, einarmiges Rudern am Ring, Single Arm TRX Row",
+      "short": "Rudern an einem Ring mit nur einem Arm – der Rumpf muss verhindern, dass der Körper sich verdreht.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Ringe",
+          "TRX"
+        ]
+      },
+      "why": "Ein Arm trägt den ganzen Zug und der Rumpf muss das Verdrehen verhindern. Das kräftigt den Rücken einseitig und trainiert gleichzeitig Anti-Rotation.",
+      "steps": [
+        "Einen Ring (oder TRX-Griff) mit einer Hand greifen, nach hinten lehnen.",
+        "Körper von Kopf bis Fuß eine gerade Linie, Fersen am Boden. Je steiler der Körper steht, desto leichter.",
+        "Mit einem Arm hochziehen, Schultern bleiben parallel zum Boden.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Rumpf fest, nicht aufdrehen",
+        "Ellbogen in die Hosentasche"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief, Nacken lang.",
+        "Hüfte hängt durch → Körper bleibt ein Brett, Gesäß fest.",
+        "Körper dreht zur Zugseite auf → Rumpf fest, Körper steiler stellen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10 pro Seite"
+    },
+    {
+      "name": "Inverted Row an der Langhantel",
+      "synonyms": "Inverted Row, Australian Pull-Up, Rudern unter der Stange",
+      "short": "Rudern unter einer Langhantel im Rack – Körper gerade, Brust zur Stange ziehen.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Ein klassisches Rudern mit dem eigenen Körpergewicht, ganz ohne Ringe oder Schlingentrainer. Über die Höhe der Stange lässt sich die Schwierigkeit anpassen.",
+      "steps": [
+        "Langhantel im Rack auf Hüfthöhe einhängen, darunter legen und schulterbreit greifen.",
+        "Körper von Kopf bis Fuß eine gerade Linie, Fersen am Boden (leichter: Knie gebeugt). Je steiler der Körper steht, desto leichter.",
+        "Brust zur Stange ziehen.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück."
+      ],
+      "cues": [
+        "Brust zur Stange",
+        "Bleib ein Brett"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief, Nacken lang.",
+        "Hüfte hängt durch → Körper bleibt ein Brett, Gesäß fest.",
+        "Nur mit den Armen gezogen → zuerst die Schulterblätter, dann die Arme."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12"
+    },
+    {
+      "name": "Band Pull-Apart",
+      "synonyms": "Band Pull Apart, Band auseinanderziehen, Schulterblatt-Band",
+      "short": "Ein Widerstandsband mit gestreckten Armen auf Schulterhöhe auseinanderziehen – für oberen Rücken und Schulterblätter.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Band"
+        ]
+      },
+      "why": "Aktiviert die hintere Schulter und die Muskeln zwischen den Schulterblättern. Ideal im Aufwärmen oder als Ausgleich zu Drückübungen.",
+      "steps": [
+        "Aufrecht stehen, ein Band schulterbreit mit gestreckten Armen vor der Brust halten.",
+        "Das Band auseinanderziehen, bis es die Brust berührt, die Schulterblätter ziehen zusammen.",
+        "Kontrolliert zurück."
+      ],
+      "cues": [
+        "Schulterblätter zusammen",
+        "Arme lang wie Flügel"
+      ],
+      "errors": [
+        "Schultern ziehen zu den Ohren → Schultern tief.",
+        "Hohlkreuz → Rippen runter, Bauch fest."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "12–20",
+      "variants": [
+        "Face Pull"
+      ]
+    },
+    {
+      "name": "Face Pull",
+      "synonyms": "Face Pulls, Band Face Pull, Kabel Face Pull",
+      "short": "Ein Band oder Seil am Kabelzug auf Gesichtshöhe zum Gesicht ziehen, die Hände gehen nach außen – für hintere Schulter und Rotatorenmanschette.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Band",
+          "Kabelzug"
+        ]
+      },
+      "why": "Kräftigt die hintere Schulter und die kleinen Schultermuskeln, die das Gelenk stabilisieren. Eine wichtige Übung für gesunde Schultern.",
+      "steps": [
+        "Band oder Seil auf Gesichtshöhe befestigen, beide Enden greifen, einen Schritt zurück.",
+        "Zum Gesicht ziehen, Ellbogen hoch und breit, die Hände gehen am Ende nach außen neben die Ohren.",
+        "Kurz halten, kontrolliert zurück."
+      ],
+      "cues": [
+        "Zeig deine Muskeln wie ein Bodybuilder",
+        "Ellbogen hoch und breit"
+      ],
+      "errors": [
+        "Mit Schwung aus dem Oberkörper → stabil stehen, nur die Arme arbeiten.",
+        "Ellbogen sinken ab → auf Schulterhöhe halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "12–20"
+    },
+    {
+      "name": "Chest Supported DB Row",
+      "synonyms": "Brustgestütztes Kurzhantel Rudern, Incline DB Row, Seal Row Kurzhantel",
+      "short": "Rudern mit Kurzhanteln, bäuchlings auf einer Schrägbank liegend – der Rücken wird entlastet, der Fokus liegt ganz auf dem Ziehen.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Bank"
+        ]
+      },
+      "why": "Die Bank stützt den Oberkörper, so kann man nicht mit Schwung arbeiten und der untere Rücken wird geschont. Ideal, um sauberes Rudern zu lernen.",
+      "steps": [
+        "Schrägbank auf ca. 30–45°, bäuchlings darauf legen, Brust auf dem Polster.",
+        "Kurzhanteln hängen mit gestreckten Armen nach unten.",
+        "Ellbogen nach hinten ziehen, bis die Hanteln neben dem Brustkorb sind.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert absenken."
+      ],
+      "cues": [
+        "Ellbogen in die Hosentaschen",
+        "Brust bleibt auf dem Polster"
+      ],
+      "errors": [
+        "Brust hebt vom Polster ab → Gewicht reduzieren.",
+        "Schultern ziehen zu den Ohren → Schultern tief."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–12",
+      "progressions": [
+        "Einarmiges DB Rudern"
+      ]
+    },
+    {
+      "name": "Einarmiges DB Rudern",
+      "synonyms": "One Arm Dumbbell Row, einarmiges Kurzhantelrudern, DB Row, KB Row",
+      "short": "Einarmiges Rudern mit Kurzhantel oder Kettlebell, mit einer Hand und einem Knie auf der Bank abgestützt.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt den breiten Rückenmuskel und die Schulterblattmuskulatur jeder Seite einzeln – mit gutem Gewicht und stabiler Abstützung.",
+      "steps": [
+        "Eine Hand und das gleichseitige Knie auf eine Bank, das andere Bein steht seitlich am Boden.",
+        "Rücken gerade und parallel zum Boden, Kurzhantel hängt mit gestrecktem Arm.",
+        "Ellbogen nah am Körper Richtung Hüfte ziehen.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert absenken. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Zieh den Ellbogen in die Hosentasche",
+        "Rücken bleibt flach wie ein Tisch"
+      ],
+      "errors": [
+        "Oberkörper dreht mit auf → Schultern parallel zum Boden.",
+        "Mit Schwung gezogen → kontrolliert, kurz oben halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12 pro Seite",
+      "progressions": [
+        "Barbell Rudern vorgebeugt"
+      ]
+    },
+    {
+      "name": "Barbell Rudern vorgebeugt",
+      "synonyms": "Bent Over Row, Langhantelrudern, Barbell Row",
+      "short": "Vorgebeugtes Rudern mit der Langhantel – schwerer Zug für den ganzen Rücken.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter",
+          "Wirbelsäule"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Langhantel"
+        ]
+      },
+      "why": "Mit der Langhantel lässt sich viel Gewicht rudern. Gleichzeitig muss die gesamte hintere Kette den vorgebeugten Oberkörper stabil halten.",
+      "steps": [
+        "Langhantel schulterbreit greifen, Hüfte nach hinten schieben, Oberkörper etwa 45° nach vorn neigen, Rücken gerade.",
+        "Stange hängt mit gestreckten Armen vor den Knien.",
+        "Stange zum unteren Brustkorb ziehen, Ellbogen nah am Körper.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert absenken, die Position bleibt gleich."
+      ],
+      "cues": [
+        "Rücken lang wie ein Brett",
+        "Stange zum Bauchnabel"
+      ],
+      "errors": [
+        "Oberkörper richtet sich beim Ziehen auf → Position halten, Gewicht reduzieren.",
+        "Rücken rundet sich → Brust raus, Rumpf fest."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10"
+    },
+    {
+      "name": "Kabelrudern sitzend",
+      "synonyms": "Seated Cable Row, Rudern am Kabelzug, Kabelrudern",
+      "short": "Rudern am Kabelzug im Sitzen – gleichmäßiger Widerstand über die ganze Bewegung.",
+      "category": "Kraft",
+      "subcategory": "Pull horizontal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Kabelzug"
+        ]
+      },
+      "why": "Der Kabelzug hält über die ganze Bewegung Spannung – gut, um das Rudern mit bewusster Schulterblattarbeit zu lernen und Rückenmuskulatur aufzubauen.",
+      "steps": [
+        "Vor den Kabelzug setzen, Füße auf die Stützen, Knie leicht gebeugt.",
+        "Griff fassen, aufrecht sitzen.",
+        "Griff zum Bauch ziehen, Ellbogen nah am Körper.",
+        "Bewusst mit den Schulterblättern arbeiten: unten die Schulterblätter auseinandergleiten lassen (Protraktion), oben zusammenziehen (Retraktion).",
+        "Kontrolliert zurück, ohne den Oberkörper nach vorn zu werfen."
+      ],
+      "cues": [
+        "Brust raus, Ellbogen nach hinten",
+        "Schulterblätter zuerst"
+      ],
+      "errors": [
+        "Oberkörper schwingt mit → aufrecht und ruhig sitzen.",
+        "Schultern ziehen hoch → Schultern tief."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–15"
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Chin-Ups mit Band",
+      "synonyms": "Chin-Ups mit Band-Unterstützung, Band Assisted Chin-Ups, Chin-Up mit Band",
+      "short": "Klimmzug im Untergriff mit einem Widerstandsband, das einen Teil des Körpergewichts trägt.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Klimmzugstange",
+          "Band"
+        ]
+      },
+      "why": "Das Band nimmt einen Teil des Gewichts ab, so lässt sich die volle Klimmzug-Bewegung sauber üben, bis sie ohne Hilfe klappt. Im Untergriff: mehr Bizeps-Beteiligung, meist die leichteste Griffvariante.",
+      "steps": [
+        "Ein Widerstandsband an der Stange befestigen und einen Fuß oder ein Knie hineinstellen.",
+        "Stange greifen: Handflächen zeigen zu dir, schulterbreit.",
+        "Aus dem Hang zuerst die Schultern nach unten ziehen, dann den Körper hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen.",
+        "Steigern: dünneres Band."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10",
+      "progressions": [
+        "Chin-Ups"
+      ],
+      "variants": [
+        "Neutral Grip Pull-Ups mit Band",
+        "Pull-Ups mit Band"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Chin-Ups",
+      "synonyms": "Chin-Up, Klimmzug Untergriff, Klimmzüge im Untergriff",
+      "short": "Klimmzug im Untergriff mit dem eigenen Körpergewicht.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Klimmzugstange"
+        ]
+      },
+      "why": "Die wichtigste Zugübung mit dem eigenen Körpergewicht: kräftigt Rücken, Arme und Schulterblattmuskulatur. Im Untergriff: mehr Bizeps-Beteiligung, meist die leichteste Griffvariante.",
+      "steps": [
+        "Stange greifen: Handflächen zeigen zu dir, schulterbreit.",
+        "Im Hang mit gestreckten Armen starten, Körper ruhig, Bauch fest.",
+        "Zuerst die Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–10",
+      "progressions": [
+        "Chin-Ups mit Gewicht",
+        "Explosive Pull-Ups"
+      ],
+      "variants": [
+        "Neutral Grip Pull-Ups",
+        "Pull-Ups"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Chin-Ups mit Gewicht",
+      "synonyms": "Weighted Chin-Ups, Chin-Up mit Gewichtsgürtel",
+      "short": "Klimmzug im Untergriff mit Zusatzgewicht am Dip-Gürtel (Hantelscheibe oder Kettlebell) oder mit Gewichtsweste.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Klimmzugstange",
+          "Hantelscheibe",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit Zusatzgewicht wird der Klimmzug zur Maximalkraftübung für den Rücken. Im Untergriff: mehr Bizeps-Beteiligung, meist die leichteste Griffvariante.",
+      "steps": [
+        "Dip-Gürtel mit Hantelscheibe oder Kettlebell anlegen (oder Gewichtsweste).",
+        "Stange greifen: Handflächen zeigen zu dir, schulterbreit.",
+        "Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ablassen, das Gewicht pendelt nicht."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "safety": "Erst wenn mindestens 8 saubere Wiederholungen ohne Gewicht gelingen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–6",
+      "variants": [
+        "Neutral Grip Pull-Ups mit Gewicht",
+        "Pull-Ups mit Gewicht"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Neutral Grip Pull-Ups mit Band",
+      "synonyms": "Neutral Grip Pull-Ups mit Band-Unterstützung, Band Assisted Neutral Grip Pull-Ups, Klimmzug neutraler Griff mit Band",
+      "short": "Klimmzug im neutraler Griff mit einem Widerstandsband, das einen Teil des Körpergewichts trägt.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Klimmzugstange",
+          "Band"
+        ]
+      },
+      "why": "Das Band nimmt einen Teil des Gewichts ab, so lässt sich die volle Klimmzug-Bewegung sauber üben, bis sie ohne Hilfe klappt. Im neutraler Griff: schulterfreundlich, oft die angenehmste Variante.",
+      "steps": [
+        "Ein Widerstandsband an der Stange befestigen und einen Fuß oder ein Knie hineinstellen.",
+        "Stange greifen: Handflächen zeigen zueinander (parallele Griffe).",
+        "Aus dem Hang zuerst die Schultern nach unten ziehen, dann den Körper hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen.",
+        "Steigern: dünneres Band."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10",
+      "progressions": [
+        "Neutral Grip Pull-Ups"
+      ],
+      "variants": [
+        "Chin-Ups mit Band",
+        "Pull-Ups mit Band"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Neutral Grip Pull-Ups",
+      "synonyms": "Klimmzug neutraler Griff, Hammer Grip Pull-Up, Klimmzug Parallelgriff",
+      "short": "Klimmzug im neutraler Griff mit dem eigenen Körpergewicht.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Klimmzugstange"
+        ]
+      },
+      "why": "Die wichtigste Zugübung mit dem eigenen Körpergewicht: kräftigt Rücken, Arme und Schulterblattmuskulatur. Im neutraler Griff: schulterfreundlich, oft die angenehmste Variante.",
+      "steps": [
+        "Stange greifen: Handflächen zeigen zueinander (parallele Griffe).",
+        "Im Hang mit gestreckten Armen starten, Körper ruhig, Bauch fest.",
+        "Zuerst die Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–10",
+      "progressions": [
+        "Neutral Grip Pull-Ups mit Gewicht",
+        "Explosive Pull-Ups"
+      ],
+      "variants": [
+        "Chin-Ups",
+        "Pull-Ups"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Neutral Grip Pull-Ups mit Gewicht",
+      "synonyms": "Weighted Neutral Grip Pull-Ups, Klimmzug neutraler Griff mit Gewichtsgürtel",
+      "short": "Klimmzug im neutraler Griff mit Zusatzgewicht am Dip-Gürtel (Hantelscheibe oder Kettlebell) oder mit Gewichtsweste.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Klimmzugstange",
+          "Hantelscheibe",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit Zusatzgewicht wird der Klimmzug zur Maximalkraftübung für den Rücken. Im neutraler Griff: schulterfreundlich, oft die angenehmste Variante.",
+      "steps": [
+        "Dip-Gürtel mit Hantelscheibe oder Kettlebell anlegen (oder Gewichtsweste).",
+        "Stange greifen: Handflächen zeigen zueinander (parallele Griffe).",
+        "Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ablassen, das Gewicht pendelt nicht."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "safety": "Erst wenn mindestens 8 saubere Wiederholungen ohne Gewicht gelingen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–6",
+      "variants": [
+        "Chin-Ups mit Gewicht",
+        "Pull-Ups mit Gewicht"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Pull-Ups mit Band",
+      "synonyms": "Pull-Ups mit Band-Unterstützung, Band Assisted Pull-Ups, Klimmzug Obergriff mit Band",
+      "short": "Klimmzug im Obergriff (proniert) mit einem Widerstandsband, das einen Teil des Körpergewichts trägt.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Klimmzugstange",
+          "Band"
+        ]
+      },
+      "why": "Das Band nimmt einen Teil des Gewichts ab, so lässt sich die volle Klimmzug-Bewegung sauber üben, bis sie ohne Hilfe klappt. Im Obergriff (proniert): Fokus auf den breiten Rückenmuskel, meist die schwerste Griffvariante.",
+      "steps": [
+        "Ein Widerstandsband an der Stange befestigen und einen Fuß oder ein Knie hineinstellen.",
+        "Stange greifen: Handflächen zeigen von dir weg, etwas breiter als schulterbreit.",
+        "Aus dem Hang zuerst die Schultern nach unten ziehen, dann den Körper hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen.",
+        "Steigern: dünneres Band."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10",
+      "progressions": [
+        "Pull-Ups"
+      ],
+      "variants": [
+        "Chin-Ups mit Band",
+        "Neutral Grip Pull-Ups mit Band"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Pull-Ups",
+      "synonyms": "Klimmzug Obergriff, Pronated Pull-Up, Klimmzug",
+      "short": "Klimmzug im Obergriff (proniert) mit dem eigenen Körpergewicht.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Klimmzugstange"
+        ]
+      },
+      "why": "Die wichtigste Zugübung mit dem eigenen Körpergewicht: kräftigt Rücken, Arme und Schulterblattmuskulatur. Im Obergriff (proniert): Fokus auf den breiten Rückenmuskel, meist die schwerste Griffvariante.",
+      "steps": [
+        "Stange greifen: Handflächen zeigen von dir weg, etwas breiter als schulterbreit.",
+        "Im Hang mit gestreckten Armen starten, Körper ruhig, Bauch fest.",
+        "Zuerst die Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ganz nach unten ablassen."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–10",
+      "progressions": [
+        "Pull-Ups mit Gewicht",
+        "Explosive Pull-Ups"
+      ],
+      "variants": [
+        "Chin-Ups",
+        "Neutral Grip Pull-Ups"
+      ]
+    },
+    {
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "name": "Pull-Ups mit Gewicht",
+      "synonyms": "Weighted Pull-Ups, Klimmzug Obergriff mit Gewichtsgürtel",
+      "short": "Klimmzug im Obergriff (proniert) mit Zusatzgewicht am Dip-Gürtel (Hantelscheibe oder Kettlebell) oder mit Gewichtsweste.",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Klimmzugstange",
+          "Hantelscheibe",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit Zusatzgewicht wird der Klimmzug zur Maximalkraftübung für den Rücken. Im Obergriff (proniert): Fokus auf den breiten Rückenmuskel, meist die schwerste Griffvariante.",
+      "steps": [
+        "Dip-Gürtel mit Hantelscheibe oder Kettlebell anlegen (oder Gewichtsweste).",
+        "Stange greifen: Handflächen zeigen von dir weg, etwas breiter als schulterbreit.",
+        "Schultern nach unten ziehen, dann hochziehen, bis das Kinn über der Stange ist.",
+        "Kontrolliert ablassen, das Gewicht pendelt nicht."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Schwung aus den Beinen (Kippen) → Körper ruhig, kontrolliert ziehen.",
+        "Nur halbe Bewegung → unten Arme gestreckt, oben Kinn über die Stange.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen."
+      ],
+      "safety": "Erst wenn mindestens 8 saubere Wiederholungen ohne Gewicht gelingen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "3–6",
+      "variants": [
+        "Chin-Ups mit Gewicht",
+        "Neutral Grip Pull-Ups mit Gewicht"
+      ]
+    },
+    {
+      "name": "Explosive Pull-Ups",
+      "synonyms": "Explosive Klimmzüge, Speed Pull-Ups, Power Pull-Ups",
+      "short": "Klimmzüge so schnell und explosiv wie möglich hochziehen – nur 1 bis 3 Wiederholungen pro Satz.",
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Power"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Klimmzugstange"
+        ]
+      },
+      "why": "Trainiert explosive Zugkraft: so schnell wie möglich hochziehen. Weil es um Schnelligkeit geht, nur wenige Wiederholungen – jede muss maximal schnell sein.",
+      "steps": [
+        "Im Hang mit gestreckten Armen starten, Griff nach Wahl.",
+        "Schultern kurz aktivieren.",
+        "So explosiv wie möglich hochziehen – Ziel: Brust zur Stange.",
+        "Kontrolliert ablassen, kurz neu ansetzen, nächste Wiederholung."
+      ],
+      "cues": [
+        "Explodier zur Stange",
+        "Jede Wiederholung so schnell wie die erste"
+      ],
+      "errors": [
+        "Schwung aus den Beinen → Körper ruhig, die Schnelligkeit kommt aus dem Zug.",
+        "Langsamer werdende Wiederholungen → Satz beenden."
+      ],
+      "safety": "Erst wenn normale Klimmzüge sicher und kräftig sind.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–5",
+      "dose_amount": "1–3"
+    },
+    {
+      "name": "Scapula Pull-Ups",
+      "synonyms": "Scap Pull-Ups, Schulterblatt-Klimmzüge, Scapular Pulls",
+      "short": "Im Hang an der Stange nur die Schulterblätter nach unten ziehen und wieder lösen – die Arme bleiben gestreckt.",
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Klimmzugstange"
+        ]
+      },
+      "why": "Lernt den ersten Teil jedes Klimmzugs: die Schulterblätter aktiv nach unten zu ziehen. Das schützt die Schulter und macht Klimmzüge kräftiger.",
+      "steps": [
+        "An die Stange hängen, Arme gestreckt.",
+        "Ohne die Ellbogen zu beugen, die Schulterblätter nach unten ziehen – der Körper hebt sich ein paar Zentimeter.",
+        "Kurz halten und kontrolliert wieder lösen."
+      ],
+      "cues": [
+        "Schultern weg von den Ohren",
+        "Arme bleiben lang"
+      ],
+      "errors": [
+        "Ellbogen beugen sich → Arme gestreckt lassen.",
+        "Schwung → ruhig und kontrolliert."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–12",
+      "progressions": [
+        "Negative Pull-Ups",
+        "Chin-Ups mit Band"
+      ]
+    },
+    {
+      "name": "Negative Pull-Ups",
+      "synonyms": "Exzentrische Klimmzüge, Negative Klimmzüge, Slow Negatives",
+      "short": "Oben über der Stange starten (hochspringen oder Box) und sich so langsam wie möglich ablassen.",
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Klimmzugstange",
+          "Box"
+        ]
+      },
+      "why": "Beim langsamen Ablassen ist man stärker als beim Hochziehen. So baut man die Kraft für den ersten vollständigen Klimmzug auf.",
+      "steps": [
+        "Mit einer Box oder einem Sprung in die obere Position kommen, Kinn über der Stange.",
+        "Schultern unten, Körper fest.",
+        "So langsam wie möglich (3–5 Sekunden) nach unten ablassen, bis die Arme gestreckt sind.",
+        "Wieder hoch in die Startposition und wiederholen."
+      ],
+      "cues": [
+        "Lass dich ab wie in Zeitlupe",
+        "Brust zur Stange, so lange es geht"
+      ],
+      "errors": [
+        "Plötzliches Fallen in der Mitte → weniger Wiederholungen, dafür langsam.",
+        "Schultern ziehen hoch → Schultern unten halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "3–6",
+      "progressions": [
+        "Chin-Ups",
+        "Neutral Grip Pull-Ups",
+        "Pull-Ups"
+      ]
+    },
+    {
+      "name": "Latziehen",
+      "synonyms": "Lat Pulldown, Latzug, Kabel-Latziehen",
+      "short": "Am Kabelzug eine Stange von oben zur Brust ziehen – die Geräte-Variante zum Klimmzug.",
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Technik"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Kabelzug"
+        ]
+      },
+      "why": "Kräftigt den breiten Rückenmuskel mit genau einstellbarem Gewicht – ideal für alle, die noch keine Klimmzüge schaffen, oder als Ergänzung.",
+      "steps": [
+        "Am Latzug hinsetzen, Knie unter den Polstern fixieren.",
+        "Stange etwas breiter als schulterbreit greifen.",
+        "Schultern nach unten ziehen, dann die Stange zur oberen Brust ziehen, Oberkörper leicht zurückgelehnt.",
+        "Kontrolliert nach oben zurück."
+      ],
+      "cues": [
+        "Zieh die Ellbogen in die Hosentaschen",
+        "Brust zur Stange"
+      ],
+      "errors": [
+        "Mit Schwung aus dem Oberkörper → ruhig sitzen.",
+        "Stange hinter den Nacken → immer vor den Kopf zur Brust."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–12",
+      "variants": [
+        "Chin-Ups mit Band",
+        "Pull-Ups mit Band"
+      ]
+    }
+  ]
+}
