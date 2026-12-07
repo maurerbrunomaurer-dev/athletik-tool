@@ -45,10 +45,11 @@
       "dose_sets": "2–4",
       "dose_amount": "8–15",
       "progressions": [
-        "Ring Rows"
+        "Single Arm Ring Rows"
       ],
       "variants": [
-        "TRX Row breit"
+        "TRX Row breit",
+        "Ring Rows"
       ]
     },
     {
@@ -116,7 +117,7 @@
         "Region/Gelenk": [
           "Schulter"
         ],
-        "Level": "2",
+        "Level": "1",
         "Equipment": [
           "Ringe"
         ]
