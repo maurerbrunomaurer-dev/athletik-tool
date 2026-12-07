@@ -1,0 +1,59 @@
+{
+  "exercises": [
+    {
+      "name": "Ring Pull-Ups mit Beinunterstützung",
+      "synonyms": "Ring Pull-Ups, Feet Assisted Ring Pull-Ups, Klimmzüge an den Ringen mit Füßen am Boden",
+      "short": "Klimmzug an tief eingestellten Ringen: Die Füße bleiben mit gebeugten Knien am Boden, die Beine drücken beim Hochziehen etwas mit.",
+      "category": "Kraft",
+      "subcategory": "Pull vertikal",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "konzentrisch",
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Ringe"
+        ]
+      },
+      "why": "Die Beine nehmen genau so viel Gewicht ab, wie gerade nötig ist – so lässt sich die volle Klimmzug-Bewegung üben, bis sie ohne Hilfe klappt. Die Ringe drehen sich mit, das ist angenehm für Schultern und Handgelenke.",
+      "steps": [
+        "Ringe so tief einstellen, dass man darunter sitzend oder hockend die Füße mit gebeugten Knien am Boden hat und die Arme gestreckt sind.",
+        "Ringe greifen, Füße flach am Boden, Körper unter den Ringen.",
+        "Zuerst die Schultern nach unten ziehen, dann hochziehen, bis das Kinn über den Ringen ist – die Beine drücken nur so viel mit wie nötig.",
+        "Kontrolliert wieder ablassen.",
+        "Steigern: weniger aus den Beinen helfen, Füße weiter nach vorn."
+      ],
+      "cues": [
+        "Die Arme ziehen, die Beine helfen nur",
+        "Brust zu den Ringen"
+      ],
+      "errors": [
+        "Die Beine machen die ganze Arbeit → bewusst mit den Armen ziehen, Beine nur zur Unterstützung.",
+        "Schultern ziehen zu den Ohren → zuerst Schultern runter, dann ziehen.",
+        "Nur halbe Bewegung → unten Arme ganz gestreckt, oben Kinn über die Ringe."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "5–10",
+      "progressions": [
+        "Pull-Ups",
+        "Chin-Ups",
+        "Neutral Grip Pull-Ups"
+      ],
+      "variants": [
+        "Pull-Ups mit Band",
+        "Chin-Ups mit Band",
+        "Neutral Grip Pull-Ups mit Band"
+      ]
+    }
+  ]
+}
