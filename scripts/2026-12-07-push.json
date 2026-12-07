@@ -195,8 +195,7 @@
         "Klatsch-Liegestütz"
       ],
       "variants": [
-        "Push-Up mit Band",
-        "T-Push-Up"
+        "Push-Up mit Band"
       ]
     },
     {
@@ -337,52 +336,6 @@
       "dose_unit": "Wiederholungen",
       "dose_sets": "3–4",
       "dose_amount": "6–12"
-    },
-    {
-      "name": "T-Push-Up",
-      "synonyms": "Liegestütz mit Rotation, T-Liegestütz, Push-Up to Side Plank",
-      "short": "Nach jedem Liegestütz in den Seitstütz drehen und einen Arm zur Decke strecken (T-Form).",
-      "category": "Kraft",
-      "subcategory": "Push horizontal",
-      "tags": {
-        "Seitigkeit": "bilateral",
-        "Kontraktion": [
-          "exzentrisch",
-          "konzentrisch"
-        ],
-        "Ziel": [
-          "Stabilität",
-          "Kraftausdauer"
-        ],
-        "Region/Gelenk": [
-          "Schulter",
-          "Wirbelsäule"
-        ],
-        "Level": "3",
-        "Equipment": [
-          "ohne"
-        ]
-      },
-      "why": "Kräftigt Brust, Schultern, Trizeps und gleichzeitig den Rumpf, der den Körper gerade halten muss. Liegestütze sind die wichtigste Drückübung ohne Geräte und überall einsetzbar. Die Drehung in den Seitstütz fordert zusätzlich Schulterstabilität und seitlichen Rumpf.",
-      "steps": [
-        "Liegestützposition.",
-        "Hände etwas breiter als schulterbreit, Körper von Kopf bis Fuß eine gerade Linie, Bauch und Gesäß fest.",
-        "Ellbogen etwa 45° zum Körper, kontrolliert absenken, bis die Brust knapp über dem Boden (bzw. der Ablage) ist.",
-        "Kraftvoll wieder hochdrücken, der Körper bleibt gerade.",
-        "Oben den Körper zur Seite drehen, ein Arm zur Decke, Seitstütz kurz halten, zurück und nächster Liegestütz zur anderen Seite."
-      ],
-      "cues": [
-        "Bleib ein Brett",
-        "Hüfte bleibt hoch im Seitstütz"
-      ],
-      "errors": [
-        "Hüfte hängt durch oder zeigt nach oben → Bauch und Gesäß fest, Körper bleibt ein Brett.",
-        "Ellbogen zeigen weit zur Seite → Ellbogen etwa 45° zum Körper.",
-        "Hüfte sackt im Seitstütz ab → Hüfte hochdrücken, Körper bleibt gerade."
-      ],
-      "dose_unit": "Wiederholungen",
-      "dose_sets": "2–3",
-      "dose_amount": "6–10"
     },
     {
       "name": "Archer Push-Up",
