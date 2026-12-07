@@ -1,0 +1,212 @@
+{
+  "exercises": [
+    {
+      "name": "Bulgarian Split Squat",
+      "synonyms": "Rear Foot Elevated Split Squat, RFESS, BSS, Bulgarische Kniebeuge",
+      "short": "Einbeinige Kniebeuge mit dem hinteren Fuß auf einer Bank – ohne Gewicht, um Technik und Gleichgewicht zu lernen.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit großer Bewegungsamplitude – eine der wirksamsten Beinübungen für Sprint- und Sprungkraft und die Stabilität im Knie.",
+      "steps": [
+        "Ohne Gewicht, Hände an der Hüfte.",
+        "Mit dem Rücken zu einer Bank stellen, einen Fuß mit dem Spann hinten auf die Bank legen, das vordere Bein etwa einen großen Schritt vor der Bank.",
+        "Senkrecht nach unten absenken, bis das hintere Knie knapp über dem Boden ist – das Gewicht liegt auf dem vorderen Bein, Knie über der Fußspitze.",
+        "Über das vordere Bein kraftvoll wieder hochdrücken. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Fahr senkrecht runter wie ein Aufzug",
+        "Das vordere Bein macht die Arbeit"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Zu kurzer oder zu langer Abstand zur Bank → so stellen, dass das vordere Schienbein unten etwa senkrecht bis leicht nach vorn geneigt ist.",
+        "Hinteres Bein drückt mit → das hintere Bein liegt nur locker auf, das vordere arbeitet."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "KB/DB Bulgarian Split Squat"
+      ],
+      "variants": [
+        "Backward Lunge"
+      ]
+    },
+    {
+      "name": "KB/DB Bulgarian Split Squat",
+      "synonyms": "Dumbbell Bulgarian Split Squat, Kettlebell Bulgarian Split Squat, KB/DB RFESS, Rear Foot Elevated Split Squat mit Gewicht",
+      "short": "Bulgarian Split Squat mit Kettlebell oder Kurzhanteln – die Standardversion für Kraft auf einem Bein.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit großer Bewegungsamplitude – eine der wirksamsten Beinübungen für Sprint- und Sprungkraft und die Stabilität im Knie.",
+      "steps": [
+        "Je eine Kurzhantel oder Kettlebell seitlich halten (oder eine Kettlebell vor der Brust).",
+        "Mit dem Rücken zu einer Bank stellen, einen Fuß mit dem Spann hinten auf die Bank legen, das vordere Bein etwa einen großen Schritt vor der Bank.",
+        "Senkrecht nach unten absenken, bis das hintere Knie knapp über dem Boden ist – das Gewicht liegt auf dem vorderen Bein, Knie über der Fußspitze.",
+        "Über das vordere Bein kraftvoll wieder hochdrücken. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Fahr senkrecht runter wie ein Aufzug",
+        "Das vordere Bein macht die Arbeit"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Zu kurzer oder zu langer Abstand zur Bank → so stellen, dass das vordere Schienbein unten etwa senkrecht bis leicht nach vorn geneigt ist.",
+        "Hinteres Bein drückt mit → das hintere Bein liegt nur locker auf, das vordere arbeitet."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "KB/DB Front Foot Elevated Bulgarian Split Squat",
+        "Barbell Bulgarian Split Squat"
+      ],
+      "variants": [
+        "KB/DB Backward Lunge"
+      ]
+    },
+    {
+      "name": "KB/DB Front Foot Elevated Bulgarian Split Squat",
+      "synonyms": "Front Foot Elevated BSS, FFE Bulgarian Split Squat, Deficit Bulgarian Split Squat, Bulgarian Split Squat mit erhöhtem vorderen Fuß",
+      "short": "Bulgarian Split Squat mit Gewicht, bei dem zusätzlich der vordere Fuß erhöht steht – deutlich größerer Bewegungsumfang.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Maximalkraft",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Kurzhantel",
+          "Kettlebell",
+          "Bank",
+          "Hantelscheibe"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit großer Bewegungsamplitude – eine der wirksamsten Beinübungen für Sprint- und Sprungkraft und die Stabilität im Knie. Durch den erhöhten vorderen Fuß kommt man noch tiefer – mehr Dehnung und Kraft in tiefen Gelenkwinkeln.",
+      "steps": [
+        "Je eine Kurzhantel oder Kettlebell seitlich halten.",
+        "Den vorderen Fuß auf eine stabile Erhöhung stellen (z. B. 1–2 Hantelscheiben oder eine niedrige Stufe).",
+        "Mit dem Rücken zu einer Bank stellen, einen Fuß mit dem Spann hinten auf die Bank legen, der vordere Fuß auf der Erhöhung etwa einen großen Schritt vor der Bank.",
+        "Tiefer als beim normalen Bulgarian Split Squat absenken, bis das hintere Knie knapp über dem Boden ist.",
+        "Über das vordere Bein kraftvoll wieder hochdrücken. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Ganz tief – und kontrolliert wieder hoch",
+        "Das vordere Bein macht die Arbeit"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Zu kurzer oder zu langer Abstand zur Bank → so stellen, dass das vordere Schienbein unten etwa senkrecht bis leicht nach vorn geneigt ist.",
+        "Oberkörper kippt stark nach vorn → leicht nach vorn ist ok, aber Rücken gerade."
+      ],
+      "safety": "Erst wenn der KB/DB Bulgarian Split Squat sauber sitzt. Erhöhung muss rutschfest stehen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–10 pro Bein",
+      "variants": [
+        "Barbell Bulgarian Split Squat"
+      ]
+    },
+    {
+      "name": "Barbell Bulgarian Split Squat",
+      "synonyms": "Langhantel Bulgarian Split Squat, Barbell RFESS, Bulgarian Split Squat mit Langhantel",
+      "short": "Bulgarian Split Squat mit der Langhantel auf dem oberen Rücken – für maximalen Kraftoutput auf einem Bein.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Knie",
+          "Hüfte"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Langhantel",
+          "Bank"
+        ]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß auf einem Bein mit großer Bewegungsamplitude – eine der wirksamsten Beinübungen für Sprint- und Sprungkraft und die Stabilität im Knie. Mit der Langhantel lässt sich das meiste Gewicht bewegen.",
+      "steps": [
+        "Langhantel aus dem Rack auf den oberen Rücken nehmen, wie beim Back Squat.",
+        "Mit dem Rücken zu einer Bank stellen, einen Fuß mit dem Spann hinten auf die Bank legen, das vordere Bein etwa einen großen Schritt vor der Bank.",
+        "Senkrecht nach unten absenken, bis das hintere Knie knapp über dem Boden ist – das Gewicht liegt auf dem vorderen Bein, Knie über der Fußspitze.",
+        "Über das vordere Bein kraftvoll wieder hochdrücken. Nach den Wiederholungen Seite wechseln."
+      ],
+      "cues": [
+        "Fahr senkrecht runter wie ein Aufzug",
+        "Brust stolz, Rumpf fest"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Zu kurzer oder zu langer Abstand zur Bank → so stellen, dass das vordere Schienbein unten etwa senkrecht bis leicht nach vorn geneigt ist.",
+        "Gleichgewicht geht verloren → Fußstellung etwas breiter (nicht auf einer Linie), langsamer."
+      ],
+      "safety": "Rack und Bank so stellen, dass man sicher hinein- und herauskommt. Mit Partner oder leichtem Gewicht beginnen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–8 pro Bein"
+    }
+  ]
+}
