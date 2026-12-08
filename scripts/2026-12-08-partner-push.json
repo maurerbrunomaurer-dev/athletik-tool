@@ -1,0 +1,52 @@
+{
+  "exercises": [
+    {
+      "name": "Partner-Schieben (Schlitten-Alternative)",
+      "synonyms": "Partner Push, Partner Sled Push, Partner wegdrücken, Schlittenschieben ohne Schlitten",
+      "short": "Einen Partner, der sich an den Schultern hält, Schritt für Schritt nach vorn wegdrücken – mit deutlicher Vorneigung und steilem Schienbeinwinkel wie beim Antritt.",
+      "category": "Linear Speed",
+      "subcategory": "Widerstandssprints",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Seitigkeit": "alternierend",
+        "Ausführung": "kontinuierlich",
+        "Fortbewegung": "in Bewegung",
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Der Partner gibt Widerstand wie ein Schlitten. So kommen die Spieler automatisch in die Beschleunigungsposition: Körper schräg nach vorn, Schienbeine nach vorn geneigt, kraftvoller Abdruck nach hinten. Das trainiert genau die Kraftrichtung für die ersten Schritte des Antritts – ganz ohne Gerät.",
+      "steps": [
+        "Zwei Spieler stehen sich gegenüber. Der Partner (vorn) legt die Hände auf die Schultern des Schiebenden und gibt dosierten Widerstand.",
+        "Der Schiebende lehnt sich mit geradem Körper nach vorn (Kopf, Rumpf und hinteres Bein eine Linie), die Schienbeine sind deutlich nach vorn geneigt.",
+        "Mit kurzen, kraftvollen Schritten marschieren – jeder Fuß setzt unter bzw. leicht hinter der Hüfte auf und drückt den Boden nach hinten weg.",
+        "Der Partner lässt sich langsam und gleichmäßig nach hinten drücken und hält die Spannung, ohne nachzugeben.",
+        "Nach 5–10 m wechseln."
+      ],
+      "cues": [
+        "Drück den Boden nach hinten weg",
+        "Mach dich lang und schräg wie ein Sprinter beim Start"
+      ],
+      "errors": [
+        "Hüfte knickt ein, der Po zeigt nach hinten → Körper bleibt eine gerade Linie, Gesäß fest.",
+        "Große Schritte mit Fußaufsatz vor dem Körper → kurze Schritte, Fuß unter der Hüfte.",
+        "Partner gibt zu wenig oder ruckartig Widerstand → gleichmäßig dagegenhalten, so dass der Schiebende sich anstrengen muss, aber nicht stehen bleibt."
+      ],
+      "players_min": 2,
+      "players_max": 30,
+      "social": "Partner",
+      "intensity": "mittel",
+      "dose_unit": "Distanz",
+      "dose_sets": "3–5",
+      "dose_amount": "5–10 m",
+      "variants": [
+        "Wall Drill (Wall March)",
+        "Wall Drill Switches"
+      ]
+    }
+  ]
+}
