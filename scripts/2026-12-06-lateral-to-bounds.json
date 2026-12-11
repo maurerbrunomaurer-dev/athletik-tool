@@ -56,7 +56,7 @@
     {
       "name": "Lateral Bound to Backward Bound",
       "synonyms": "Lateral to Backward Bound, Seitsprung in Sprung nach hinten, Lateral Bound Backward Bound",
-      "short": "Seitlich von einem Bein aufs andere springen, kontrolliert landen und von diesem Bein direkt nach hinten auf das erste Bein springen – Richtungswechsel um 90° auf einem Bein.",
+      "short": "Seitlich von einem Bein aufs andere springen und ohne Pause direkt schräg nach hinten auf das erste Bein bounden – Landung mit leicht geöffneter Fußstellung.",
       "category": "Plyo, Jumps & Throws",
       "subcategory": "Hops & Bounds (einbeinig/wechselseitig)",
       "tags": {
@@ -78,22 +78,22 @@
           "Hütchen"
         ]
       },
-      "why": "Die Spieler lernen, auf einem Bein eine stabile Position zu halten und die Bewegungsrichtung um 90° umzulenken – von seitlich nach hinten. Das trainiert kraftvolles Zurücksetzen aus einer seitlichen Bewegung, wie beim Verteidigen. Im Fokus stehen saubere Landungen und eine kontrollierte einbeinige Position im Wechsel.",
+      "why": "Die Spieler lernen, seitliches Momentum auf einem Bein aufzufangen und es direkt in einen kraftvollen Abdruck schräg nach hinten umzulenken – wie beim schnellen Zurücksetzen aus einer Seitwärtsbewegung, etwa beim Verteidigen. Der Fokus liegt auf dem fließenden Übergang ohne Pause.",
       "steps": [
-        "Auf dem linken Bein stehen, leicht in die Knie gehen.",
-        "Mit dem linken Bein seitlich nach rechts abdrücken und auf dem rechten Bein landen.",
-        "Die Landung kontrollieren: Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn – die Position muss stabil sein.",
-        "Direkt vom rechten Bein nach hinten abspringen und auf dem linken Bein landen.",
-        "Landung halten (Knie über der Fußspitze, Hüfte zurück, Oberkörper leicht nach vorn), neu ansetzen und wiederholen – danach gespiegelt (rechts ab, links landen, nach hinten auf rechts)."
+        "Auf dem rechten Bein stehen, leicht in die Knie gehen.",
+        "Mit dem rechten Bein seitlich nach links abdrücken und auf dem linken Bein landen.",
+        "Ohne Pause aus dieser Landung kraftvoll schräg nach rechts hinten abdrücken.",
+        "Auf dem rechten Bein mit leicht geöffneter Fußstellung (Fußspitze etwas nach außen) landen und die Landung kontrolliert halten.",
+        "Neu ansetzen und wiederholen – danach gespiegelt (links ab, rechts landen, schräg nach links hinten auf links)."
       ],
       "cues": [
-        "Lande wie eine Statue, dann dreh die Richtung",
-        "Das Knie zeigt bei jeder Landung zur Fußspitze"
+        "Lande und drück dich sofort schräg nach hinten weg",
+        "Fang seitlich ab, dann schieß nach hinten"
       ],
       "errors": [
+        "Pause nach der seitlichen Landung → direkt aus dem Kontakt nach hinten abdrücken.",
         "Knie knickt bei einer der Landungen nach innen → Knie über der Fußspitze, kürzer springen.",
-        "Wackeln oder Nachhüpfen nach der seitlichen Landung → kürzer springen, erst stabil werden, dann weiter.",
-        "Gewicht fällt beim Sprung nach hinten auf die Fersen → Oberkörper leicht nach vorn, Landung auf dem ganzen Fuß mit Gewicht über dem Mittelfuß."
+        "Gewicht fällt beim Sprung nach hinten auf die Fersen → Oberkörper leicht nach vorn, Landung mit Gewicht über dem Mittelfuß."
       ],
       "dose_unit": "Wiederholungen",
       "dose_sets": "2–3",
