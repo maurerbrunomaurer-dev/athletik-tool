@@ -163,3 +163,19 @@ ol,ul{margin:0;padding-left:22px}li{margin:3px 0}
 .soonpage ul{color:var(--mute)}
 /* Ladeanzeige der Seite */
 .loading{padding:40px max(4vw,16px);color:var(--mute)}
+/* Trainingsplanung: Bibliothek als Seitenleiste (nur auf großen Bildschirmen) */
+.libside,.wideonly{display:none}
+@media(min-width:1100px){
+  .plan-split.lib{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;align-items:start;padding-right:max(2vw,16px)}
+  .plan-split.lib .tv{max-width:none}
+  .plan-split.lib .libside{display:block;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;margin-top:20px;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel)}
+  .wideonly{display:inline-flex;align-items:center}
+}
+.libside-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.librow{display:flex;gap:8px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line);cursor:grab;border-radius:6px}
+.librow:hover{background:var(--bg)}
+.librow:active{cursor:grabbing}
+.librow .nm{font-weight:600;font-size:14px;cursor:pointer;color:var(--ink)}
+.librow .ct{font-size:12px}
+.psec.drop{outline:2px dashed var(--acc);outline-offset:2px}
+.pitem.dropbefore{box-shadow:0 -3px 0 var(--acc)}

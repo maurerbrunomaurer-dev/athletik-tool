@@ -8,6 +8,8 @@ import { deleteSession, saveSession, today, totalMin, uid, usePlan, type Item, t
 import { sessionPdf } from "@/lib/pdf";
 import { SortableList } from "@/components/Sortable";
 import { ExercisePicker } from "./ExercisePicker";
+import { DRAG_TYPE, LibrarySidebar } from "./LibrarySidebar";
+import type { Exercise } from "@/lib/types";
 
 // Zeitbalken: Abschnitte als farbige Streifen nach Minuten
 export function TimeBar({ s }: { s: Session }) {
@@ -37,6 +39,15 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
   const [pick, setPick] = useState<string | null>(null); // Abschnitt, für den gerade Übungen ausgewählt werden
   const [busy, setBusy] = useState(false);
   const isT = d.kind === "structure";
+  // Seitenleiste mit der Bibliothek (Mac): Ein/Aus wird im Browser gemerkt
+  const [showLib, setShowLib] = useState(() => typeof window === "undefined" || localStorage.getItem("planLib") !== "aus");
+  const [target, setTarget] = useState(""); // Abschnitt für "+" in der Seitenleiste
+  const [dropSec, setDropSec] = useState(""); // Abschnitt, über dem gerade gezogen wird
+  const [dropItem, setDropItem] = useState(""); // Übung, vor der eingefügt würde
+  const toggleLib = (on: boolean) => {
+    setShowLib(on);
+    localStorage.setItem("planLib", on ? "an" : "aus");
+  };
 
   // Warnung beim Schließen des Tabs mit ungespeicherten Änderungen
   useEffect(() => {
@@ -54,6 +65,36 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
   const setSec = (sid: string, patch: Partial<Section>) => change((x) => ({ ...x, sections: x.sections.map((s) => (s.id === sid ? { ...s, ...patch } : s)) }));
   const setItem = (sid: string, iid: string, patch: Partial<Item>) =>
     change((x) => ({ ...x, sections: x.sections.map((s) => (s.id === sid ? { ...s, items: s.items.map((i) => (i.id === iid ? { ...i, ...patch } : i)) } : s)) }));
+
+  // Übung aus der Bibliothek in einen Abschnitt einfügen (am Ende oder vor einer bestimmten Übung)
+  function addExercise(secId: string, e: Exercise, beforeId?: string) {
+    const f = e.fields;
+    const item: Item = { id: uid(), exId: e.id, sets: f.sets, amount: f.amount, unit: f.doseUnit, rest: f.rest, note: "" };
+    change((x) => ({
+      ...x,
+      sections: x.sections.map((sec) => {
+        if (sec.id !== secId) return sec;
+        const i = beforeId ? sec.items.findIndex((it) => it.id === beforeId) : -1;
+        const items = [...sec.items];
+        items.splice(i >= 0 ? i : items.length, 0, item);
+        return { ...sec, items };
+      }),
+    }));
+    setTarget(secId);
+    toast(`„${e.name}“ hinzugefügt.`);
+  }
+  // Drop aus der Seitenleiste
+  function onDrop(ev: React.DragEvent, secId: string, beforeId?: string) {
+    const exId = ev.dataTransfer.getData(DRAG_TYPE);
+    setDropSec("");
+    setDropItem("");
+    if (!exId) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    const e = exercises.find((o) => o.id === exId);
+    if (e) addExercise(secId, e, beforeId);
+  }
+  const acceptDrag = (ev: React.DragEvent) => ev.dataTransfer.types.includes(DRAG_TYPE);
 
   async function save() {
     if (!d.name.trim()) {
@@ -177,10 +218,12 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
   const picking = d.sections.find((s) => s.id === pick);
 
   return (
+    <div className={`plan-split ${showLib ? "lib" : ""}`}>
     <section className="tv pv">
       <div className="ptop">
         <button className="btn ghost" onClick={back}>← Alle {isT ? "Vorlagen" : "Einheiten"}</button>
         <div className="acts">
+          {!showLib && <button className="btn sm wideonly" onClick={() => toggleLib(true)}>Bibliothek einblenden</button>}
           {persisted && (
             <>
               <button className="btn sm" onClick={() => sessionPdf(d, categories, exercises).catch(() => toast("PDF konnte nicht erstellt werden."))}>PDF</button>
@@ -221,10 +264,16 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
         items={d.sections}
         className="psec"
         rowStyle={(x) => ({ borderLeftColor: secColor(categories, x.cat) })}
+        rowClass={(x) => (dropSec === x.id ? "drop" : "")}
         onReorder={(ids) => change((x) => ({ ...x, sections: ids.map((id) => x.sections.find((s) => s.id === id)!) }))}
       >
         {(x, t) => (
-          <>
+          <div
+            onDragOver={(ev) => { if (acceptDrag(ev)) { ev.preventDefault(); ev.dataTransfer.dropEffect = "copy"; if (dropSec !== x.id) setDropSec(x.id); } }}
+            onDragLeave={(ev) => { if (!ev.currentTarget.contains(ev.relatedTarget as Node)) { setDropSec(""); setDropItem(""); } }}
+            onDrop={(ev) => onDrop(ev, x.id)}
+            onFocus={() => setTarget(x.id)}
+          >
             <div className="shead">
               <input className="sname" value={x.name} aria-label="Name des Abschnitts" onChange={(e) => setSec(x.id, { name: e.target.value })} />
               <label className="mins">
@@ -245,12 +294,16 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
             <SortableList
               items={x.items}
               className="pitem"
+              rowClass={(it) => (dropItem === it.id ? "dropbefore" : "")}
               onReorder={(ids) => setSec(x.id, { items: ids.map((id) => x.items.find((i) => i.id === id)!) })}
             >
               {(it, ti) => {
                 const e = exercises.find((o) => o.id === it.exId);
                 return (
-                  <>
+                  <div
+                    onDragOver={(ev) => { if (acceptDrag(ev)) { ev.preventDefault(); if (dropItem !== it.id) setDropItem(it.id); } }}
+                    onDrop={(ev) => onDrop(ev, x.id, it.id)}
+                  >
                     <div className="pih">
                       <a className="pin" onClick={() => e && setSheet({ mode: "detail", id: e.id })}>{e ? e.name : "Gelöschte Übung"}{e?.archived ? " (archiviert)" : ""}</a>
                       <div className="va">
@@ -273,12 +326,13 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
                       <label><span>Pause</span><input value={it.rest} onChange={(ev) => setItem(x.id, it.id, { rest: ev.target.value })} /></label>
                       <label className="wide"><span>Notiz</span><input value={it.note} placeholder="z. B. Fokus Landung" onChange={(ev) => setItem(x.id, it.id, { note: ev.target.value })} /></label>
                     </div>
-                  </>
+                  </div>
                 );
               }}
             </SortableList>
             <button className="btn sm" onClick={() => setPick(x.id)}>+ Übung</button>
-          </>
+            {!x.items.length && <span className="ct wideonly" style={{ marginLeft: 10 }}>oder Übungen aus der Bibliothek hierher ziehen</span>}
+          </div>
         )}
       </SortableList>
 
@@ -294,13 +348,13 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
           startCat={picking.cat}
           inSection={picking.items.map((i) => i.exId)}
           onClose={() => setPick(null)}
-          onAdd={(e) => {
-            const f = e.fields;
-            setSec(picking.id, { items: [...picking.items, { id: uid(), exId: e.id, sets: f.sets, amount: f.amount, unit: f.doseUnit, rest: f.rest, note: "" }] });
-            toast(`„${e.name}“ hinzugefügt.`);
-          }}
+          onAdd={(e) => addExercise(picking.id, e)}
         />
       )}
     </section>
+    {showLib && (
+      <LibrarySidebar sections={d.sections} target={target} setTarget={setTarget} onAdd={(sid, e) => addExercise(sid, e)} onClose={() => toggleLib(false)} />
+    )}
+    </div>
   );
 }
