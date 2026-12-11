@@ -1,0 +1,472 @@
+{
+  "exercises": [
+    {
+      "name": "Calf Raise",
+      "synonyms": "Wadenheben, Zehenstand, Calf Raises beidbeinig",
+      "short": "Beidbeinig auf dem Boden auf die Zehenballen hochdrücken und kontrolliert wieder absenken – Grundübung für die Waden.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Technik",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Kräftigt die oberflächliche Wadenmuskulatur (Gastrocnemius) und die Achillessehne. Starke, belastbare Waden sind die Grundlage für schnelle Antritte, Sprünge und schützen vor Achillessehnen- und Wadenproblemen.",
+      "steps": [
+        "Hüftbreit stehen, leicht an einer Wand festhalten.",
+        "Knie bleibt gestreckt (aber nicht durchgedrückt).",
+        "So hoch wie möglich auf die Zehenballen drücken, oben kurz halten.",
+        "Langsam wieder absenken."
+      ],
+      "cues": [
+        "Drück dich durch den Großzeh nach oben",
+        "Werde so groß wie möglich"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Zu schnell und federnd → langsam und kontrolliert, unten kurz Pause."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "12–20",
+      "progressions": [
+        "Elevated Calf Raise"
+      ]
+    },
+    {
+      "name": "Elevated Calf Raise",
+      "synonyms": "Wadenheben auf der Stufe, Calf Raise auf Erhöhung, Calf Raise volle Range",
+      "short": "Beidbeiniges Wadenheben auf einer Stufe – mit voller Bewegung von der Dehnung unten bis ganz oben.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Kraftausdauer",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Stufe"
+        ]
+      },
+      "why": "Kräftigt die oberflächliche Wadenmuskulatur (Gastrocnemius) und die Achillessehne. Starke, belastbare Waden sind die Grundlage für schnelle Antritte, Sprünge und schützen vor Achillessehnen- und Wadenproblemen. Auf der Stufe kommt die Dehnung unten dazu.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten.",
+        "Knie bleibt gestreckt (aber nicht durchgedrückt).",
+        "Ganz nach unten in die Dehnung absenken, dann so hoch wie möglich auf die Zehenballen drücken und oben kurz halten.",
+        "Langsam absenken."
+      ],
+      "cues": [
+        "Ganz runter, ganz hoch",
+        "Drück dich durch den Großzeh nach oben"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Zu schnell und federnd → langsam und kontrolliert, unten kurz Pause.",
+        "Nur halbe Bewegung → ganz runter in die Dehnung und ganz hoch."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "10–20",
+      "progressions": [
+        "SL Elevated Calf Raise"
+      ]
+    },
+    {
+      "name": "SL Elevated Calf Raise",
+      "synonyms": "Single Leg Elevated Calf Raise, einbeiniges Wadenheben auf der Stufe",
+      "short": "Einbeiniges Wadenheben auf einer Stufe mit gestrecktem Knie und voller Bewegung.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Stufe"
+        ]
+      },
+      "why": "Kräftigt die oberflächliche Wadenmuskulatur (Gastrocnemius) und die Achillessehne. Starke, belastbare Waden sind die Grundlage für schnelle Antritte, Sprünge und schützen vor Achillessehnen- und Wadenproblemen. Einbeinig wird die Wade deutlich stärker belastet.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten. Auf einem Bein stehen.",
+        "Knie bleibt gestreckt (aber nicht durchgedrückt).",
+        "Ganz nach unten in die Dehnung absenken, dann so hoch wie möglich auf die Zehenballen drücken und oben kurz halten.",
+        "Langsam absenken. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Ganz runter, ganz hoch",
+        "Drück dich durch den Großzeh nach oben"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Zu schnell und federnd → langsam und kontrolliert, unten kurz Pause.",
+        "Nur halbe Bewegung → ganz runter in die Dehnung und ganz hoch."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–15 pro Bein",
+      "progressions": [
+        "KB/DB SL Elevated Calf Raise"
+      ],
+      "variants": [
+        "SL Bent Knee Calf Raise"
+      ]
+    },
+    {
+      "name": "KB/DB SL Elevated Calf Raise",
+      "synonyms": "Weighted Single Leg Calf Raise, einbeiniges Wadenheben mit Kurzhantel, Kettlebell Calf Raise",
+      "short": "Einbeiniges Wadenheben auf der Stufe mit Kurzhantel oder Kettlebell in der Hand.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Hypertrophie"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Stufe",
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Kräftigt die oberflächliche Wadenmuskulatur (Gastrocnemius) und die Achillessehne. Starke, belastbare Waden sind die Grundlage für schnelle Antritte, Sprünge und schützen vor Achillessehnen- und Wadenproblemen. Mit Zusatzgewicht wird es zur echten Kraftübung.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten. Auf einem Bein stehen, Gewicht in der Hand der gleichen Seite, mit der anderen Hand festhalten.",
+        "Knie bleibt gestreckt (aber nicht durchgedrückt).",
+        "Ganz nach unten in die Dehnung absenken, dann so hoch wie möglich auf die Zehenballen drücken und oben kurz halten.",
+        "Langsam absenken. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Ganz runter, ganz hoch",
+        "Oben kurz halten"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Zu schnell und federnd → langsam und kontrolliert, unten kurz Pause.",
+        "Nur halbe Bewegung → ganz runter in die Dehnung und ganz hoch."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": [
+        "Supramaximal Eccentric SL Calf Raise"
+      ]
+    },
+    {
+      "name": "Supramaximal Eccentric SL Calf Raise",
+      "synonyms": "Supramaximal exzentrisches Wadenheben, 2 hoch 1 runter, Eccentric Calf Raise, Heavy Eccentric Calf Raise",
+      "short": "Mit schwerem Gewicht beidbeinig hochdrücken und einbeinig ganz langsam absenken – mehr Last, als ein Bein allein heben könnte.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch"
+        ],
+        "Ziel": [
+          "Maximalkraft",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "4",
+        "Equipment": [
+          "Safety Squat Bar",
+          "Wadenmaschine",
+          "Langhantel",
+          "Stufe"
+        ]
+      },
+      "why": "Beim Absenken ist der Muskel deutlich stärker als beim Hochdrücken. Mit beidbeinigem Hochdrücken und einbeinigem Absenken lässt sich die Wade und Achillessehne mit sehr hoher Last trainieren – sehr wirksam für Sehnenbelastbarkeit und Kraft.",
+      "steps": [
+        "Last aufnehmen: Safety Squat Bar oder Langhantel auf dem Rücken (im Rack) oder an der Wadenmaschine.",
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante..",
+        "Beidbeinig ganz nach oben drücken.",
+        "Oben ein Bein lösen und auf dem anderen Bein ganz langsam (3–5 Sekunden) bis in die Dehnung absenken.",
+        "Unten wieder beidbeinig hochdrücken. Nach den Wiederholungen das Absenkbein wechseln."
+      ],
+      "cues": [
+        "Zwei hoch, eins runter",
+        "Absenken wie in Zeitlupe"
+      ],
+      "errors": [
+        "Zu schnell abgesenkt → 3–5 Sekunden zählen.",
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Rücken rundet sich unter der Last → aufrecht, Rumpf fest, Gewicht reduzieren."
+      ],
+      "safety": "Sehr hohe Last: nur mit sicherer Technik, im Rack mit Sicherheitsablagen. Muskelkater in den ersten Einheiten ist normal – vorsichtig steigern.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "4–6 pro Bein"
+    },
+    {
+      "name": "SL Elevated Calf Raise Iso – Straight Leg",
+      "synonyms": "Isometrisches Wadenheben gestrecktes Knie, Calf Raise Iso, Isometric Calf Hold",
+      "short": "Einbeinig auf der Stufe mit gestrecktem Knie eine Position halten – z. B. in der Mitte oder unten in der Dehnung, optional mit Gewicht.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "isometrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Stufe",
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Statisches Halten belastet Wade und Achillessehne gleichmäßig und gut dosierbar – sehr gut für die Sehnenbelastbarkeit und auch bei gereizter Achillessehne gut verträglich.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten. Auf einem Bein stehen.",
+        "Knie bleibt gestreckt (aber nicht durchgedrückt).",
+        "In die gewünschte Position gehen (z. B. Mitte oder knapp über der tiefsten Stellung) und dort halten.",
+        "Optional ein Gewicht in der Hand. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Halte still wie eine Statue",
+        "Druck über den Großzehenballen"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Position sinkt langsam ab → kürzer halten oder ohne Gewicht."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "3–5",
+      "dose_amount": "20–45 s pro Bein",
+      "variants": [
+        "SL Elevated Calf Raise Iso – Bent Knee"
+      ]
+    },
+    {
+      "name": "Seated Calf Raise",
+      "synonyms": "Wadenheben sitzend, Soleus Raise sitzend, Seated Calf Raise Maschine",
+      "short": "Wadenheben im Sitzen an der Maschine oder mit einer Kurzhantel auf den Knien – Fokus auf den tiefen Wadenmuskel (Soleus).",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Wadenmaschine",
+          "Kurzhantel"
+        ]
+      },
+      "why": "Mit gebeugtem Knie arbeitet vor allem der tiefe Wadenmuskel (Soleus). Er trägt beim Sprinten ein Vielfaches des Körpergewichts und wird oft vergessen – wichtig für Sprintleistung und gegen Achillessehnenprobleme.",
+      "steps": [
+        "Auf eine Bank oder an die Wadenmaschine setzen, Vorfüße auf einer Erhöhung, Knie im 90°-Winkel.",
+        "Gewicht auf den Knien (Maschinenpolster oder Kurzhantel).",
+        "Ganz nach unten in die Dehnung absenken, dann so hoch wie möglich auf die Zehenballen drücken und oben kurz halten.",
+        "Langsam absenken."
+      ],
+      "cues": [
+        "Ganz runter, ganz hoch",
+        "Drück die Knie nach oben weg"
+      ],
+      "errors": [
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Zu schnell und federnd → langsam und kontrolliert, unten kurz Pause.",
+        "Nur halbe Bewegung → ganz runter in die Dehnung und ganz hoch."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–15",
+      "progressions": [
+        "SL Bent Knee Calf Raise"
+      ]
+    },
+    {
+      "name": "SL Bent Knee Calf Raise",
+      "synonyms": "Single Leg Bent Knee Calf Raise, Soleus Raise einbeinig, Wadenheben mit gebeugtem Knie",
+      "short": "Einbeiniges Wadenheben auf der Stufe mit deutlich gebeugtem Knie – für den tiefen Wadenmuskel (Soleus), optional mit Gewicht.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Hypertrophie",
+          "Verletzungsprävention"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "Stufe",
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit gebeugtem Knie arbeitet vor allem der tiefe Wadenmuskel (Soleus). Er trägt beim Sprinten ein Vielfaches des Körpergewichts und wird oft vergessen – wichtig für Sprintleistung und gegen Achillessehnenprobleme.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten. Auf einem Bein stehen, optional Gewicht in der Hand.",
+        "Knie bleibt die ganze Zeit deutlich gebeugt (ca. 30–45°) – so arbeitet vor allem der tiefe Wadenmuskel (Soleus).",
+        "Ganz nach unten in die Dehnung absenken, dann so hoch wie möglich auf die Zehenballen drücken und oben kurz halten.",
+        "Langsam absenken, das Knie bleibt gebeugt. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Knie bleibt gebeugt",
+        "Ganz runter, ganz hoch"
+      ],
+      "errors": [
+        "Knie streckt sich beim Hochdrücken → Kniewinkel die ganze Zeit gleich halten.",
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben.",
+        "Nur halbe Bewegung → ganz runter in die Dehnung und ganz hoch."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "3–4",
+      "dose_amount": "8–15 pro Bein"
+    },
+    {
+      "name": "SL Elevated Calf Raise Iso – Bent Knee",
+      "synonyms": "Isometrisches Wadenheben gebeugtes Knie, Soleus Iso, Bent Knee Calf Hold",
+      "short": "Einbeinig auf der Stufe mit gebeugtem Knie eine Position halten – isometrisch für den Soleus, optional mit Gewicht.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": [
+          "isometrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Stabilität"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "Stufe",
+          "Kurzhantel",
+          "Kettlebell"
+        ]
+      },
+      "why": "Mit gebeugtem Knie arbeitet vor allem der tiefe Wadenmuskel (Soleus). Er trägt beim Sprinten ein Vielfaches des Körpergewichts und wird oft vergessen – wichtig für Sprintleistung und gegen Achillessehnenprobleme. Statisches Halten ist gut dosierbar und schont die Achillessehne.",
+      "steps": [
+        "Mit dem Vorfuß auf eine Stufe (oder Hantelscheibe) stellen, die Fersen ragen über die Kante. Zum Gleichgewicht leicht an einer Wand oder Stange festhalten. Auf einem Bein stehen.",
+        "Knie bleibt die ganze Zeit deutlich gebeugt (ca. 30–45°) – so arbeitet vor allem der tiefe Wadenmuskel (Soleus).",
+        "In die gewünschte Position gehen und dort halten, der Kniewinkel bleibt gleich.",
+        "Optional ein Gewicht in der Hand. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Knie bleibt gebeugt",
+        "Halte still wie eine Statue"
+      ],
+      "errors": [
+        "Knie streckt sich → Kniewinkel halten.",
+        "Fuß knickt nach außen (Gewicht auf dem kleinen Zeh) → Druck über den Großzehenballen, Ferse gerade nach oben."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "3–5",
+      "dose_amount": "20–45 s pro Bein"
+    },
+    {
+      "name": "Tibialis Raise",
+      "synonyms": "Tib Raise, Fußheben an der Wand, Schienbeinmuskel-Training, Tibialis Raises",
+      "short": "Mit dem Rücken an der Wand die Fußspitzen hochziehen und wieder absenken – kräftigt den Schienbeinmuskel als Gegenspieler der Wade.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": [
+          "exzentrisch",
+          "konzentrisch"
+        ],
+        "Ziel": [
+          "Verletzungsprävention",
+          "Kraftausdauer"
+        ],
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Der Schienbeinmuskel bremst den Fuß bei jeder Landung ab und ist der Gegenspieler der Wade. Ein kräftiger Tibialis beugt Schienbeinschmerzen vor und stabilisiert das Sprunggelenk.",
+      "steps": [
+        "Mit dem Rücken an eine Wand lehnen, Füße etwa 30–50 cm vor der Wand, Beine gestreckt.",
+        "Die Fußspitzen so weit wie möglich Richtung Schienbein hochziehen, die Fersen bleiben am Boden.",
+        "Kurz halten, langsam absenken.",
+        "Schwerer machen: Füße weiter von der Wand weg."
+      ],
+      "cues": [
+        "Zieh die Zehen zur Nase",
+        "Fersen bleiben am Boden"
+      ],
+      "errors": [
+        "Nur kleine Bewegung → so weit wie möglich hochziehen.",
+        "Gesäß kommt von der Wand weg → Rücken und Gesäß bleiben an der Wand."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "15–25"
+    }
+  ]
+}
