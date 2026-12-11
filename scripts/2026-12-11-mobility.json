@@ -1,0 +1,409 @@
+{
+  "exercises": [
+    {
+      "name": "Ankle CARs",
+      "synonyms": "Ankle Controlled Articular Rotations, Sprunggelenkskreisen, Sprunggelenk CARs",
+      "short": "Im Sitzen das Sprunggelenk langsam und so groß wie möglich kreisen, das Bein ist dabei fest fixiert – in beide Richtungen.",
+      "category": "Mobility",
+      "subcategory": "aktiv/End-Range",
+      "tags": {
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Das Sprunggelenk wird aktiv durch seinen ganzen Bewegungsumfang geführt. Das hält es beweglich, verbessert die Kontrolle in den Endpositionen und bereitet auf Sprünge und Richtungswechsel vor.",
+      "steps": [
+        "Auf den Boden setzen, das rechte Bein angewinkelt aufstellen.",
+        "Den rechten Arm von außen unter der rechten Kniekehle durchführen, die linke Hand ans rechte Schienbein legen und mit der rechten Hand den linken Unterarm greifen – so ist das Bein stabil fixiert.",
+        "Den rechten Fuß langsam in einem möglichst großen Kreis bewegen: Zehen hochziehen, nach außen, nach unten strecken, nach innen.",
+        "Nur das Sprunggelenk bewegt sich, das Schienbein bleibt ruhig. Langsam und kontrolliert – nur so weit, wie es ohne Ausweichbewegung geht.",
+        "Dann in die andere Richtung, danach Seitenwechsel."
+      ],
+      "cues": [
+        "Mal den größten Kreis, den dein Fuß schafft",
+        "Das Schienbein bleibt still"
+      ],
+      "errors": [
+        "Das ganze Bein bewegt sich mit → Bein fester fixieren, nur der Fuß kreist.",
+        "Zu schnell → langsam, ca. 5–10 Sekunden pro Kreis."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "3–5 Kreise pro Richtung und Seite",
+      "variants": [
+        "Knee over Toe"
+      ]
+    },
+    {
+      "name": "Knee over Toe",
+      "synonyms": "OSG-Mobi, Sprunggelenksmobilisation, Knee to Wall, Ankle Mobilisation Halbkniestand",
+      "short": "Im Halbkniestand das vordere Knie über den 2. und 3. Zeh nach vorn schieben, die Ferse bleibt am Boden – kurz halten, zurück.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Sprunggelenk"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbessert die Beweglichkeit im oberen Sprunggelenk (das Knie kann weiter nach vorn). Das braucht man für tiefe Kniebeugen, Landungen und einen guten Schienbeinwinkel beim Antritt.",
+      "steps": [
+        "In den Halbkniestand gehen, das vordere Bein steht flach am Boden.",
+        "Das vordere Knie langsam nach vorn schieben, Richtung 2. und 3. Zeh.",
+        "Die Ferse bleibt die ganze Zeit am Boden.",
+        "Vorne kurz halten (ca. 2 Sekunden), dann wieder zurück. Danach Seitenwechsel."
+      ],
+      "cues": [
+        "Schieb das Knie über den zweiten Zeh",
+        "Ferse klebt am Boden"
+      ],
+      "errors": [
+        "Ferse hebt ab → nur so weit nach vorn, wie die Ferse unten bleibt.",
+        "Knie fällt nach innen → Knie zeigt über den 2.–3. Zeh.",
+        "Fuß knickt nach innen ein → Fußgewölbe aktiv halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "8–10 pro Seite",
+      "variants": [
+        "Duck Walk"
+      ]
+    },
+    {
+      "name": "Hip CARs Quadruped",
+      "synonyms": "Hip CARs Vierfüßlerstand, Hüft-CARs, Hip Controlled Articular Rotations, Hüftkreisen im Vierfüßler",
+      "short": "Im Vierfüßlerstand ein Bein langsam in einem möglichst großen Kreis aus der Hüfte führen – in beide Richtungen.",
+      "category": "Mobility",
+      "subcategory": "aktiv/End-Range",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die Hüfte wird aktiv durch ihren ganzen Bewegungsumfang geführt, während Rumpf und Becken stabil bleiben. Das verbessert Beweglichkeit und Kontrolle der Hüfte – wichtig für Sprints, Schüsse und Richtungswechsel.",
+      "steps": [
+        "Vierfüßlerstand: Hände unter den Schultern, Knie unter der Hüfte, Rücken gerade.",
+        "Ein Knie nach vorn Richtung Brust ziehen, dann seitlich nach außen öffnen (wie ein Hund am Baum), weiter nach hinten strecken.",
+        "Mit einem großen Kreis wieder zurück in den Vierfüßlerstand kommen.",
+        "Becken und Rumpf bleiben dabei ruhig. Langsam und kontrolliert – nur so weit, wie es ohne Ausweichbewegung geht.",
+        "Dann in die andere Richtung, danach Seitenwechsel."
+      ],
+      "cues": [
+        "Mal mit dem Knie den größten Kreis",
+        "Der Rücken bleibt ein Tisch"
+      ],
+      "errors": [
+        "Becken kippt oder der Rücken dreht mit → kleinerer Kreis, Bauch fest.",
+        "Zu schnell und mit Schwung → langsam und kontrolliert."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "3–5 Kreise pro Richtung und Seite",
+      "variants": [
+        "90-90 Rotation"
+      ]
+    },
+    {
+      "name": "90-90 Rotation",
+      "synonyms": "90/90 Hip Switch, 90-90 Wechsel, 90-90 Sitz Rotation, Windshield Wipers",
+      "short": "Im 90-90-Sitz (beide Knie 90° gebeugt) die Beine von einer Seite zur anderen drehen, Oberkörper möglichst aufrecht.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Bewegt die Hüfte abwechselnd in Innen- und Außenrotation. Das verbessert die Hüftbeweglichkeit für Richtungswechsel, Schüsse und Grätschen.",
+      "steps": [
+        "Auf den Boden setzen, ein Bein vorn und eins seitlich, beide Knie etwa 90° gebeugt (90-90-Sitz).",
+        "Oberkörper möglichst aufrecht, optional mit den Händen hinter dem Körper abstützen.",
+        "Beide Knie gleichzeitig zur anderen Seite drehen, bis man im 90-90-Sitz auf der anderen Seite ist.",
+        "Langsam hin und her wechseln."
+      ],
+      "cues": [
+        "Brust stolz, Knie drehen wie ein Scheibenwischer",
+        "Bleib groß im Oberkörper"
+      ],
+      "errors": [
+        "Oberkörper fällt nach hinten → mit den Händen abstützen, langsamer.",
+        "Füße heben vom Boden ab → nur so weit drehen, wie es kontrolliert geht."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "6–10 Wechsel"
+    },
+    {
+      "name": "Adductor Rock Backs",
+      "synonyms": "Adduktoren Rock Back, Adductor Rockback, Adduktoren-Mobilisation Vierfüßler",
+      "short": "Im Vierfüßlerstand mit einem Bein seitlich ausgestreckt den Po nach hinten schieben, bis die Innenseite des gestreckten Beins zieht – und wieder vor.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Leiste",
+          "Hüfte"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Mobilisiert die Adduktoren (Oberschenkelinnenseite) und die Leiste – im Fußball eine häufig überlastete Region. Gut im Aufwärmen und zur Vorbeugung von Leistenproblemen.",
+      "steps": [
+        "In den Vierfüßlerstand gehen und ein Bein gestreckt zur Seite ausstrecken, die Zehenspitzen zeigen nach vorn, der Fuß steht flach.",
+        "Den Po langsam nach hinten Richtung Ferse schieben, bis ein Zug in der Oberschenkelinnenseite des gestreckten Beins kommt.",
+        "Kurz halten, dann wieder nach vorn schieben, bis die Schultern über den Händen sind.",
+        "Danach Seitenwechsel."
+      ],
+      "cues": [
+        "Po nach hinten, Rücken lang",
+        "Zehen des langen Beins zeigen nach vorn"
+      ],
+      "errors": [
+        "Rücken rundet sich → Rücken lang, nur so weit nach hinten wie es gerade geht.",
+        "Fuß dreht nach oben → Zehen zeigen nach vorn, Fuß flach."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "8–10 pro Seite",
+      "progressions": [
+        "Adductor Frog"
+      ]
+    },
+    {
+      "name": "Adductor Frog",
+      "synonyms": "Frog Stretch, Frog Rock Backs, Frosch-Dehnung, Adduktoren Frog",
+      "short": "In der Froschposition (Knie weit auseinander) den Po nach hinten schieben – beide Adduktoren gleichzeitig mobilisieren, kurz halten, wieder vor.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Leiste",
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Mobilisiert beide Adduktoren und die Leiste gleichzeitig – intensiver als die einseitigen Rock Backs.",
+      "steps": [
+        "Auf die Unterarme oder Hände und Knie gehen, die Knie so weit auseinander wie möglich, Unterschenkel parallel, Füße zeigen nach außen.",
+        "Den Po langsam nach hinten schieben, bis ein Zug in beiden Oberschenkelinnenseiten kommt.",
+        "Kurz halten (2–3 Sekunden), dann wieder nach vorn schieben."
+      ],
+      "cues": [
+        "Po nach hinten, Rücken lang",
+        "Knie bleiben weit auseinander"
+      ],
+      "errors": [
+        "Hohlkreuz oder Rundrücken → Rücken neutral, Bauch leicht fest.",
+        "Zu tief, stechender Schmerz in der Leiste → Knie etwas näher, weniger weit nach hinten."
+      ],
+      "safety": "Auf weicher Unterlage (Matte) für die Knie.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "8–10"
+    },
+    {
+      "name": "Cat Cow",
+      "synonyms": "Katze-Kuh, Katzenbuckel und Hohlkreuz, Cat Camel",
+      "short": "Im Vierfüßlerstand Wirbel für Wirbel einatmend ins Hohlkreuz und ausatmend in den Katzenbuckel – die ganze Wirbelsäule bewegen.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Wirbelsäule"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Bewegt die ganze Wirbelsäule Segment für Segment und verbindet die Bewegung mit der Atmung. Lockert den Rücken und ist ein guter Start in jede Mobility-Einheit.",
+      "steps": [
+        "Vierfüßlerstand: Hände unter den Schultern, Knie unter der Hüfte.",
+        "Einatmen und Wirbel für Wirbel ins Hohlkreuz gehen: Becken kippt, Brust schiebt nach vorn, Blick leicht nach oben.",
+        "Ausatmen – so viel Luft wie möglich – und langsam in den Katzenbuckel: Becken einrollen, Rücken rund, Kinn zur Brust.",
+        "Langsam im Atemrhythmus wiederholen."
+      ],
+      "cues": [
+        "Rolle Wirbel für Wirbel wie eine Welle",
+        "Ausatmen, bis keine Luft mehr da ist"
+      ],
+      "errors": [
+        "Bewegung nur im unteren Rücken → bewusst auch die Brustwirbelsäule bewegen.",
+        "Zu schnell → langsam, im Rhythmus der Atmung."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "6–8 Atemzyklen",
+      "variants": [
+        "T-Spine Rotation Quadruped"
+      ]
+    },
+    {
+      "name": "Shoulder Dislocates",
+      "synonyms": "Shoulder Dislocation, Schulter-Durchschwünge, Stab-Durchschwünge, Band Pass Through",
+      "short": "Einen Stab oder ein Band mit breitem Griff mit gestreckten Armen über den Kopf nach hinten und wieder nach vorn führen.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Band",
+          "Stab"
+        ]
+      },
+      "why": "Bewegt die Schultern durch den ganzen Bewegungsumfang und öffnet die Brust. Gut im Aufwärmen vor Überkopf- und Drückübungen.",
+      "steps": [
+        "Aufrecht stehen, Stab oder Band mit sehr breitem Griff vor dem Körper halten, Arme gestreckt.",
+        "Die gestreckten Arme langsam über den Kopf nach hinten führen, bis Stab bzw. Band hinter dem Körper ist.",
+        "Auf demselben Weg wieder nach vorn.",
+        "Leichter: breiter greifen. Schwerer: enger greifen."
+      ],
+      "cues": [
+        "Arme bleiben lang wie Flügel",
+        "Rippen runter, kein Hohlkreuz"
+      ],
+      "errors": [
+        "Ellbogen beugen sich → breiter greifen.",
+        "Hohlkreuz, um nach hinten zu kommen → Bauch fest, Griff breiter."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "8–12",
+      "variants": [
+        "Scapular CARs Kneeling"
+      ]
+    },
+    {
+      "name": "T-Spine Rotation Quadruped",
+      "synonyms": "Thread the Needle, Brustwirbelsäulen-Rotation Vierfüßler, T-Spine Rotation Vierfüßlerstand",
+      "short": "Im Vierfüßlerstand einen Arm unter dem anderen durchschieben und dann weit nach oben aufdrehen – der Hand hinterherschauen.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Wirbelsäule",
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbessert die Drehfähigkeit der Brustwirbelsäule. Wer oben im Rücken gut drehen kann, entlastet den unteren Rücken und hat mehr Bewegungsfreiheit bei Schüssen und Drehungen.",
+      "steps": [
+        "Vierfüßlerstand: Hände unter den Schultern, Knie unter der Hüfte.",
+        "Einen Arm unter dem anderen Arm hindurchschieben, die Schulter sinkt Richtung Boden.",
+        "Dann den Arm weit nach oben aufdrehen, bis er zur Decke zeigt, und der Hand mit dem Blick folgen.",
+        "Die Hüfte bleibt über den Knien. Langsam wiederholen, dann Seitenwechsel."
+      ],
+      "cues": [
+        "Schau deiner Hand hinterher",
+        "Die Hüfte bleibt ruhig"
+      ],
+      "errors": [
+        "Die Hüfte dreht mit oder verschiebt sich → Hüfte bleibt über den Knien, Bewegung kommt aus dem oberen Rücken.",
+        "Nur der Arm bewegt sich → bewusst den Brustkorb mitdrehen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "6–8 pro Seite",
+      "variants": [
+        "T-Spine Rotation Side Lying"
+      ]
+    },
+    {
+      "name": "T-Spine Rotation Side Lying",
+      "synonyms": "Book Opener, Open Book, Buch öffnen, Brustwirbelsäulen-Rotation Seitlage",
+      "short": "In Seitenlage die Arme wie ein Buch öffnen und dem oberen Arm mit dem Blick folgen – Rotation der Brustwirbelsäule.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Wirbelsäule",
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbessert die Drehfähigkeit der Brustwirbelsäule in einer sehr stabilen Position – die Hüfte kann nicht ausweichen. Gut für Einsteiger und als Ausgleich nach dem Training.",
+      "steps": [
+        "Auf die Seite legen, das obere Bein (oder beide Beine) angewinkelt, das obere Knie liegt am Boden.",
+        "Beide Arme liegen gestreckt aufeinander vor der Brust.",
+        "Den oberen Arm wie ein Buch nach hinten aufklappen und der Hand mit dem Blick folgen, bis der Arm auf der anderen Seite Richtung Boden zeigt.",
+        "Langsam zurück. Nach den Wiederholungen Seitenwechsel.",
+        "Variante: Statt nur aufzuklappen, den Arm in einem großen Halbkreis über den Kopf führen, bis er auf der anderen Seite ist (180°), und den gleichen Weg zurück."
+      ],
+      "cues": [
+        "Öffne dich wie ein Buch",
+        "Das obere Knie bleibt am Boden"
+      ],
+      "errors": [
+        "Das obere Knie hebt ab → Knie bewusst am Boden halten, ggf. mit der unteren Hand fixieren.",
+        "Nur der Arm bewegt sich → den Brustkorb mitdrehen, Blick folgt der Hand."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "6–8 pro Seite"
+    },
+    {
+      "name": "Scapular CARs Kneeling",
+      "synonyms": "Scap CARs, Schulterblatt-CARs, Scapula Controlled Articular Rotations, Tall Kneeling Scap CARs",
+      "short": "Im aufrechten Kniestand mit gestreckten Armen die Schulterblätter langsam in einem möglichst großen Kreis bewegen.",
+      "category": "Mobility",
+      "subcategory": "aktiv/End-Range",
+      "tags": {
+        "Region/Gelenk": [
+          "Schulter"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die Schulterblätter werden aktiv durch ihren ganzen Bewegungsumfang geführt (hoch, zurück, runter, vor). Das verbessert Kontrolle und Beweglichkeit der Schulter – die Basis für gesunde Schultern bei Drück- und Zugübungen.",
+      "steps": [
+        "Aufrecht knien (Tall Kneeling), Gesäß angespannt, Oberkörper gerade.",
+        "Arme gestreckt nach vorn oder seitlich halten.",
+        "Die Schulterblätter langsam in einem großen Kreis bewegen: hochziehen, zusammenziehen, runterziehen, nach vorn auseinanderschieben.",
+        "Die Arme bleiben gestreckt, der Oberkörper bewegt sich nicht mit. Langsam und kontrolliert – nur so weit, wie es ohne Ausweichbewegung geht.",
+        "Dann in die andere Richtung."
+      ],
+      "cues": [
+        "Mal mit den Schulterblättern einen großen Kreis",
+        "Arme lang, Oberkörper still"
+      ],
+      "errors": [
+        "Die Ellbogen beugen sich → Arme gestreckt lassen.",
+        "Der Oberkörper schaukelt mit → Gesäß und Bauch fest, nur die Schulterblätter bewegen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "3–5 Kreise pro Richtung"
+    }
+  ]
+}
