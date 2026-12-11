@@ -49,7 +49,7 @@ export function ExerciseDetail({ e }: { e: Exercise }) {
     if (e.usedInPlans > 0) {
       const r = await ask<string | null>(
         "Übung wird noch verwendet",
-        <p>„{e.name}“ steckt in {e.usedInPlans} Einträgen deiner Trainingspläne. Löschen würde diese Pläne unvollständig machen. Archiviere sie stattdessen: Sie verschwindet aus der Bibliothek, die Pläne bleiben vollständig.</p>,
+        <p>„{e.name}“ steckt in {e.usedInPlans === 1 ? "einem Eintrag" : `${e.usedInPlans} Einträgen`} deiner Trainingspläne. Löschen würde diese Pläne unvollständig machen. Archiviere sie stattdessen: Sie verschwindet aus der Bibliothek, die Pläne bleiben vollständig.</p>,
         [
           { label: "Abbrechen", value: null },
           ...(e.archived ? [] : [{ label: "Archivieren", value: "arch", cls: "pri" }]),

@@ -297,7 +297,7 @@ export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
               <div className="hd">Einheit einplanen</div>
               <div className="chips" style={{ marginBottom: 8 }}>
                 {WD.map((label, d) => (
-                  <button key={d} className={`chip ${days.includes(d) ? "on" : ""}`} onClick={() => setPickDays((x) => ({ ...x, [b.id]: days.includes(d) ? days.filter((q) => q !== d) : [...days, d] }))}>{label}</button>
+                  <button key={d} className={`chip ${days.includes(d) ? "on" : ""}`} onClick={() => setPickDays((x) => { const cur = x[b.id] || []; return { ...x, [b.id]: cur.includes(d) ? cur.filter((q) => q !== d) : [...cur, d] }; })}>{label}</button>
                 ))}
               </div>
               <div className="nv">
