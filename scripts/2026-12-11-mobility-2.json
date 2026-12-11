@@ -1,0 +1,122 @@
+{
+  "exercises": [
+    {
+      "name": "World's Greatest Stretch",
+      "synonyms": "Worlds Greatest Stretch, WGS, Spiderman mit Rotation, Lunge mit Rotation",
+      "short": "Großer Ausfallschritt, gleichseitigen Ellbogen Richtung Boden, dann den Arm weit nach oben aufdrehen – Hüfte, Leiste und Brustwirbelsäule in einer Bewegung.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte",
+          "Leiste",
+          "Wirbelsäule",
+          "Ganzkörper"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Mobilisiert in einer einzigen Bewegung Hüftbeuger, Leiste, hintere Oberschenkel und die Drehfähigkeit der Brustwirbelsäule. Ideal im Aufwärmen, wenn wenig Zeit ist.",
+      "steps": [
+        "Aus dem Stand einen großen Schritt nach vorn in den tiefen Ausfallschritt machen, das hintere Bein bleibt gestreckt.",
+        "Die Hand auf der Seite des hinteren Beins neben den vorderen Fuß auf den Boden setzen.",
+        "Den anderen Ellbogen (Seite des vorderen Beins) innen am vorderen Fuß Richtung Boden senken.",
+        "Den gleichen Arm weit nach oben zur Decke aufdrehen und der Hand mit dem Blick folgen.",
+        "Zurück, aufstehen oder direkt zur anderen Seite wechseln."
+      ],
+      "cues": [
+        "Ellbogen zum Knöchel, dann Arm zur Decke",
+        "Hinteres Bein bleibt lang"
+      ],
+      "errors": [
+        "Hinteres Knie sackt ab → hinteres Bein aktiv gestreckt halten, Gesäß fest.",
+        "Beim Aufdrehen kippt die Hüfte → Hüfte bleibt tief und ruhig, Drehung aus dem oberen Rücken."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "3–5 pro Seite",
+      "variants": [
+        "T-Spine Rotation Quadruped",
+        "Adductor Rock Backs"
+      ]
+    },
+    {
+      "name": "90-90 Leg Lifts",
+      "synonyms": "90/90 Leg Lifts, 90-90 Fuß heben, 90-90 Innenrotation aktiv, 90-90 Hip Lift Back Leg",
+      "short": "Im 90-90-Sitz nur den hinteren Fuß vom Boden abheben, das Knie bleibt unten – aktive Innenrotation der Hüfte, oben kurz halten.",
+      "category": "Mobility",
+      "subcategory": "aktiv/End-Range",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert die Innenrotation der Hüfte aktiv – also nicht nur dehnen, sondern die Beweglichkeit mit Kraft kontrollieren. Das schützt Hüfte und Leiste bei Drehungen und Richtungswechseln.",
+      "steps": [
+        "In den 90-90-Sitz gehen: vorderes Bein vor dem Körper, hinteres Bein seitlich hinter dem Körper, beide Knie etwa 90° gebeugt. Oberkörper aufrecht, optional mit den Händen abstützen.",
+        "Das Knie des hinteren Beins bleibt am Boden.",
+        "Nur den hinteren Fuß nach oben vom Boden abheben (aktive Innenrotation).",
+        "Oben kurz halten – die Dauer ist flexibel (z. B. 2–5 Sekunden), dann langsam absetzen.",
+        "Nach den Wiederholungen die Seite wechseln."
+      ],
+      "cues": [
+        "Knie bleibt am Boden, Fuß zur Decke",
+        "Bleib groß im Oberkörper"
+      ],
+      "errors": [
+        "Knie hebt mit ab → nur der Fuß bewegt sich, kleinerer Bewegungsweg.",
+        "Oberkörper kippt nach hinten oder zur Seite → aufrecht bleiben, ggf. abstützen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–3",
+      "dose_amount": "5–8 pro Seite, oben 2–5 s halten",
+      "regressions": [
+        "90-90 Rotation"
+      ],
+      "progressions": [
+        "90-90 Heel Touches"
+      ]
+    },
+    {
+      "name": "90-90 Heel Touches",
+      "synonyms": "90/90 Heel Touches, 90-90 Ferse antippen, 90-90 Knee and Foot Lift",
+      "short": "Im 90-90-Sitz hinteren Fuß und dann das hintere Knie anheben, mit dem hinteren Fuß die vordere Ferse antippen – dann erst Knie, dann Fuß wieder absetzen.",
+      "category": "Mobility",
+      "subcategory": "aktiv/End-Range",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte"
+        ],
+        "Level": "3",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Die Steigerung der 90-90 Leg Lifts: Die Hüfte muss das ganze Bein aktiv durch einen großen Bewegungsweg führen. Das trainiert Kraft und Kontrolle in der Innenrotation sehr gezielt.",
+      "steps": [
+        "In den 90-90-Sitz gehen: vorderes Bein vor dem Körper, hinteres Bein seitlich hinter dem Körper, beide Knie etwa 90° gebeugt. Oberkörper aufrecht, optional mit den Händen abstützen.",
+        "Zuerst den hinteren Fuß vom Boden abheben.",
+        "Dann auch das hintere Knie in die Luft heben.",
+        "Mit dem hinteren Fuß einmal die Ferse des vorderen Fußes antippen.",
+        "Zuerst das Knie wieder absetzen, dann den Fuß. Nach den Wiederholungen die Seite wechseln."
+      ],
+      "cues": [
+        "Fuß hoch, Knie hoch, Ferse antippen",
+        "Langsam und kontrolliert zurück"
+      ],
+      "errors": [
+        "Oberkörper lehnt sich weit zur Seite, um Schwung zu holen → aufrecht bleiben, langsamer.",
+        "Reihenfolge durcheinander → erst Fuß, dann Knie hoch; zurück erst Knie, dann Fuß."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–3",
+      "dose_amount": "4–6 pro Seite"
+    }
+  ]
+}
