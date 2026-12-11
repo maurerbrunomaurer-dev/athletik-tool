@@ -1,0 +1,88 @@
+{
+  "exercises": [
+    {
+      "name": "Clock Drill Shuffle",
+      "synonyms": "Uhren-Drill Shuffle, Lateral Shuffle Step hin und zurück, Shuffle Step Clock, Clock Drill",
+      "short": "Auf einem Punkt stehen und blitzschnell einen Shuffle-Schritt zu „3 Uhr“ (rechts) oder „9 Uhr“ (links) machen und sofort zurück in die Mitte.",
+      "category": "COD & Agility",
+      "subcategory": "Shuffle/Crossover",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Format": "Drill",
+        "Level": "1",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Trainiert den schnellen Richtungswechsel auf engstem Raum: ein kraftvoller Seitschritt und sofort zurück. Genau das braucht man im Spiel beim Verteidigen oder im Gedränge, wenn nur ein, zwei Schritte Platz sind.",
+      "steps": [
+        "Auf einem Punkt in der athletischen Grundstellung stehen und sich eine Uhr um sich herum vorstellen: 12 Uhr ist vorn, 3 Uhr rechts, 9 Uhr links.",
+        "Auf „3 Uhr“: mit einem schnellen Lateral-Shuffle-Schritt nach rechts, ohne die Füße zu kreuzen.",
+        "Sofort abstoppen und genauso schnell zurück in die Mitte.",
+        "Dann „9 Uhr“ nach links. Selbstständig im Wechsel oder auf Kommando des Trainers (er ruft die Uhrzeit).",
+        "So schnell wie möglich, aber jede Wiederholung mit sauberem, tiefem Stopp."
+      ],
+      "cues": [
+        "Bleib tief und schnell – raus und sofort zurück",
+        "Drück dich vom Außenbein in die Mitte zurück"
+      ],
+      "errors": [
+        "Aufrichten beim Schritt → Hüfte tief, Kopf bleibt auf gleicher Höhe.",
+        "Füße kreuzen oder schlagen zusammen → kurze Seitschritte, Füße bleiben auseinander.",
+        "Nach außen wegrutschen → Außenfuß stoppt unter dem Knie, nicht zu weit raus."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10 pro Seite (oder 8–10 s)",
+      "progressions": [
+        "Clock Drill Crossover"
+      ],
+      "variants": [
+        "Lateral Shuffle 2 m hin und zurück"
+      ]
+    },
+    {
+      "name": "Clock Drill Crossover",
+      "synonyms": "Uhren-Drill Crossover, Crossover Step hin und zurück, Crossover Step Clock",
+      "short": "Auf einem Punkt stehen, mit einem großen, schnellen Crossover-Schritt zu „3 Uhr“ oder „9 Uhr“, kurz beide Füße nebeneinander, dann mit Crossover-Schritt zurück.",
+      "category": "COD & Agility",
+      "subcategory": "Shuffle/Crossover",
+      "tags": {
+        "Richtung": [
+          "lateral"
+        ],
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Der Crossover-Schritt ist der schnellste Weg, aus dem Stand seitlich zu beschleunigen. Der Drill trainiert genau diesen Übergang – vom Stehen in eine schnelle Beschleunigung zur Seite und den Richtungswechsel zurück – mit möglichst viel Raumgewinn pro Schritt.",
+      "steps": [
+        "Auf einem Punkt in der athletischen Grundstellung stehen und sich eine Uhr um sich herum vorstellen: 12 Uhr ist vorn, 3 Uhr rechts, 9 Uhr links.",
+        "Auf „3 Uhr“: Hüfte nach rechts öffnen und das linke Bein in einem großen, schnellen Crossover-Schritt vor dem rechten vorbei nach rechts setzen.",
+        "Kurz mit beiden Füßen nebeneinander landen und stabil sein.",
+        "Mit einem Crossover-Schritt in die andere Richtung zurück in die Mitte.",
+        "Dann „9 Uhr“ nach links. Ziel: große Schritte, viel Distanz – und trotzdem schnell. Selbstständig oder auf Kommando."
+      ],
+      "cues": [
+        "Großer Schritt, schnelle Hüfte",
+        "Die Hüfte dreht zuerst, das Bein folgt"
+      ],
+      "errors": [
+        "Kleiner Trippelschritt statt Crossover → bewusst das hintere Bein kraftvoll vorbeiziehen.",
+        "Oberkörper dreht komplett mit → Brust bleibt eher nach vorn, die Hüfte öffnet.",
+        "Instabile Landung, man taumelt → beide Füße kurz unter dem Körper stabilisieren, dann zurück."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "5–8 pro Seite",
+      "variants": [
+        "Lateral Run 5–10 m hin und zurück",
+        "Rapid Hip Flips on a Line"
+      ]
+    }
+  ]
+}
