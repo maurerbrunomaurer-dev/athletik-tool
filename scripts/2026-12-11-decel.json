@@ -1,0 +1,87 @@
+{
+  "exercises": [
+    {
+      "name": "Sprint to Break",
+      "synonyms": "Sprint to Stop, Sprint-Abbremsen, Deceleration aus dem Sprint, Sprint and Stick",
+      "short": "Aus einem echten Sprint mit 3–4 kurzen Bremsschritten abbremsen und in der Schrittstellung (Split Stance) stabil stoppen.",
+      "category": "COD & Agility",
+      "subcategory": "Abbremsen",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Format": "Drill",
+        "Level": "3",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Im Spiel muss oft aus vollem Tempo abgebremst werden. Bei hoher Geschwindigkeit reichen zwei Schritte nicht – die Spieler lernen, die Bremskraft über mehrere kurze Schritte zu verteilen und trotzdem stabil und tief zu stoppen. Das schützt Knie und hintere Oberschenkel.",
+      "steps": [
+        "Startmarke und eine Bremszone (2 Hütchen, etwa 10–15 m entfernt) auslegen.",
+        "Zügig bis maximal in die Bremszone sprinten.",
+        "In der Bremszone mit 3–4 kurzen, schnellen Schritten abbremsen, der Körperschwerpunkt sinkt und wandert nach hinten.",
+        "Tief in die Schrittstellung (Split Stance) stoppen: vorderes Bein blockt, Knie über der Fußspitze, Hüfte tief, Oberkörper leicht nach vorn.",
+        "Kurz halten, zurückgehen. Das vordere Bein abwechseln. Steigern: höheres Tempo, kürzere Bremszone."
+      ],
+      "cues": [
+        "Den Boden nach vorne wegschieben",
+        "Körperschwerpunkt nach hinten verlagern",
+        "Kurze, schnelle Bremsschritte"
+      ],
+      "errors": [
+        "Ein einziger langer Bremsschritt mit gestrecktem Bein → mehrere kurze Schritte, Bremskraft verteilen.",
+        "Aufrecht und steifbeinig gebremst → früh tief werden, Knie und Hüfte beugen.",
+        "Knie fällt beim Bremsen nach innen → Knie über der Fußspitze halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5",
+      "regressions": [
+        "Jog to Break 1-2"
+      ],
+      "progressions": [
+        "Reaktiver Stopp auf Kommando"
+      ]
+    },
+    {
+      "name": "Reaktiver Stopp auf Kommando",
+      "synonyms": "Reactive Deceleration, Stopp auf Signal, Reaktives Abbremsen, Freeze auf Kommando",
+      "short": "Sprinten, bis der Trainer irgendwann „Stopp“ ruft oder pfeift – dann so schnell wie möglich kontrolliert abbremsen.",
+      "category": "COD & Agility",
+      "subcategory": "Abbremsen",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Format": "Drill",
+        "Level": "4",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Im Spiel kommt das Abbremsen nicht angekündigt. Weil die Spieler nicht wissen, wann das Signal kommt, müssen sie jederzeit bremsbereit sein und aus jeder Laufphase heraus sicher stoppen können.",
+      "steps": [
+        "Eine Laufstrecke von 15–20 m markieren.",
+        "Der Spieler sprintet los, der Trainer gibt zu einem zufälligen Zeitpunkt das Signal (Ruf, Pfiff oder Handzeichen).",
+        "Sofort mit kurzen, schnellen Schritten abbremsen.",
+        "Tief in die Schrittstellung (Split Stance) stoppen: vorderes Bein blockt, Knie über der Fußspitze, Hüfte tief, Oberkörper leicht nach vorn. Bei hohem Tempo zuerst im Split Stance stoppen, danach kann man in die parallele Grundstellung nachsortieren.",
+        "Kurz halten, zurück zum Start. Zeitpunkt des Signals ständig variieren."
+      ],
+      "cues": [
+        "Den Boden nach vorne wegschieben",
+        "Körperschwerpunkt nach hinten verlagern",
+        "Sei jederzeit bremsbereit"
+      ],
+      "errors": [
+        "Spieler werden vor dem Signal schon langsamer → Zeitpunkt variieren, auch mal spät pfeifen.",
+        "Aufrecht und steifbeinig gebremst → früh tief werden, Knie und Hüfte beugen.",
+        "Knie fällt beim Bremsen nach innen → Knie über der Fußspitze halten."
+      ],
+      "safety": "Erst wenn Sprint to Break sicher sitzt. Signal nicht direkt nach dem Start, wenn noch kaum Tempo da ist – und nicht ganz am Ende, wo ohnehin gebremst wird.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "3–5"
+    }
+  ]
+}
