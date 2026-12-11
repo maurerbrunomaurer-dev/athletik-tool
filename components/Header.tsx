@@ -34,7 +34,7 @@ export function Header() {
       <nav className="nav">
         <Link href="/" className={path === "/" ? "on" : ""}>Bibliothek</Link>
         <Link href="/planung" className={path === "/planung" ? "on" : ""}>
-          Trainingsplanung<span className="soon">bald</span>
+          Trainingsplanung
         </Link>
         <Link href="/tags" className={path === "/tags" ? "on" : ""}>Tags verwalten</Link>
         <button className="btn" onClick={exportJson} disabled={!data.ready}>Export (JSON)</button>

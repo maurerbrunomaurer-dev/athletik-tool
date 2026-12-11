@@ -17,11 +17,13 @@ type Props<T extends { id: string }> = {
   onReorder: (ids: string[]) => void | Promise<void>;
   className: string; // CSS-Klasse jeder Zeile (z. B. "vrow" oder "gcard")
   rowClass?: (item: T) => string;
+  rowStyle?: (item: T) => React.CSSProperties; // z. B. farbiger Rand je Abschnitt
   children: (item: T, tools: RowTools, index: number) => React.ReactNode;
 };
 
-function Row<T extends { id: string }>({ item, index, count, className, move, children }: {
+function Row<T extends { id: string }>({ item, index, count, className, style, move, children }: {
   item: T;
+  style?: React.CSSProperties;
   index: number;
   count: number;
   className: string;
@@ -43,13 +45,13 @@ function Row<T extends { id: string }>({ item, index, count, className, move, ch
     ),
   };
   return (
-    <div ref={setNodeRef} className={`${className} ${isDragging ? "dragging" : ""}`} style={{ transform: CSS.Translate.toString(transform), transition }}>
+    <div ref={setNodeRef} className={`${className} ${isDragging ? "dragging" : ""}`} style={{ ...style, transform: CSS.Translate.toString(transform), transition }}>
       {children(item, tools, index)}
     </div>
   );
 }
 
-export function SortableList<T extends { id: string }>({ items, onReorder, className, rowClass, children }: Props<T>) {
+export function SortableList<T extends { id: string }>({ items, onReorder, className, rowClass, rowStyle, children }: Props<T>) {
   // Neue Reihenfolge sofort zeigen, bis die Datenbank sie bestätigt hat
   const [pending, setPending] = useState<string[] | null>(null);
   const ids = items.map((i) => i.id);
@@ -83,7 +85,7 @@ export function SortableList<T extends { id: string }>({ items, onReorder, class
     <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
       <SortableContext items={order} strategy={verticalListSortingStrategy}>
         {shown.map((item, i) => (
-          <Row key={item.id} item={item} index={i} count={shown.length} className={`${className} ${rowClass?.(item) ?? ""}`} move={move}>
+          <Row key={item.id} item={item} index={i} count={shown.length} className={`${className} ${rowClass?.(item) ?? ""}`} style={rowStyle?.(item)} move={move}>
             {children}
           </Row>
         ))}
