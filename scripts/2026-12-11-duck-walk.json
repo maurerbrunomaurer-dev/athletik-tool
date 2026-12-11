@@ -1,0 +1,46 @@
+{
+  "exercises": [
+    {
+      "name": "Duck Walk",
+      "synonyms": "Entenlauf, Entengang, Duck Walks, Gehen in der tiefen Hocke",
+      "short": "In der tiefen Hocke Schritt für Schritt vorwärts gehen – für Beweglichkeit in Hüfte, Knie und Sprunggelenk.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": [
+          "Hüfte",
+          "Knie",
+          "Sprunggelenk"
+        ],
+        "Level": "2",
+        "Equipment": [
+          "ohne"
+        ]
+      },
+      "why": "Verbessert die Beweglichkeit in Hüfte, Knie und Sprunggelenk in tiefen Positionen und kräftigt gleichzeitig die Beine. Das hilft bei tiefen Kniebeugen, Landungen und beim schnellen Abbremsen.",
+      "steps": [
+        "In eine tiefe Hocke gehen, Füße etwa hüftbreit, Fersen möglichst am Boden, Oberkörper aufrecht.",
+        "Hände vor der Brust zusammen oder Arme nach vorn strecken.",
+        "In der Hocke bleiben und mit kleinen Schritten nach vorn gehen – ein Knie sinkt dabei leicht Richtung Boden, das Gewicht wandert von Fuß zu Fuß.",
+        "Die Hüfte bleibt die ganze Zeit tief, nicht zwischendurch aufrichten.",
+        "Leichter machen: weniger tief gehen oder die Fersen leicht anheben."
+      ],
+      "cues": [
+        "Bleib klein wie eine Ente",
+        "Brust stolz, Hüfte tief"
+      ],
+      "errors": [
+        "Hüfte kommt bei jedem Schritt hoch → kleinere Schritte, bewusst tief bleiben.",
+        "Oberkörper kippt weit nach vorn → Brust aufrichten, Arme nach vorn als Gegengewicht.",
+        "Knie fallen nach innen → Knie zeigen in Richtung der Fußspitzen."
+      ],
+      "safety": "Bei Knieschmerzen weniger tief gehen oder die Strecke verkürzen.",
+      "dose_unit": "Distanz",
+      "dose_sets": "2–3",
+      "dose_amount": "5–10 m",
+      "variants": [
+        "Cossack Squat"
+      ]
+    }
+  ]
+}
