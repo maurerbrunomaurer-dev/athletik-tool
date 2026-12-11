@@ -1,0 +1,44 @@
+{
+  "exercises": [
+    {
+      "name": "Jog to Break 1-2",
+      "synonyms": "Jog Break 1-2, Anlauf und Stopp 1-2, Deceleration 1-2, Abbremsen aus dem Lauf in 2 Schritten",
+      "short": "3–5 zügige Joggingschritte, dann mit zwei Schritten (1, 2) abbremsen und in der Schrittstellung (Split Stance) stabil stoppen.",
+      "category": "COD & Agility",
+      "subcategory": "Abbremsen",
+      "tags": {
+        "Richtung": [
+          "horizontal"
+        ],
+        "Format": "Drill",
+        "Level": "2",
+        "Equipment": [
+          "Hütchen"
+        ]
+      },
+      "why": "Die Steigerung des Falling Break 1-2: Jetzt kommt mehr Tempo aus ein paar Laufschritten, das abgebremst werden muss. Die Spieler lernen, sich kontrolliert in zwei Schritten zu stoppen – die Grundlage für jeden Richtungswechsel und schützt Knie und Sprunggelenke.",
+      "steps": [
+        "Ein Hütchen als Start, ein zweites als Bremsmarke etwa 4–6 m entfernt.",
+        "3–5 zügige Joggingschritte bis zur Bremsmarke.",
+        "Schritt 1: Den Fuß etwas vor dem Körper aufsetzen und den Körperschwerpunkt nach hinten verlagern.",
+        "Schritt 2: In die tiefe Schrittstellung (Split Stance) abbremsen – Knie über den Fußspitzen, Hüfte tief, Oberkörper leicht nach vorn.",
+        "Kurz stabil halten, zurückgehen und wiederholen. Das vordere Bein abwechseln."
+      ],
+      "cues": [
+        "Den Boden nach vorne wegschieben",
+        "Körperschwerpunkt nach hinten verlagern"
+      ],
+      "errors": [
+        "Mehr als zwei Schritte bis zum Stillstand → Tempo erst reduzieren, dann steigern.",
+        "Aufrecht und steifbeinig gebremst → tief werden, Knie und Hüfte beugen.",
+        "Knie fällt beim Bremsen nach innen → Knie über der Fußspitze halten."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "4–6 pro Seite",
+      "regressions": [
+        "Falling Break 1-2"
+      ]
+    }
+  ]
+}
