@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "name": "90-90 Box Breathing (Stack)",
+      "synonyms": "90/90 Box Breathing, Box Breathing Stack, 90-90 Atmung, Atemübung 90-90, Rippen-Atmung",
+      "short": "In Rückenlage mit den Unterschenkeln auf einer Box (90-90) im 4-Sekunden-Takt atmen: Die Rippen bleiben unten, Brustkorb und Becken liegen übereinander (Stack).",
+      "category": "Mobility",
+      "subcategory": "Atmung",
+      "tags": {
+        "Region/Gelenk": [
+          "Wirbelsäule"
+        ],
+        "Level": "1",
+        "Equipment": [
+          "Box"
+        ]
+      },
+      "why": "Bringt Brustkorb und Becken in eine gute Position übereinander (Stack) und schult eine ruhige, tiefe Atmung in den unteren Brustkorb statt in die Schultern. Das hilft bei Haltung, Rumpfstabilität und beim Herunterfahren nach dem Training.",
+      "steps": [
+        "Auf den Rücken legen, die Unterschenkel auf eine Box legen – Hüfte und Knie jeweils etwa 90° gebeugt.",
+        "Die Hände seitlich an die unteren Rippen legen.",
+        "4 Sekunden durch die Nase einatmen und spüren, wie sich die Rippen unter den Händen nach außen weiten.",
+        "4 Sekunden halten.",
+        "4 Sekunden langsam ausatmen und spüren, wie sich die Rippen schließen und nach unten sinken.",
+        "4 Sekunden halten – die Rippen bleiben unten.",
+        "Beim nächsten Einatmen die Rippen unten lassen und weiter in den Stack atmen: Brustkorb und Becken bleiben übereinander, die Luft geht seitlich und nach hinten in den unteren Brustkorb."
+      ],
+      "cues": [
+        "Rippen bleiben unten, Luft geht zur Seite",
+        "Lang ausatmen, bis die Rippen sich schließen"
+      ],
+      "errors": [
+        "Die Rippen schieben beim Einatmen nach oben, Hohlkreuz → kleiner einatmen, Rippen bewusst unten halten.",
+        "Atmung nur in Brust und Schultern → Hände an den Rippen, seitlich und nach hinten atmen.",
+        "Zu kurz ausgeatmet → ruhig und lang ausatmen, bis die Rippen sinken."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "1–2",
+      "dose_amount": "5–8 Atemzyklen (ca. 1–2 min)",
+      "variants": [
+        "Cat Cow"
+      ]
+    }
+  ]
+}
