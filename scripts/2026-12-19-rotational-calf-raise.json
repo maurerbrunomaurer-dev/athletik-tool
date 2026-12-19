@@ -1,0 +1,48 @@
+{
+  "exercises": [
+    {
+      "name": "Toe Elevated Rotational Calf Raise",
+      "synonyms": "Toe Elevated Rotational Calf Raises, Rotational Calf Raise, Wadenheben mit Rotation, Big Toe Elevated Calf Raise, Wadenheben mit erhöhter Großzehe, Pronation Supination Calf Raise",
+      "short": "Einbeiniges Wadenheben mit erhöhter Großzehe: Beim Hochgehen dreht das freie Bein vor den Körper (Supination), beim Absenken öffnet es nach außen (Pronation) – langsam und kontrolliert.",
+      "category": "Kraft",
+      "subcategory": "Wade/Sprunggelenk",
+      "tags": {
+        "Richtung": ["rotatorisch"],
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["exzentrisch", "konzentrisch"],
+        "Ziel": ["Stabilität", "Technik", "Verletzungsprävention"],
+        "Region/Gelenk": ["Sprunggelenk"],
+        "Level": "2",
+        "Equipment": ["Fersenkeil", "Handtuch"]
+      },
+      "why": "Trainiert die kontrollierte Pro- und Supination in Fuß und Sprunggelenk. Beim Landen und Abbremsen muss der Fuß nachgeben (Pronation), beim Abdrücken muss er fest werden (Supination). Die erhöhte Großzehe spannt die Sehnenplatte unter dem Fuß und baut so schon zu Beginn das Fußgewölbe auf. Zusätzlich arbeiten die Wade und die kleinen Fußmuskeln.",
+      "steps": [
+        "Die Großzehe auf einen Keil oder ein zusammengerolltes Handtuch legen. Der Großzehenballen bleibt am Boden.",
+        "Auf dieses Bein stellen, das Knie ist gestreckt. Vorne an der Wand oder einer Stange festhalten.",
+        "Startposition: Die Ferse ist knapp über dem Boden, das freie Bein und die Hüfte sind nach außen geöffnet.",
+        "Langsam auf den Vorfuß hochdrücken und dabei das Knie des freien Beins vor dem Körper zur Standbeinseite drehen. Das Becken dreht mit, der Standfuß geht in die Supination.",
+        "Oben kurz halten, Druck über den Großzehenballen.",
+        "Die Ferse langsam absenken und dabei das freie Bein wieder nach außen strecken und die Hüfte öffnen. Der Standfuß geht kontrolliert in die Pronation.",
+        "Knapp über dem Boden stoppen und wiederholen. Danach Beinwechsel."
+      ],
+      "cues": [
+        "Hoch und zudrehen, runter und aufdrehen",
+        "Großzehenballen bleibt fest am Boden"
+      ],
+      "errors": [
+        "Der Großzehenballen hebt ab, das Gewicht kippt auf die Außenkante → Druck über den Großzehenballen, weniger weit drehen.",
+        "Das Fußgewölbe fällt beim Absenken zusammen → langsamer absenken und die Pronation aktiv bremsen.",
+        "Nur das freie Bein schwingt → das Becken dreht mit, die Bewegung kommt im Standfuß an.",
+        "Das Standknie beugt sich → Knie gestreckt lassen, die Bewegung passiert in Fuß und Sprunggelenk.",
+        "Zu schnell oder mit Schwung → etwa 3 Sekunden hoch, 3 Sekunden runter."
+      ],
+      "safety": "Bei Schmerzen im Grundgelenk der Großzehe die Erhöhung kleiner machen oder weglassen.",
+      "notes": "Leichter: mit beiden Händen festhalten, weniger weit drehen oder zuerst ohne Rotation üben. Schwerer: nur mit den Fingerspitzen festhalten oder ein leichtes Gewicht in die Hand nehmen. Am besten barfuß, dann spürt und sieht man das Fußgewölbe.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–10 pro Seite",
+      "regressions": ["Calf Raise"],
+      "variants": ["SL Elevated Calf Raise", "Ankle CARs"]
+    }
+  ]
+}
