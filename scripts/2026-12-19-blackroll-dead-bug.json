@@ -1,0 +1,42 @@
+{
+  "exercises": [
+    {
+      "name": "Blackroll Dead Bug",
+      "synonyms": "Dead Bug mit Blackroll, Black Roll Dead Bug, Dead Bug mit Black Roll, Foam Roller Dead Bug, Dead Bug mit Faszienrolle",
+      "short": "Dead Bug mit Blackroll: Arm und Oberschenkel einer Seite drücken die Rolle zusammen, die andere Seite streckt Arm und Bein langsam aus – Rippen unten, unterer Rücken am Boden (Stack).",
+      "category": "Kraft",
+      "subcategory": "Rumpf Anti-Extension",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Ziel": ["Stabilität", "Technik"],
+        "Region/Gelenk": ["Wirbelsäule", "Hüfte"],
+        "Level": "2",
+        "Equipment": ["Blackroll"]
+      },
+      "why": "Trainiert den Rumpf darin, den Stack zu halten, während sich Arm und Bein bewegen: Die Rippen bleiben unten, der untere Rücken geht nicht ins Hohlkreuz. Der Druck auf die Blackroll sorgt für Spannung im ganzen Rumpf und macht es leichter, die Position zu spüren.",
+      "steps": [
+        "Auf den Rücken legen, beide Arme gestreckt Richtung Decke, Hüfte und Knie etwa 90° gebeugt.",
+        "Die Blackroll auf einer Seite zwischen Arm und Oberschenkel klemmen und beides fest gegeneinander drücken.",
+        "Stack einnehmen: Rippen nach unten, der untere Rücken hat Kontakt zum Boden.",
+        "Auf der freien Seite langsam öffnen: den Arm nach hinten und das Bein nach vorn ausstrecken. Die andere Seite drückt die Rolle weiter zusammen.",
+        "Nur so weit strecken, wie der untere Rücken am Boden bleibt.",
+        "Arm und Bein langsam zurück in die Ausgangsposition führen.",
+        "Alle Wiederholungen auf einer Seite machen, kurz lösen, dann die Seite wechseln."
+      ],
+      "cues": [
+        "Rippen unten, Rücken klebt am Boden",
+        "Rolle fest zusammendrücken, die andere Seite langsam öffnen"
+      ],
+      "errors": [
+        "Der untere Rücken löst sich vom Boden → Arm und Bein weniger weit ausstrecken.",
+        "Die Rippen schieben nach oben, wenn der Arm nach hinten geht → Rippen bewusst unten halten, Armweg verkürzen.",
+        "Der Druck auf die Rolle lässt nach → Arm und Oberschenkel die ganze Zeit gegeneinander drücken.",
+        "Zu schnell → langsam öffnen und kontrolliert zurückkommen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "8–10 pro Seite",
+      "regressions": ["90-90 Box Breathing (Stack)", "Becken kippen in Rückenlage"]
+    }
+  ]
+}
