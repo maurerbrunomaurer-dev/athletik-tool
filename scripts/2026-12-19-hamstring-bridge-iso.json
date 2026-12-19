@@ -1,0 +1,80 @@
+{
+  "exercises": [
+    {
+      "name": "Hamstring Bridge (Iso)",
+      "synonyms": "Hamstring Bridge Iso, Hamstring Bridge Hold, Hamstring Iso Hold, Long Lever Bridge, isometrische Hamstring-Brücke",
+      "short": "Brücke halten mit den Füßen weiter weg vom Gesäß: Die Fersen ziehen die ganze Zeit aktiv in den Boden, der Rumpf bleibt im Stack – Fokus auf die hintere Oberschenkelmuskulatur.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": ["isometrisch"],
+        "Ziel": ["Stabilität", "Kraftausdauer", "Verletzungsprävention"],
+        "Region/Gelenk": ["Knie", "Hüfte"],
+        "Level": "1",
+        "Equipment": ["ohne"]
+      },
+      "why": "Kräftigt die hintere Oberschenkelmuskulatur (Hamstrings) im Halten und schult, sie zusammen mit Gesäß und Rumpf anzuspannen. Ein ruhiger Einstieg, bevor es zu Walkouts, Slider Leg Curls und Nordics weitergeht.",
+      "steps": [
+        "Rückenlage, die Füße etwas weiter vom Gesäß weg aufstellen als bei der Glute Bridge. Das Gewicht liegt auf den Fersen.",
+        "Stack einnehmen: Rippen unten, Brustkorb und Becken liegen übereinander.",
+        "Das Becken anheben, bis Knie, Hüfte und Schultern etwa eine Linie bilden.",
+        "Die Fersen aktiv in den Boden und Richtung Gesäß ziehen. Die Füße bewegen sich dabei nicht.",
+        "Position und Spannung halten, ruhig weiteratmen. Danach langsam absenken."
+      ],
+      "cues": [
+        "Zieh die Fersen die ganze Zeit in den Boden",
+        "Rippen unten, Becken oben"
+      ],
+      "errors": [
+        "Hohlkreuz, die Rippen schieben nach oben → Rippen unten halten, Becken etwas tiefer nehmen.",
+        "Das Becken sinkt ab → kürzer halten oder die Füße näher ans Gesäß stellen.",
+        "Die Spannung hinten lässt nach → Fersen bewusst weiter Richtung Gesäß ziehen.",
+        "Krampf im hinteren Oberschenkel → kurz absetzen, Füße etwas näher ans Gesäß stellen."
+      ],
+      "notes": "Schwerer: Füße weiter vom Gesäß weg aufstellen.",
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "20–45 s",
+      "regressions": ["Glute Bridge"],
+      "progressions": ["Blackroll Hamstring Bridge (Iso)", "Hamstring Bridge Walkouts"]
+    },
+    {
+      "name": "Blackroll Hamstring Bridge (Iso)",
+      "synonyms": "Hamstring Bridge Iso auf Blackroll, Hamstring Bridge mit Blackroll, Foam Roller Hamstring Bridge, Hamstring Soleus Bridge, Brücke auf der Faszienrolle",
+      "short": "Hamstring Bridge halten mit den Fußballen auf der Blackroll und hochgeschobenen Fersen – Hamstrings und Soleus arbeiten zusammen.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "bilateral",
+        "Kontraktion": ["isometrisch"],
+        "Ziel": ["Stabilität", "Kraftausdauer", "Verletzungsprävention"],
+        "Region/Gelenk": ["Knie", "Hüfte", "Sprunggelenk"],
+        "Level": "2",
+        "Equipment": ["Blackroll"]
+      },
+      "why": "Die Hamstrings halten das Becken oben, während der tiefe Wadenmuskel (Soleus) die Fersen hochdrückt. Dieses Zusammenspiel braucht man beim Sprinten im Bodenkontakt. Die Blackroll kann wegrollen und fordert deshalb zusätzlich Kontrolle.",
+      "steps": [
+        "Rückenlage, die Fußballen auf die Blackroll stellen, Knie gebeugt.",
+        "Stack einnehmen: Rippen unten, Brustkorb und Becken liegen übereinander.",
+        "Das Becken anheben, bis Knie, Hüfte und Schultern etwa eine Linie bilden.",
+        "Über die Fußballen in die Rolle drücken und die Fersen hochschieben.",
+        "Gleichzeitig die Füße aktiv Richtung Gesäß ziehen, ohne dass die Rolle sich bewegt.",
+        "Position halten, ruhig weiteratmen. Danach langsam absenken."
+      ],
+      "cues": [
+        "Fersen hoch, Becken hoch, Rippen unten",
+        "Die Rolle steht still"
+      ],
+      "errors": [
+        "Die Fersen sinken ab → über die Fußballen aktiv in die Rolle drücken, sonst kürzer halten.",
+        "Die Rolle wandert weg → Füße mit gleichmäßigem Zug Richtung Gesäß stabil halten.",
+        "Hohlkreuz, die Rippen schieben nach oben → Rippen unten halten, Becken etwas tiefer nehmen.",
+        "Die Füße kippen nach außen → Druck auf den Großzehenballen."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "20–30 s"
+    }
+  ]
+}
