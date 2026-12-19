@@ -1,0 +1,37 @@
+{
+  "exercises": [
+    {
+      "name": "Becken kippen in Rückenlage",
+      "synonyms": "Pelvic Tilt, Pelvic Tilts, Beckenkippen, Beckenkippung, Supine Pelvic Tilt",
+      "short": "In Rückenlage mit aufgestellten Beinen das Becken langsam vor- und zurückkippen, die Hände liegen am Becken – ein Gefühl für die Beckenposition bekommen.",
+      "category": "Mobility",
+      "subcategory": "dynamisch",
+      "tags": {
+        "Region/Gelenk": ["Wirbelsäule", "Hüfte"],
+        "Level": "1",
+        "Equipment": ["ohne"]
+      },
+      "why": "Schult das Gefühl für die Beckenposition: Wie fühlt sich ein nach vorn gekipptes, ein nach hinten gekipptes und ein neutrales Becken an? Das ist die Grundlage, um das Becken später bei Rumpfübungen, Kniebeugen und Hinge-Bewegungen bewusst zu steuern.",
+      "steps": [
+        "Auf den Rücken legen, die Beine aufstellen, Füße etwa hüftbreit am Boden.",
+        "Die Hände seitlich ans Becken legen, um die Bewegung zu spüren.",
+        "Das Becken langsam nach hinten kippen: Der untere Rücken drückt sanft in den Boden.",
+        "Das Becken langsam nach vorn kippen: Der untere Rücken löst sich leicht vom Boden.",
+        "Langsam und ohne Pause hin und her wechseln. Zum Schluss in der Mitte (neutral) ankommen."
+      ],
+      "cues": [
+        "Rücken in den Boden, Rücken weg vom Boden",
+        "Langsam – spür das Becken unter deinen Händen"
+      ],
+      "errors": [
+        "Das Gesäß hebt vom Boden ab → nur kippen, nicht heben, das Gesäß bleibt liegen.",
+        "Zu schnell und mit Schwung → langsam bewegen und die Position spüren.",
+        "Beine, Schultern oder Nacken arbeiten mit → alles locker lassen, nur das Becken bewegt sich."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "1–2",
+      "dose_amount": "10",
+      "variants": ["Cat Cow", "90-90 Box Breathing (Stack)"]
+    }
+  ]
+}
