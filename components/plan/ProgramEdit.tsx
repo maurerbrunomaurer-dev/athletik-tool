@@ -9,6 +9,7 @@ import {
 } from "@/lib/plan";
 import { clearDraft, useDraft } from "@/lib/draft";
 import { programPdf } from "@/lib/pdf";
+import { PdfButton } from "./PdfButton";
 import { TimeBar, secColor } from "./SessionEdit";
 
 const num = (v: string) => v.replace(/\D/g, "");
@@ -259,7 +260,7 @@ export function ProgramEdit({ initial, isNew, restored, backRef, onClose, onEdit
         <div className="acts">
           {persisted && (
             <>
-              <button className="btn sm" onClick={() => programPdf(p, sessions).catch(() => toast("PDF konnte nicht erstellt werden."))}>PDF</button>
+              <PdfButton make={(look) => programPdf(p, sessions, look)} />
               <button className="btn sm" onClick={duplicate}>Duplizieren</button>
               <button className="btn sm warn" onClick={remove}>Löschen</button>
             </>

@@ -7,6 +7,7 @@ import { DOSE } from "@/lib/types";
 import { deleteSession, saveSession, today, totalMin, uid, usePlan, type Item, type Section, type Session } from "@/lib/plan";
 import { clearDraft, useDraft } from "@/lib/draft";
 import { sessionPdf } from "@/lib/pdf";
+import { PdfButton } from "./PdfButton";
 import { SortableList } from "@/components/Sortable";
 import { ExercisePicker } from "./ExercisePicker";
 import { DRAG_TYPE, LibrarySidebar } from "./LibrarySidebar";
@@ -247,7 +248,7 @@ export function SessionEdit({ initial, isNew, restored, backRef, onClose }: {
           {!showLib && <button className="btn sm wideonly" onClick={() => toggleLib(true)}>Bibliothek einblenden</button>}
           {persisted && (
             <>
-              <button className="btn sm" onClick={() => sessionPdf(d, categories, exercises).catch(() => toast("PDF konnte nicht erstellt werden."))}>PDF</button>
+              <PdfButton make={(look) => sessionPdf(d, categories, exercises, look)} />
               <button className="btn sm" onClick={duplicate}>Duplizieren</button>
               {!isT && <button className="btn sm" onClick={toTemplate}>Als Vorlage</button>}
               <button className="btn sm warn" onClick={remove}>Löschen</button>
