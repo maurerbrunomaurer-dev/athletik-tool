@@ -1,0 +1,155 @@
+{
+  "exercises": [
+    {
+      "name": "Split Squat",
+      "synonyms": "Split Squats, Kniebeuge im Ausfallschritt, Split Squat ohne Gewicht, statischer Ausfallschritt, Static Lunge",
+      "short": "Kniebeuge im Ausfallschritt ohne Gewicht: Die Füße bleiben stehen, der Körper geht senkrecht runter und hoch – Grundform für alle Split-Squat-Varianten.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["exzentrisch", "konzentrisch"],
+        "Ziel": ["Technik", "Kraftausdauer"],
+        "Region/Gelenk": ["Knie", "Hüfte"],
+        "Level": "1",
+        "Equipment": ["ohne"]
+      },
+      "why": "Kräftigt Oberschenkel und Gesäß vor allem im vorderen Bein. Weil die Füße stehen bleiben, ist die Übung leichter zu kontrollieren als ein Lunge mit Schritt – ein guter Einstieg ins einbeinige Krafttraining.",
+      "steps": [
+        "In die Schrittstellung gehen: ein Fuß vorne, ein Fuß hinten, Füße hüftbreit auseinander. Hinten steht nur der Vorfuß auf.",
+        "Hände an die Hüfte, Oberkörper aufrecht, Rumpf fest.",
+        "Senkrecht nach unten absenken, bis das hintere Knie knapp über dem Boden ist.",
+        "Über den ganzen vorderen Fuß wieder hochdrücken. Die Füße bleiben die ganze Zeit stehen.",
+        "Alle Wiederholungen auf einer Seite machen, dann die Seite wechseln."
+      ],
+      "cues": [
+        "Fahr senkrecht runter wie ein Aufzug",
+        "Das vordere Bein macht die Arbeit"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Füße stehen auf einer Linie, man wackelt → Füße hüftbreit wie auf zwei Schienen stellen.",
+        "Vordere Ferse hebt ab → Gewicht über dem ganzen Fuß, Schrittstellung etwas länger machen.",
+        "Das hintere Bein drückt mit → mehr Gewicht auf das vordere Bein nehmen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": ["KB/DB Split Squat", "Floating Heel Split Squat Iso", "Bulgarian Split Squat"],
+      "variants": ["Backward Lunge"]
+    },
+    {
+      "name": "KB/DB Split Squat",
+      "synonyms": "Split Squat mit Gewicht, Dumbbell Split Squat, Kettlebell Split Squat, Goblet Split Squat, Kurzhantel Split Squat",
+      "short": "Split Squat mit Kettlebell oder Kurzhanteln: Die Füße bleiben stehen, der Körper geht senkrecht runter und hoch.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["exzentrisch", "konzentrisch"],
+        "Ziel": ["Hypertrophie", "Kraftausdauer"],
+        "Region/Gelenk": ["Knie", "Hüfte"],
+        "Level": "2",
+        "Equipment": ["Kurzhantel", "Kettlebell"]
+      },
+      "why": "Baut Kraft und Muskeln in Oberschenkel und Gesäß auf. Durch den stabilen Stand lässt sich das Gewicht gut steigern, bevor es zum Bulgarian Split Squat weitergeht.",
+      "steps": [
+        "Je eine Kurzhantel oder Kettlebell links und rechts neben dem Körper halten, oder ein Gewicht vor der Brust (Goblet).",
+        "In die Schrittstellung gehen, Füße hüftbreit auseinander. Hinten steht nur der Vorfuß auf.",
+        "Mit aufrechtem Oberkörper senkrecht absenken, bis das hintere Knie knapp über dem Boden ist.",
+        "Kraftvoll über den ganzen vorderen Fuß hochdrücken. Die Füße bleiben stehen.",
+        "Alle Wiederholungen auf einer Seite machen, dann die Seite wechseln."
+      ],
+      "cues": [
+        "Fahr senkrecht runter wie ein Aufzug",
+        "Drück den Boden mit dem vorderen Fuß weg"
+      ],
+      "errors": [
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten, sonst weniger Gewicht.",
+        "Gewichte ziehen den Oberkörper nach vorn → Brust aufrecht, Schultern tief, Rumpf fest.",
+        "Vordere Ferse hebt ab → Gewicht über dem ganzen Fuß, Schrittstellung etwas länger machen."
+      ],
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–4",
+      "dose_amount": "6–12 pro Bein",
+      "progressions": ["KB/DB Bulgarian Split Squat"],
+      "variants": ["KB/DB Backward Lunge"]
+    },
+    {
+      "name": "Floating Heel Split Squat Iso",
+      "synonyms": "Floating Heel Split Squat Hold, Floating Heel Iso, Split Squat Iso mit schwebender Ferse, Isometrischer Split Squat auf dem Vorfuß",
+      "short": "Im Split Squat unten halten, die vordere Ferse schwebt knapp über dem Boden – Halteübung für Wade, Fuß und Oberschenkel.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["isometrisch"],
+        "Ziel": ["Stabilität", "Verletzungsprävention"],
+        "Region/Gelenk": ["Knie", "Sprunggelenk", "Hüfte"],
+        "Level": "2",
+        "Equipment": ["ohne", "Kurzhantel", "Kettlebell"]
+      },
+      "why": "Weil die vordere Ferse schwebt, müssen Fuß und Wade (vor allem der Soleus) die Position halten, während Oberschenkel und Gesäß arbeiten. Das stärkt Sprunggelenk, Achillessehne und Knie in einer Haltung, die dem Bodenkontakt beim Sprinten und Abbremsen ähnelt.",
+      "steps": [
+        "In die Schrittstellung gehen, Füße hüftbreit auseinander.",
+        "Die vordere Ferse knapp vom Boden abheben, das Gewicht liegt auf dem vorderen Vorfuß.",
+        "Absenken, bis das vordere Knie etwa 90° gebeugt ist und das hintere Knie knapp über dem Boden schwebt.",
+        "Diese Position halten: Ferse bleibt in der Luft, Oberkörper aufrecht, ruhig weiteratmen.",
+        "Nach der Zeit die Seite wechseln."
+      ],
+      "cues": [
+        "Ein Blatt Papier passt unter die Ferse",
+        "Druck auf den Großzehenballen"
+      ],
+      "errors": [
+        "Die Ferse sinkt ab → kürzer halten oder weniger tief gehen.",
+        "Der Fuß kippt nach außen → Druck auf den Großzehenballen, Sprunggelenk stabil halten.",
+        "Das Gewicht wandert aufs hintere Bein → Körper über den vorderen Fuß bringen.",
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten."
+      ],
+      "notes": "Leichter: an der Wand festhalten oder weniger tief gehen. Schwerer: Gewicht in die Hände nehmen oder länger halten.",
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "20–45 s pro Bein",
+      "progressions": ["Floating Heel Split Squat"],
+      "variants": ["SL Elevated Calf Raise Iso – Bent Knee"]
+    },
+    {
+      "name": "Floating Heel Split Squat",
+      "synonyms": "Floating Heel Split Squats, Split Squat mit schwebender Ferse, Split Squat auf dem Vorfuß",
+      "short": "Split Squat, bei dem die vordere Ferse die ganze Zeit knapp über dem Boden schwebt – mehr Arbeit für Wade, Fuß und Oberschenkel.",
+      "category": "Kraft",
+      "subcategory": "Lunge/Single-Leg",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["exzentrisch", "konzentrisch"],
+        "Ziel": ["Stabilität", "Kraftausdauer", "Verletzungsprävention"],
+        "Region/Gelenk": ["Knie", "Sprunggelenk", "Hüfte"],
+        "Level": "3",
+        "Equipment": ["ohne", "Kurzhantel", "Kettlebell"]
+      },
+      "why": "Die schwebende Ferse verbindet Beinkraft mit Fuß- und Sprunggelenksstabilität: Wade und Fuß halten die Spannung, während Oberschenkel und Gesäß bewegen. Das Knie schiebt weiter nach vorn, dadurch arbeitet der vordere Oberschenkel mehr.",
+      "steps": [
+        "In die Schrittstellung gehen, Füße hüftbreit auseinander.",
+        "Die vordere Ferse knapp vom Boden abheben, das Gewicht liegt auf dem vorderen Vorfuß.",
+        "Langsam und senkrecht absenken, bis das hintere Knie knapp über dem Boden ist. Die Ferse bleibt auf gleicher Höhe.",
+        "Über den vorderen Vorfuß wieder hochdrücken, ohne die Ferse abzusetzen.",
+        "Alle Wiederholungen auf einer Seite machen, dann die Seite wechseln."
+      ],
+      "cues": [
+        "Die Ferse schwebt immer gleich hoch",
+        "Druck auf den Großzehenballen"
+      ],
+      "errors": [
+        "Die Ferse sinkt ab oder wippt → langsamer bewegen, weniger Gewicht oder zuerst die Iso-Variante.",
+        "Der Fuß kippt nach außen → Druck auf den Großzehenballen, Sprunggelenk stabil halten.",
+        "Vorderes Knie fällt nach innen → Knie über der Fußspitze halten.",
+        "Das hintere Bein drückt mit → Körper über den vorderen Fuß bringen."
+      ],
+      "notes": "Leichter: an der Wand festhalten. Schwerer: Kurzhanteln oder Kettlebells in die Hände nehmen.",
+      "dose_unit": "Wiederholungen",
+      "dose_sets": "2–3",
+      "dose_amount": "6–10 pro Bein"
+    }
+  ]
+}
