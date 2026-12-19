@@ -4,6 +4,7 @@ import { useData } from "@/lib/data";
 import { groupVisible, hueOf, orgVisible, safeLink, subName, useUI } from "@/lib/ui";
 import { copyMedia, deleteExercise, saveExercise, setExerciseArchived, setFavorite, setInCollection } from "@/lib/api";
 import { LINKS, type Exercise } from "@/lib/types";
+import { doseTxt } from "@/lib/plan";
 
 // Abschnitt mit Überschrift
 function Sec({ t, children }: { t: string; children: React.ReactNode }) {
@@ -94,7 +95,7 @@ export function ExerciseDetail({ e }: { e: Exercise }) {
     if (f.ageFrom || f.ageTo) kv.push(["Altersstufe", `U${f.ageFrom || "?"} – U${f.ageTo || "?"}`]);
     if (f.material) kv.push(["Material", f.material]);
   }
-  const dose = [f.sets ? f.sets + " Sätze" : "", f.amount ? f.amount + " " + (f.doseUnit || "") : "", f.rest ? "Pause " + f.rest : ""].filter(Boolean).join(" · ");
+  const dose = doseTxt({ ...f, unit: f.doseUnit });
   if (dose) kv.push(["Standard-Dosierung", dose]);
 
   const tagRows = groups

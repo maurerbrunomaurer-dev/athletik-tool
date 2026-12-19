@@ -4,7 +4,7 @@ import { useEffect, useState, type RefObject } from "react";
 import { useData } from "@/lib/data";
 import { useUI } from "@/lib/ui";
 import {
-  STATUS, WD, addDays, bColor, blocksOf, calWeeks, dShort, dayKey, deleteProgram, monday, progRange, saveProgram, slotsOf, totalMin, uid, usePlan,
+  STATUS, WD, addDays, bColor, blocksOf, calWeeks, dShort, dayKey, deleteProgram, doseTxt, monday, progRange, saveProgram, slotsOf, totalMin, uid, usePlan,
   type Block, type DayStatus, type Program, type Session,
 } from "@/lib/plan";
 import { clearDraft, useDraft } from "@/lib/draft";
@@ -57,7 +57,7 @@ function SessionView({ s, onClose, onEdit }: { s: Session | undefined; onClose: 
                     <ul>
                       {x.items.map((it) => {
                         const e = exercises.find((o) => o.id === it.exId);
-                        const dose = [it.sets && it.sets + " Sätze", it.amount && it.amount + (it.unit ? " " + it.unit : ""), it.rest && "Pause " + it.rest].filter(Boolean).join(" · ");
+                        const dose = doseTxt(it);
                         return (
                           <li key={it.id}>
                             <a className="pin" onClick={() => e && setSheet({ mode: "detail", id: e.id })}>{e ? e.name : "Gelöschte Übung"}</a>

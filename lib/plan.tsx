@@ -239,8 +239,23 @@ export const addDays = (t: Date, n: number) => {
   x.setDate(x.getDate() + n);
   return x;
 };
+// Menge mit Einheit so, wie man es sagen würde:
+// "10 pro Seite" bleibt so (klar, dass es Wiederholungen sind), eine reine Zahl bekommt ihre Einheit: "10 Wiederholungen".
+export function amountTxt(amount = "", unit = "") {
+  const a = amount.trim();
+  if (!a || !unit) return a;
+  // Zahl oder Bereich am Anfang ("ca. 10–15") und der Rest dahinter (" pro Bein")
+  const m = a.match(/^((?:ca\.?\s*)?\d+(?:\s*[–-]\s*\d+)?)(.*)$/);
+  const [num, rest] = m ? [m[1], m[2].trim()] : ["", a];
+  // Bei Kontakten gehört das Wort immer dazu: "10–15 Kontakte pro Bein"
+  if (unit === "Kontakte" && num && !/kontakt/i.test(a)) return `${num} Kontakte${rest ? " " + rest : ""}`;
+  if (rest) return a;
+  if (unit === "Wiederholungen") return num === "1" ? "1 Wiederholung" : `${num} Wiederholungen`;
+  if (unit === "Distanz") return `${num} m`;
+  return `${num} (${unit})`; // z. B. Zeit: ob Sekunden oder Minuten gemeint sind, ist nicht klar
+}
 export const doseTxt = (it: { sets?: string; amount?: string; unit?: string; rest?: string }) =>
-  [it.sets ? it.sets + " Sätze" : "", it.amount ? it.amount + (it.unit ? " " + it.unit : "") : "", it.rest ? "Pause " + it.rest : ""].filter(Boolean).join(" · ");
+  [it.sets ? it.sets + (it.sets.trim() === "1" ? " Satz" : " Sätze") : "", amountTxt(it.amount, it.unit), it.rest ? "Pause " + it.rest : ""].filter(Boolean).join(" · ");
 
 // Kalenderwochen eines Programms: Pausen schieben die Programmwochen nach hinten
 export type CalWeek = { cw: number; pw?: number; pause?: boolean };
