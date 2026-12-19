@@ -1,0 +1,41 @@
+{
+  "exercises": [
+    {
+      "name": "SL Glute Bridge (Iso)",
+      "synonyms": "SL Glute Bridge Iso, Single Leg Glute Bridge Iso, Single Leg Glute Bridge Hold, einbeiniges Beckenheben halten, isometrische einbeinige Brücke",
+      "short": "Beckenheben auf einem Bein und oben halten: Das andere Bein ist gestreckt oder angezogen, das Becken bleibt gerade.",
+      "category": "Kraft",
+      "subcategory": "Hinge",
+      "tags": {
+        "Seitigkeit": "unilateral",
+        "Kontraktion": ["isometrisch"],
+        "Ziel": ["Stabilität", "Kraftausdauer"],
+        "Region/Gelenk": ["Hüfte"],
+        "Level": "2",
+        "Equipment": ["ohne"]
+      },
+      "why": "Das Gesäß eines Beins hält die gestreckte Hüfte allein und muss dabei das Becken gerade halten. Das stärkt die Hüftstabilität für alle einbeinigen Belastungen. Im Halten lässt sich die Position in Ruhe spüren und korrigieren – ein guter Schritt vor der dynamischen Version.",
+      "steps": [
+        "Rückenlage, ein Fuß flach am Boden, das andere Bein gestreckt in Verlängerung oder Knie zur Brust.",
+        "Über die Ferse des Standbeins das Becken anheben, bis Knie, Hüfte und Schulter eine Linie bilden.",
+        "Position halten: Gesäß fest anspannen, Becken gerade, ruhig weiteratmen.",
+        "Nach der Zeit langsam absenken und die Seite wechseln."
+      ],
+      "cues": [
+        "Drück die Ferse in den Boden",
+        "Halt das Becken gerade wie ein Tablett"
+      ],
+      "errors": [
+        "Becken kippt zur Seite → Gesäß des Standbeins stärker anspannen, Höhe reduzieren.",
+        "Becken sinkt mit der Zeit ab → kürzer halten, dafür sauber.",
+        "Hohlkreuz → Bauch fest, Rippen unten.",
+        "Krampf im hinteren Oberschenkel → Ferse näher ans Gesäß stellen, bewusst mit dem Gesäß drücken."
+      ],
+      "dose_unit": "Zeit",
+      "dose_sets": "2–3",
+      "dose_amount": "20–45 s pro Bein",
+      "regressions": ["Glute Bridge"],
+      "progressions": ["SL Glute Bridge (dynamisch)"]
+    }
+  ]
+}
