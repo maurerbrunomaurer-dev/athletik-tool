@@ -1,10 +1,11 @@
 "use client";
 // Einheit bzw. Strukturvorlage bearbeiten: Abschnitte mit Minuten und Farbe, Übungen mit eigener Dosierung
-import { useEffect, useState } from "react";
+import { useEffect, useState, type RefObject } from "react";
 import { useData } from "@/lib/data";
 import { hueOf, useUI } from "@/lib/ui";
 import { DOSE } from "@/lib/types";
 import { deleteSession, saveSession, today, totalMin, uid, usePlan, type Item, type Section, type Session } from "@/lib/plan";
+import { clearDraft, useDraft } from "@/lib/draft";
 import { sessionPdf } from "@/lib/pdf";
 import { SortableList } from "@/components/Sortable";
 import { ExercisePicker } from "./ExercisePicker";
@@ -29,15 +30,22 @@ export const secColor = (categories: ReturnType<typeof useData>["categories"], c
 
 const num = (v: string) => v.replace(/\D/g, "");
 
-export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isNew: boolean; onClose: (openId?: string) => void }) {
+export function SessionEdit({ initial, isNew, restored, backRef, onClose }: {
+  initial: Session;
+  isNew: boolean;
+  restored: boolean; // aus einem Entwurf geöffnet → noch nicht gespeichert
+  backRef: RefObject<(() => void) | null>; // wird beim Zurückwischen im Browser aufgerufen
+  onClose: () => void;
+}) {
   const { categories, exercises } = useData();
   const { programs, reload } = usePlan();
   const { toast, ask, setSheet } = useUI();
   const [d, setD] = useState<Session>(initial);
-  const [dirty, setDirty] = useState(isNew);
+  const [dirty, setDirty] = useState(isNew || restored);
   const [persisted, setPersisted] = useState(!isNew);
   const [pick, setPick] = useState<string | null>(null); // Abschnitt, für den gerade Übungen ausgewählt werden
   const [busy, setBusy] = useState(false);
+  const current = useDraft("session", d, initial, dirty); // sichert jede Änderung im Browser
   const isT = d.kind === "structure";
   // Seitenleiste mit der Bibliothek (Mac): Ein/Aus wird im Browser gemerkt
   const [showLib, setShowLib] = useState(() => typeof window === "undefined" || localStorage.getItem("planLib") !== "aus");
@@ -105,8 +113,12 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
     try {
       await saveSession(d);
       await reload();
-      setDirty(false);
       setPersisted(true);
+      // Wurde während des Speicherns weitergetippt, bleibt der Entwurf bestehen
+      if (current.current === d) {
+        setDirty(false);
+        clearDraft(d.id);
+      }
       toast("Gespeichert.");
       return true;
     } catch (err) {
@@ -127,9 +139,17 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
       ]);
       if (!r) return;
       if (r === "save" && !(await save())) return;
+      if (r === "drop") clearDraft(d.id);
     }
     onClose();
   }
+  // Zurückwischen im Browser macht dasselbe wie der Knopf „← Alle Einheiten“
+  useEffect(() => {
+    backRef.current = back;
+    return () => {
+      backRef.current = null;
+    };
+  });
 
   function duplicate() {
     const c = structuredClone(d);
@@ -194,6 +214,7 @@ export function SessionEdit({ initial, isNew, onClose }: { initial: Session; isN
     if (!ok) return;
     try {
       await deleteSession(d.id);
+      clearDraft(d.id);
       await reload();
       toast("Gelöscht.");
       onClose();

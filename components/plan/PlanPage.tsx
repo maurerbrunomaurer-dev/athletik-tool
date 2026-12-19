@@ -1,17 +1,22 @@
 "use client";
 // Trainingsplanung: Übersicht mit Einheiten, Programmen und Strukturvorlagen
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useData } from "@/lib/data";
 import { useUI } from "@/lib/ui";
 import {
   PlanProvider, bColor, calWeeks, fmtDate, progRange, slotsOf, today, totalMin, uid, usePlan,
   type Program, type Session,
 } from "@/lib/plan";
+import { clearDraft, listDrafts, type Draft } from "@/lib/draft";
 import { SessionEdit, TimeBar, secColor } from "./SessionEdit";
 import { BlockBar, ProgramEdit } from "./ProgramEdit";
 
 type Tab = "sessions" | "programs" | "templates";
-type Editing = { kind: "session"; draft: Session; isNew: boolean } | { kind: "program"; draft: Program; isNew: boolean } | null;
+type Editing = ({ kind: "session"; draft: Session } | { kind: "program"; draft: Program }) & { isNew: boolean; restored?: boolean };
+
+// Zeitpunkt der letzten Änderung, z. B. "19.12., 14:32 Uhr"
+const fmtAt = (at: number) => new Date(at).toLocaleString("de-DE", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + " Uhr";
+const draftKind = (d: Draft) => (d.kind === "program" ? "Programm" : d.data.kind === "structure" ? "Vorlage" : "Einheit");
 
 export function PlanPage() {
   return (
@@ -50,12 +55,70 @@ function Plan() {
   const { categories } = useData();
   const { ask } = useUI();
   const [tab, setTab] = useState<Tab>("sessions");
-  const [editing, setEditing] = useState<Editing>(null);
+  const [editing, setEditing] = useState<Editing | null>(null);
 
-  const open = (e: Editing) => {
+  const [drafts, setDrafts] = useState<Draft[]>(() => (typeof window === "undefined" ? [] : listDrafts()));
+
+  // Zurückwischen: Beim Öffnen kommt ein eigener Schritt in den Browserverlauf. „Zurück“ verlässt dann
+  // nicht mehr die Seite, sondern ruft im Editor dieselbe Funktion auf wie der Zurück-Knopf.
+  const backRef = useRef<(() => void) | null>(null);
+  const inEditor = useRef(false);
+  const pushStep = () => window.history.pushState(null, "", window.location.href);
+  useEffect(() => {
+    const onPop = () => {
+      if (!inEditor.current) return;
+      pushStep(); // im Editor bleiben, bis klar ist, was mit den Änderungen passiert
+      backRef.current?.();
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  const show = (e: Editing) => {
+    if (!inEditor.current) pushStep();
+    inEditor.current = true;
     setEditing(e);
     window.scrollTo(0, 0);
   };
+  const close = (t: Tab) => {
+    setTab(t);
+    setEditing(null);
+    setDrafts(listDrafts());
+    if (inEditor.current) {
+      inEditor.current = false;
+      window.history.back(); // den eigenen Schritt wieder entfernen
+    }
+  };
+
+  const exists = (d: Draft) => (d.kind === "program" ? programs : sessions).some((x) => x.id === d.data.id);
+  const resume = (d: Draft) =>
+    show(d.kind === "program" ? { kind: "program", draft: d.data, isNew: !exists(d), restored: true } : { kind: "session", draft: d.data, isNew: !exists(d), restored: true });
+
+  // Öffnen: Gibt es dazu einen nicht gespeicherten Entwurf, erst fragen
+  async function open(e: Editing) {
+    const d = listDrafts().find((x) => x.data.id === e.draft.id);
+    if (!d) return show(e);
+    const r = await ask<string | null>("Nicht gespeicherter Entwurf", <p>Zu „{e.draft.name}“ gibt es Änderungen vom {fmtAt(d.at)}, die noch nicht gespeichert sind.</p>, [
+      { label: "Abbrechen", value: null },
+      { label: "Entwurf verwerfen", value: "drop" },
+      { label: "Weiter bearbeiten", value: "go", cls: "pri" },
+    ]);
+    if (r === "go") resume(d);
+    if (r === "drop") {
+      clearDraft(d.data.id);
+      setDrafts(listDrafts());
+      show(e);
+    }
+  }
+  async function dropDraft(d: Draft) {
+    const ok = await ask<boolean>("Entwurf verwerfen?", <p>Die nicht gespeicherten Änderungen an „{d.data.name}“ gehen verloren.{exists(d) && " Die gespeicherte Fassung bleibt erhalten."}</p>, [
+      { label: "Abbrechen", value: false },
+      { label: "Verwerfen", value: true, cls: "pri" },
+    ]);
+    if (!ok) return;
+    clearDraft(d.data.id);
+    setDrafts(listDrafts());
+  }
 
   if (!ready) return <section className="tv pv"><h2>Trainingsplanung</h2><p>Lädt …</p></section>;
   if (editing?.kind === "session")
@@ -64,10 +127,9 @@ function Plan() {
         key={editing.draft.id}
         initial={editing.draft}
         isNew={editing.isNew}
-        onClose={() => {
-          setTab(editing.draft.kind === "structure" ? "templates" : "sessions");
-          setEditing(null);
-        }}
+        restored={!!editing.restored}
+        backRef={backRef}
+        onClose={() => close(editing.draft.kind === "structure" ? "templates" : "sessions")}
       />
     );
   if (editing?.kind === "program")
@@ -76,10 +138,9 @@ function Plan() {
         key={editing.draft.id}
         initial={editing.draft}
         isNew={editing.isNew}
-        onClose={() => {
-          setTab("programs");
-          setEditing(null);
-        }}
+        restored={!!editing.restored}
+        backRef={backRef}
+        onClose={() => close("programs")}
         onEditSession={(s) => open({ kind: "session", draft: structuredClone(s), isNew: false })}
       />
     );
@@ -125,6 +186,15 @@ function Plan() {
         </div>
       </div>
       {error && <div className="note" style={{ marginTop: 12 }}>{error}</div>}
+      {drafts.map((d) => (
+        <div className="note draft" key={d.data.id}>
+          <span><b>Nicht gespeichert:</b> {draftKind(d)} „{d.data.name || "Ohne Namen"}“ · zuletzt geändert {fmtAt(d.at)}</span>
+          <div className="acts">
+            <button className="btn sm" onClick={() => dropDraft(d)}>Verwerfen</button>
+            <button className="btn pri sm" onClick={() => resume(d)}>Weiter bearbeiten</button>
+          </div>
+        </div>
+      ))}
       <div className="chips" style={{ margin: "14px 0 18px" }}>
         <button className={`chip ${tab === "sessions" ? "on" : ""}`} onClick={() => setTab("sessions")}>Einheiten</button>
         <button className={`chip ${isP ? "on" : ""}`} onClick={() => setTab("programs")}>Programme</button>

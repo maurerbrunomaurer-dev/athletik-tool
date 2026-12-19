@@ -1,12 +1,13 @@
 "use client";
 // Programm bearbeiten: Blöcke mit Wochenmuster, Wochenplan mit Daten, Status und Notiz pro Tag
-import { useEffect, useState } from "react";
+import { useEffect, useState, type RefObject } from "react";
 import { useData } from "@/lib/data";
 import { useUI } from "@/lib/ui";
 import {
   STATUS, WD, addDays, bColor, blocksOf, calWeeks, dShort, dayKey, deleteProgram, monday, progRange, saveProgram, slotsOf, totalMin, uid, usePlan,
   type Block, type DayStatus, type Program, type Session,
 } from "@/lib/plan";
+import { clearDraft, useDraft } from "@/lib/draft";
 import { programPdf } from "@/lib/pdf";
 import { TimeBar, secColor } from "./SessionEdit";
 
@@ -79,18 +80,21 @@ function SessionView({ s, onClose, onEdit }: { s: Session | undefined; onClose: 
   );
 }
 
-export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
+export function ProgramEdit({ initial, isNew, restored, backRef, onClose, onEditSession }: {
   initial: Program;
   isNew: boolean;
+  restored: boolean; // aus einem Entwurf geöffnet → noch nicht gespeichert
+  backRef: RefObject<(() => void) | null>; // wird beim Zurückwischen im Browser aufgerufen
   onClose: () => void;
   onEditSession: (s: Session) => void;
 }) {
   const { sessions, reload } = usePlan();
   const { toast, ask } = useUI();
   const [p, setP] = useState<Program>(initial);
-  const [dirty, setDirty] = useState(isNew);
+  const [dirty, setDirty] = useState(isNew || restored);
   const [persisted, setPersisted] = useState(!isNew);
   const [busy, setBusy] = useState(false);
+  const current = useDraft("program", p, initial, dirty); // sichert jede Änderung im Browser
   const [view, setView] = useState<string | null>(null); // Einheit im Seitenblatt
   const [pickDays, setPickDays] = useState<Record<string, number[]>>({});
   const [pickSess, setPickSess] = useState<Record<string, string>>({});
@@ -120,8 +124,12 @@ export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
     try {
       await saveProgram(p);
       await reload();
-      setDirty(false);
       setPersisted(true);
+      // Wurde während des Speicherns weitergetippt, bleibt der Entwurf bestehen
+      if (current.current === p) {
+        setDirty(false);
+        clearDraft(p.id);
+      }
       toast("Gespeichert.");
       return true;
     } catch (err) {
@@ -142,8 +150,19 @@ export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
     ]);
     if (!r) return false;
     if (r === "save") return save();
+    clearDraft(p.id);
     return true;
   }
+  async function back() {
+    if (await leave()) onClose();
+  }
+  // Zurückwischen im Browser macht dasselbe wie der Knopf „← Alle Programme“
+  useEffect(() => {
+    backRef.current = back;
+    return () => {
+      backRef.current = null;
+    };
+  });
 
   function duplicate() {
     const c = structuredClone(p);
@@ -167,6 +186,7 @@ export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
     if (!ok) return;
     try {
       await deleteProgram(p.id);
+      clearDraft(p.id);
       await reload();
       toast("Gelöscht.");
       onClose();
@@ -235,7 +255,7 @@ export function ProgramEdit({ initial, isNew, onClose, onEditSession }: {
   return (
     <section className="tv pv">
       <div className="ptop">
-        <button className="btn ghost" onClick={async () => (await leave()) && onClose()}>← Alle Programme</button>
+        <button className="btn ghost" onClick={back}>← Alle Programme</button>
         <div className="acts">
           {persisted && (
             <>

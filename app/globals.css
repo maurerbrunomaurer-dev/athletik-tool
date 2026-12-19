@@ -179,3 +179,6 @@ ol,ul{margin:0;padding-left:22px}li{margin:3px 0}
 .librow .ct{font-size:12px}
 .psec.drop{outline:2px dashed var(--acc);outline-offset:2px}
 .pitem.dropbefore{box-shadow:0 -3px 0 var(--acc)}
+/* Hinweis auf nicht gespeicherten Entwurf in der Planung */
+.note.draft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0}
+.note.draft .acts{display:flex;gap:8px}
